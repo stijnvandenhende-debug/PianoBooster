@@ -1,0 +1,76 @@
+{
+ "liedje": "echo-stukje",
+ "hand": "RH",
+ "startpositie": {
+  "1": 60,
+  "2": 62,
+  "3": 64,
+  "4": 65,
+  "5": 67
+ },
+ "noten": [
+  {
+   "index": 0,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 2,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 3,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 4,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 5,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 6,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 7,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Duim op C4, pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

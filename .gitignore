@@ -8,3 +8,8 @@ Makefile
 cmake_install.cmake
 install_manifest.txt
 .qmake.stash
+
+__pycache__/
+*.pyc
+/input/
+/.vs/

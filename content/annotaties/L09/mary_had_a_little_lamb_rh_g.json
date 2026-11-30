@@ -1,0 +1,202 @@
+{
+ "liedje": "mary-had-a-little-lamb",
+ "hand": "RH",
+ "startpositie": {
+  "1": 67,
+  "2": 69,
+  "3": 71,
+  "4": 72,
+  "5": 74
+ },
+ "noten": [
+  {
+   "index": 0,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 1,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 2,
+   "midi": 67,
+   "vinger": 1,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 3,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 4,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 5,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 6,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 7,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 8,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 9,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 10,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 11,
+   "midi": 74,
+   "vinger": 5,
+   "naam": "D5",
+   "solfege": "re"
+  },
+  {
+   "index": 12,
+   "midi": 74,
+   "vinger": 5,
+   "naam": "D5",
+   "solfege": "re"
+  },
+  {
+   "index": 13,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 14,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 15,
+   "midi": 67,
+   "vinger": 1,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 16,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 17,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 18,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 19,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 20,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 21,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 22,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 23,
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 24,
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 25,
+   "midi": 67,
+   "vinger": 1,
+   "naam": "G4",
+   "solfege": "sol"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Duim op G4, pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

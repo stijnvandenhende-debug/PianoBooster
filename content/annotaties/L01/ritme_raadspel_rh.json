@@ -1,0 +1,62 @@
+{
+ "liedje": "ritme-raadspel",
+ "hand": "RH",
+ "startpositie": {
+  "1": 60,
+  "2": 62,
+  "3": 64,
+  "4": 65,
+  "5": 67
+ },
+ "noten": [
+  {
+   "index": 0,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 2,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 3,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 4,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 5,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Duim op C4, pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

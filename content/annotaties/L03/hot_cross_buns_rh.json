@@ -1,0 +1,139 @@
+{
+ "liedje": "hot-cross-buns",
+ "hand": "RH",
+ "startpositie": {
+  "1": 60,
+  "2": 62,
+  "3": 64,
+  "4": 65,
+  "5": 67
+ },
+ "noten": [
+  {
+   "index": 0,
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 1,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 2,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 3,
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 4,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 5,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 6,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 7,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 8,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 9,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 10,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 11,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 12,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 13,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 14,
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 15,
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 16,
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Duim op C4, pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

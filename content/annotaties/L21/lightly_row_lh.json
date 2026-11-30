@@ -1,0 +1,188 @@
+{
+ "liedje": "lightly-row",
+ "hand": "LH",
+ "startpositie": {
+  "5": 48,
+  "4": 50,
+  "3": 52,
+  "2": 53,
+  "1": 55
+ },
+ "noten": [
+  {
+   "index": 0,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 1,
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 2,
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 3,
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 4,
+   "midi": 50,
+   "vinger": 4,
+   "naam": "D3",
+   "solfege": "re"
+  },
+  {
+   "index": 5,
+   "midi": 50,
+   "vinger": 4,
+   "naam": "D3",
+   "solfege": "re"
+  },
+  {
+   "index": 6,
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 7,
+   "midi": 50,
+   "vinger": 4,
+   "naam": "D3",
+   "solfege": "re"
+  },
+  {
+   "index": 8,
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 9,
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 10,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 11,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 12,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 13,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 14,
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 15,
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 16,
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 17,
+   "midi": 50,
+   "vinger": 4,
+   "naam": "D3",
+   "solfege": "re"
+  },
+  {
+   "index": 18,
+   "midi": 50,
+   "vinger": 4,
+   "naam": "D3",
+   "solfege": "re"
+  },
+  {
+   "index": 19,
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 20,
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 21,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 22,
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 23,
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Duim op G3, pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}
