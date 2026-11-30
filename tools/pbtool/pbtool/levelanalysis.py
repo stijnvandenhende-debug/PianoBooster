@@ -64,7 +64,7 @@ def level_of_pitches(pitches, time_sig=(4, 4), simultaneous=0, both_hands=False)
             need(16, "E5 or higher (A position)")
     if len(accidentals) > 2:
         need(41, "more than two sharps or flats")
-    if both_hands or (lo < 60 <= hi and hi > 60):
+    if both_hands:  # simultaneous notes on both sides of middle C; a single line that crosses it is a position change
         need(25, "both hands")
     if simultaneous >= 3:
         need(33, "chords of three or more notes")

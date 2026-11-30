@@ -1,0 +1,110 @@
+{
+ "liedje": "positiewissel-c-naar-g",
+ "hand": "RH",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "RH",
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 2,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 3,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 1,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 4,
+   "hand": "RH",
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 5,
+   "hand": "RH",
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  },
+  {
+   "index": 6,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 7,
+   "hand": "RH",
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 8,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 9,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 1,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 10,
+   "hand": "RH",
+   "midi": 69,
+   "vinger": 2,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 11,
+   "hand": "RH",
+   "midi": 71,
+   "vinger": 3,
+   "naam": "B4",
+   "solfege": "si"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

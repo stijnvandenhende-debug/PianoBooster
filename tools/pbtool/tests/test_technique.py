@@ -71,7 +71,7 @@ class ChordsTest(unittest.TestCase):
         self.assertEqual(c[0]["notes"][0][2], [1, 3, 5])
         self.assertEqual(c[1]["notes"][0][0], [48, 52, 55])
         self.assertEqual(c[1]["notes"][0][2], [5, 3, 1])
-        g7 = PIECES[("c-en-g7-wisselen", "LH")]["parts"][0]["notes"][1]
+        g7 = PIECES[("c-en-g7-wisselen", "beide")]["parts"][1]["notes"][1]
         self.assertEqual(g7[0], [43, 47, 50, 53])
         self.assertEqual(g7[2], [5, 4, 2, 1])
 
@@ -86,11 +86,11 @@ class ChordsTest(unittest.TestCase):
         self.assertEqual(rh[1][0], [62, 65, 69])     # D F A
 
     def test_patterns(self):
-        alberti = PIECES[("begeleiding-alberti", "LH")]["parts"][0]["notes"]
+        alberti = PIECES[("begeleiding-alberti", "beide")]["parts"][1]["notes"]
         self.assertEqual(pitches(alberti)[:4], [48, 55, 52, 55])
         self.assertEqual(fingers(alberti)[:4], [5, 1, 3, 1])
         self.assertAlmostEqual(alberti[0][1], 0.5)
-        self.assertEqual(PIECES[("begeleiding-wals", "LH")]["time"], (3, 4))
+        self.assertEqual(PIECES[("begeleiding-wals", "beide")]["time"], (3, 4))
 
     def test_chords_are_simultaneous_in_the_midi_file(self):
         piece = PIECES[("drieklank-c-groot", "beide")]

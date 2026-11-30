@@ -31,25 +31,35 @@ def _track(events):
     return b"MTrk" + struct.pack(">I", len(body)) + body
 
 
-def _note_events(notes, channel, velocity, ticks, lyrics):
-    """Track body events for [(pitch|[pitches]|None, beats, ...)]; a list of pitches is a chord."""
-    ev, gap = [], 0
+def _note_events(notes, channel, velocity, ticks, lyrics, pedal=()):
+    """Track body events for [(pitch|[pitches]|None, beats, ...)]; a list of pitches is a chord.
+
+    pedal: [(start_beat, end_beat)] sustain pedal presses (controller 64, 127 = down, 0 = up).
+    Events are collected with absolute ticks, sorted (offs and pedal-up before ons at the same tick) and
+    written with delta times.
+    """
+    events = []   # (tick, order, bytes) ; order: 0 = note off / pedal up, 1 = pedal down, 2 = lyric, 3 = note on
+    t = 0
     for idx, item in enumerate(notes):
         pitch, beats = item[0], item[1]
         length = int(round(beats * ticks))
-        if pitch is None:
-            gap += length
-            continue
-        pitches = list(pitch) if isinstance(pitch, (list, tuple)) else [pitch]
-        if idx in lyrics:
-            ev.append(_meta(gap, 0x05, lyrics[idx].encode("utf-8")))
-            gap = 0
-        for k, p in enumerate(pitches):
-            ev.append(_vlq(gap if k == 0 else 0) + bytes([0x90 | channel, p, velocity]))
-        for k, p in enumerate(pitches):
-            ev.append(_vlq(length if k == 0 else 0) + bytes([0x80 | channel, p, 0]))
-        gap = 0
-    return ev
+        if pitch is not None:
+            pitches = list(pitch) if isinstance(pitch, (list, tuple)) else [pitch]
+            if idx in lyrics:
+                events.append((t, 2, bytes([0xFF, 0x05]) + _vlq(len(lyrics[idx].encode("utf-8"))) + lyrics[idx].encode("utf-8")))
+            for p in pitches:
+                events.append((t, 3, bytes([0x90 | channel, p, velocity])))
+                events.append((t + length, 0, bytes([0x80 | channel, p, 0])))
+        t += length
+    for start, end in pedal:
+        events.append((int(round(start * ticks)), 1, bytes([0xB0 | channel, 64, 127])))
+        events.append((int(round(end * ticks)), 0, bytes([0xB0 | channel, 64, 0])))
+    events.sort(key=lambda e: (e[0], e[1]))
+    out, last = [], 0
+    for tick, _order, data in events:
+        out.append(_vlq(tick - last) + data)
+        last = tick
+    return out
 
 
 def build_midi_tracks(tracks, bpm=60, numerator=4, denominator=4, name="", ticks=TICKS, velocity=64):
@@ -72,7 +82,7 @@ def build_midi_tracks(tracks, bpm=60, numerator=4, denominator=4, name="", ticks
         if tr.get("name"):
             body.append(_meta(0, 0x03, tr["name"].encode("utf-8")))
         body.append(bytes([0x00, 0xC0 | ch, tr.get("program", 0)]))
-        body += _note_events(tr["notes"], ch, velocity, ticks, tr.get("lyrics") or {})
+        body += _note_events(tr["notes"], ch, velocity, ticks, tr.get("lyrics") or {}, tr.get("pedal") or ())
         chunks.append(_track(body))
     return b"MThd" + struct.pack(">IHHH", 6, 1, len(chunks), ticks) + b"".join(chunks)
 
@@ -121,7 +131,7 @@ def read_midi(data):
     if hlen != 6 or fmt not in (0, 1) or div & 0x8000 or div == 0:
         raise MidiError("unsupported header")
     pos = 14
-    out = {"ticks": div, "bpm": 120.0, "time_sig": (4, 4), "notes": [], "lyrics": []}
+    out = {"ticks": div, "bpm": 120.0, "time_sig": (4, 4), "notes": [], "lyrics": [], "pedal": []}
     for _ in range(ntrk):
         if pos + 8 > len(data) or data[pos:pos + 4] != b"MTrk":
             raise MidiError("missing track")
@@ -177,6 +187,8 @@ def read_midi(data):
             d2 = data[p + 1] if n == 2 else 0
             p += n
             ch = running & 0x0F
+            if kind == 0xB0 and d1 == 64:
+                out["pedal"].append((t, d2))
             if kind == 0x90 and d2 > 0:
                 active[(ch, d1)] = (t, d2)
             elif kind == 0x80 or (kind == 0x90 and d2 == 0):

@@ -1,0 +1,118 @@
+{
+ "liedje": "mini-stukje-g-f",
+ "hand": "LH",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 1,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 2,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 3,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 4,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 5,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 6,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 7,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 8,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 9,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 10,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 11,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 2,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

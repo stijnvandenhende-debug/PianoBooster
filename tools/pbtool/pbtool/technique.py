@@ -140,4 +140,7 @@ def pieces():
     more.two_hand(out)
     more.chords(out)
     more.phase6(out)
+    from . import technique_extra as extra
+    extra.early(out)
+    extra.advanced(out)
     return out

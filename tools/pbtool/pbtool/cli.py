@@ -59,7 +59,8 @@ def build(content_dir):
         bpm = [lv for lv in cur["levels"] if lv["id"] == str(v["level"])][0]["starttempo"]
         mid_path = os.path.join(content_dir, "midi", ldir, stem + ".mid")
         os.makedirs(os.path.dirname(mid_path), exist_ok=True)
-        tracks = [dict(notes=part, channel=i, name=hand) for i, (hand, part) in enumerate(S.parts_of(v))]
+        tracks = [dict(notes=part, channel=i, name=hand, pedal=(v["parts"][i].get("pedal") if "parts" in v else None))
+                  for i, (hand, part) in enumerate(S.parts_of(v))]
         with open(mid_path, "wb") as fh:
             fh.write(M.build_midi_tracks(tracks, bpm=bpm, numerator=v["time"][0], denominator=v["time"][1],
                                          name=v["song"]))

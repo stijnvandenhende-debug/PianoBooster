@@ -1,0 +1,398 @@
+{
+ "liedje": "blues-in-c",
+ "hand": "beide",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 2,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 3,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 4,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 5,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 6,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 7,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 8,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 9,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 10,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 11,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 13,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 14,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 15,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 16,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 5,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 17,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 3,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 18,
+   "hand": "LH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 19,
+   "hand": "LH",
+   "midi": 62,
+   "vinger": 1,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 20,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 5,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 21,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 3,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 22,
+   "hand": "LH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 23,
+   "hand": "LH",
+   "midi": 62,
+   "vinger": 1,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 24,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 25,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 26,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 27,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 28,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 29,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 30,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 31,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 32,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 5,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 33,
+   "hand": "LH",
+   "midi": 59,
+   "vinger": 3,
+   "naam": "B3",
+   "solfege": "si"
+  },
+  {
+   "index": 34,
+   "hand": "LH",
+   "midi": 62,
+   "vinger": 1,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 35,
+   "hand": "LH",
+   "midi": 64,
+   "vinger": 1,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 36,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 5,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 37,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 3,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 38,
+   "hand": "LH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 39,
+   "hand": "LH",
+   "midi": 62,
+   "vinger": 1,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 40,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 41,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 42,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 43,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 44,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 5,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 45,
+   "hand": "LH",
+   "midi": 59,
+   "vinger": 3,
+   "naam": "B3",
+   "solfege": "si"
+  },
+  {
+   "index": 46,
+   "hand": "LH",
+   "midi": 62,
+   "vinger": 1,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 47,
+   "hand": "LH",
+   "midi": 64,
+   "vinger": 1,
+   "naam": "E4",
+   "solfege": "mi"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

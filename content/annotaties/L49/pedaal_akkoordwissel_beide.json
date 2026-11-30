@@ -1,0 +1,142 @@
+{
+ "liedje": "pedaal-akkoordwissel",
+ "hand": "beide",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 2,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 3,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 4,
+   "hand": "RH",
+   "midi": 65,
+   "vinger": 3,
+   "naam": "F4",
+   "solfege": "fa"
+  },
+  {
+   "index": 5,
+   "hand": "RH",
+   "midi": 69,
+   "vinger": 5,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 6,
+   "hand": "RH",
+   "midi": 59,
+   "vinger": 1,
+   "naam": "B3",
+   "solfege": "si"
+  },
+  {
+   "index": 7,
+   "hand": "RH",
+   "midi": 62,
+   "vinger": 2,
+   "naam": "D4",
+   "solfege": "re"
+  },
+  {
+   "index": 8,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 9,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 10,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 11,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 13,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 5,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 14,
+   "hand": "LH",
+   "midi": 43,
+   "vinger": 5,
+   "naam": "G2",
+   "solfege": "sol"
+  },
+  {
+   "index": 15,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

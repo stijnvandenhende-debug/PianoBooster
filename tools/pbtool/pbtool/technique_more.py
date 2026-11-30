@@ -72,10 +72,10 @@ def chords(out):
     def gl(beats):
         return _chord(("G2", "B2", "D3", "F3"), beats, (5, 4, 2, 1))
 
-    out.append(_piece("c-en-g7-wisselen", "Wisselen tussen C en G7", 35, "LH", (4, 4), [
-        _lh([cc(4), gl(4), cc(4), gl(4)] + [cc(2), gl(2)] * 2 + [cc(1), gl(1)] * 4)]))
-    out.append(_piece("c-f-c-g7-c", "I-IV-V: C - F - C - G7 - C", 36, "LH", (4, 4), [
-        _lh([cc(4)] * 2 + [fl(4)] * 2 + [cc(4)] * 2 + [gl(4)] * 2 + [cc(4)] * 2)]))
+    out.append(_piece("c-en-g7-wisselen", "Wisselen tussen C en G7", 35, "beide", (4, 4), [
+        _rh([]), _lh([cc(4), gl(4), cc(4), gl(4)] + [cc(2), gl(2)] * 2 + [cc(1), gl(1)] * 4)]))
+    out.append(_piece("c-f-c-g7-c", "I-IV-V: C - F - C - G7 - C", 36, "beide", (4, 4), [
+        _rh([]), _lh([cc(4)] * 2 + [fl(4)] * 2 + [cc(4)] * 2 + [gl(4)] * 2 + [cc(4)] * 2)]))
     # fingering of the left hand on B D G is not spelled out in the document: 5-2-1 is a proposal
     out.append(_piece("omkeringen-c-f-g-c", "Omkeringen: C E G - C F A - B D G - C E G", 37, "beide", (4, 4), [
         _rh([_chord(("C4", "E4", "G4"), 4, (1, 3, 5)), _chord(("C4", "F4", "A4"), 4, (1, 3, 5)),
@@ -88,13 +88,13 @@ def chords(out):
         _lh([_chord(("A2", "C3", "E3"), 4, (5, 3, 1)), _chord(("D3", "F3", "A3"), 4, (5, 3, 1)),
              _chord(("E3", "G3", "B3"), 4, (5, 3, 1)), _chord(("A2", "C3", "E3"), 4, (5, 3, 1))])]))
     # accompaniment patterns (level 39)
-    out.append(_piece("begeleiding-blok", "Begeleiding: blokakkoord op elke tel", 39, "LH", (4, 4),
-                      [_lh([cc(1)] * 8)]))
-    out.append(_piece("begeleiding-gebroken", "Begeleiding: gebroken akkoord C E G E", 39, "LH", (4, 4),
-                      [_lh([_n(x, 1, f) for x, f in (("C3", 5), ("E3", 3), ("G3", 1), ("E3", 3))] * 2)]))
-    out.append(_piece("begeleiding-alberti", "Begeleiding: Alberti-bas C G E G", 39, "LH", (4, 4),
-                      [_lh([_n(x, 0.5, f) for x, f in (("C3", 5), ("G3", 1), ("E3", 3), ("G3", 1))] * 4)]))
-    out.append(_piece("begeleiding-wals", "Begeleiding: wals (basnoot, akkoord, akkoord)", 39, "LH", (3, 4), [_lh(
+    out.append(_piece("begeleiding-blok", "Begeleiding: blokakkoord op elke tel", 39, "beide", (4, 4),
+                      [_rh([]), _lh([cc(1)] * 8)]))
+    out.append(_piece("begeleiding-gebroken", "Begeleiding: gebroken akkoord C E G E", 39, "beide", (4, 4),
+                      [_rh([]), _lh([_n(x, 1, f) for x, f in (("C3", 5), ("E3", 3), ("G3", 1), ("E3", 3))] * 2)]))
+    out.append(_piece("begeleiding-alberti", "Begeleiding: Alberti-bas C G E G", 39, "beide", (4, 4),
+                      [_rh([]), _lh([_n(x, 0.5, f) for x, f in (("C3", 5), ("G3", 1), ("E3", 3), ("G3", 1))] * 4)]))
+    out.append(_piece("begeleiding-wals", "Begeleiding: wals (basnoot, akkoord, akkoord)", 39, "beide", (3, 4), [_rh([]), _lh(
         [x for _ in range(4) for x in (_n("C3", 1, 5), _chord(("E3", "G3"), 1, (3, 1)), _chord(("E3", "G3"), 1, (3, 1)))])]))
     out.append(_piece("leadsheet-c-f-g7-c", "Liedbegeleiding: melodie met akkoordsymbolen C - F - G7 - C", 40, "beide",
                       (4, 4), [_rh([_n("C4", 4, 1), _n("F4", 4, 4), _n("G4", 4, 5), _n("C4", 4, 1)]),

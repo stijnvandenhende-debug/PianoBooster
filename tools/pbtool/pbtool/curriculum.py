@@ -351,7 +351,9 @@ def version_index():
 def _assign_technique_songs(pieces):
     """Attach the technique pieces to their levels (and give levels with pieces full content)."""
     by_id = {lv["id"]: lv for lv in L}
-    extra = {"32": ["ode-to-joy-bourdon", "jingle-bells-kwartbas"]}
+    extra = {"32": ["ode-to-joy-bourdon", "jingle-bells-kwartbas"],
+             # level 60: the final exam combines pieces that exist (document: five pieces, scales, reading, ear, blues)
+             "60": ["blues-in-c", "toonladder-c-twee-octaven", "blad-lezen-1", "naspelen-op-gehoor", "call-en-response"]}
     for pc in pieces:
         extra.setdefault(str(pc["level"]), [])
         if pc["song"] not in extra[str(pc["level"])]:

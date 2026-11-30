@@ -21,18 +21,6 @@ brondata (`tools/pbtool/pbtool/`) en bouw opnieuw.
 
 ## Levels waarvan de melodieen nog geschreven moeten worden (skelet)
 
-- Level 49: Frasering, legato, portato, staccato en het sustainpedaal
-- Level 50: Syncope, swingritme, punt-achtste met zestiende
-- Level 51: Zestiende noten, triolen en 6/8-maat
-- Level 52: Septimeakkoorden
-- Level 53: Leadsheet spelen
-- Level 54: Klassiek repertoire I
-- Level 55: Tweestemmigheid en polyfonie
-- Level 56: Octaven, grote sprongen en handpositie over twee octaven
-- Level 57: Vom blad lezen
-- Level 58: Spelen op gehoor
-- Level 59: Improvisatie
-- Level 60: Eindexamen
 
 ## Liedjes uit het document zonder melodie in de bibliotheek
 

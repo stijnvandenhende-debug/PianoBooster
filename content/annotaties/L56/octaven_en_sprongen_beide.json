@@ -1,0 +1,174 @@
+{
+ "liedje": "octaven-en-sprongen",
+ "hand": "beide",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "RH",
+   "midi": 72,
+   "vinger": 5,
+   "naam": "C5",
+   "solfege": "do"
+  },
+  {
+   "index": 2,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 1,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 3,
+   "hand": "RH",
+   "midi": 79,
+   "vinger": 5,
+   "naam": "G5",
+   "solfege": "sol"
+  },
+  {
+   "index": 4,
+   "hand": "RH",
+   "midi": 69,
+   "vinger": 1,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 5,
+   "hand": "RH",
+   "midi": 81,
+   "vinger": 5,
+   "naam": "A5",
+   "solfege": "la"
+  },
+  {
+   "index": 6,
+   "hand": "RH",
+   "midi": 65,
+   "vinger": 1,
+   "naam": "F4",
+   "solfege": "fa"
+  },
+  {
+   "index": 7,
+   "hand": "RH",
+   "midi": 77,
+   "vinger": 5,
+   "naam": "F5",
+   "solfege": "fa"
+  },
+  {
+   "index": 8,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 9,
+   "hand": "RH",
+   "midi": 72,
+   "vinger": 5,
+   "naam": "C5",
+   "solfege": "do"
+  },
+  {
+   "index": 10,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 11,
+   "hand": "LH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 43,
+   "vinger": 5,
+   "naam": "G2",
+   "solfege": "sol"
+  },
+  {
+   "index": 13,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 14,
+   "hand": "LH",
+   "midi": 45,
+   "vinger": 5,
+   "naam": "A2",
+   "solfege": "la"
+  },
+  {
+   "index": 15,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 16,
+   "hand": "LH",
+   "midi": 41,
+   "vinger": 5,
+   "naam": "F2",
+   "solfege": "fa"
+  },
+  {
+   "index": 17,
+   "hand": "LH",
+   "midi": 53,
+   "vinger": 1,
+   "naam": "F3",
+   "solfege": "fa"
+  },
+  {
+   "index": 18,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 19,
+   "hand": "LH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}
