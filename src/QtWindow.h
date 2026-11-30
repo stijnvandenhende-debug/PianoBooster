@@ -113,15 +113,7 @@ private slots:
         lightsDialog.exec();
     }
 
-    void showCourseDialog()
-    {
-        m_glWidget->stopTimerEvent();
-        GuiCourseDialog courseDialog(this);
-        if (courseDialog.init(m_settings))
-            courseDialog.exec();
-        m_song->flushMidiInput();
-        m_glWidget->startTimerEvent();
-    }
+    void showCourseDialog();
 
     void showKeyboardSetup()
     {

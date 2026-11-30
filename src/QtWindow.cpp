@@ -665,6 +665,16 @@ void QtWindow::keyboardShortcuts()
     msgBox.exec();
 }
 
+void QtWindow::showCourseDialog()
+{
+    m_glWidget->stopTimerEvent();
+    GuiCourseDialog courseDialog(this);
+    if (courseDialog.init(m_settings))
+        courseDialog.exec();
+    m_song->flushMidiInput();
+    m_glWidget->startTimerEvent();
+}
+
 void QtWindow::open()
 {
     m_glWidget->stopTimerEvent();

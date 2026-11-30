@@ -1,0 +1,12 @@
+2026-11-30 11:46:13,423 - aqt.helper - DEBUG - helper 20320 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/qt6_683/qt6_683/Updates.xml.sha256
+2026-11-30 11:48:26,408 - aqt.helper - DEBUG - helper 6768 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/Updates.xml.sha256
+2026-11-30 11:48:45,623 - aqt.main - INFO - installer 18780 aqtinstall(aqt) v3.3.0 on Python 3.12.10 [CPython MSC v.1943 64 bit (AMD64)]
+2026-11-30 11:48:45,637 - aqt.helper - DEBUG - helper 18780 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/Updates.xml.sha256
+2026-11-30 11:49:13,500 - aqt.helper - DEBUG - helper 23132 Attempt to download checksum at https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z.sha256
+2026-11-30 11:49:17,408 - aqt.helper - INFO - helper 23132 Downloading qt.tools.win64_mingw1310...
+2026-11-30 11:49:17,429 - aqt.installer - DEBUG - installer 23132 Download URL: https://download.qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z
+2026-11-30 11:49:20,052 - aqt.helper - DEBUG - helper 23132 Asked to redirect(302) to: https://mirrors.20i.com/pub/qt.io/online/qtsdkrepository/windows_x86/desktop/tools_mingw1310/qt.tools.win64_mingw1310/13.1.0-202407240918mingw1310.7z
+2026-11-30 11:49:20,058 - aqt.helper - INFO - helper 23132 Redirected: mirrors.20i.com
+2026-11-30 11:57:33,468 - aqt.installer - INFO - installer 23132 Finished installation of mingw1310.7z in 499.98324920
+2026-11-30 11:57:33,838 - aqt.main - INFO - installer 18780 Finished installation
+2026-11-30 11:57:33,895 - aqt.main - INFO - installer 18780 Time elapsed: 528.27263830 second
