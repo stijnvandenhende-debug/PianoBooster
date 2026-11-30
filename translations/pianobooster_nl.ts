@@ -1953,5 +1953,318 @@
         <source>MIDI Files</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="388"/>
+        <source>&amp;Learning Route ...</source>
+        <translation>&amp;Leerroute ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="389"/>
+        <source>Levels, stars and exercises of the learning route</source>
+        <translation>Levels, sterren en oefeningen van de leerroute</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="393"/>
+        <source>&amp;Metronome</source>
+        <translation>&amp;Metronoom</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="395"/>
+        <source>Play a click on every beat</source>
+        <translation>Speel een tik op elke tel</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="398"/>
+        <source>Keyboard &amp;Lights ...</source>
+        <translation>&amp;Lichtgevende toetsen ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="399"/>
+        <source>Light up the keys you have to play</source>
+        <translation>Laat de toetsen oplichten die je moet spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="455"/>
+        <source>&amp;Learn</source>
+        <translation>&amp;Leren</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="701"/>
+        <source>Great warm-up! Let's go on.</source>
+        <translation>Mooie opwarming! We gaan verder.</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="703"/>
+        <source>Nice! One short extra exercise first, then we continue.</source>
+        <translation>Mooi! Eerst nog één korte extra oefening, dan gaan we verder.</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="705"/>
+        <source>Let's practise this a bit more before we continue.</source>
+        <translation>Laten we dit nog even oefenen voor we verder gaan.</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="706"/>
+        <source>Learning Route</source>
+        <translation>Leerroute</translation>
+    </message>
+</context>
+<context>
+    <name>GuiCourseDialog</name>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="21"/>
+        <source>Learning Route</source>
+        <translation>Leerroute</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="25"/>
+        <source>New profile...</source>
+        <translation>Nieuw profiel...</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="27"/>
+        <source>Continue</source>
+        <translation>Doorgaan</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="30"/>
+        <source>Level</source>
+        <translation>Level</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="30"/>
+        <source>Stars</source>
+        <translation>Sterren</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="33"/>
+        <source>Quick route</source>
+        <translation>Snelle route</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="34"/>
+        <source>Practice route</source>
+        <translation>Oefenroute</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="38"/>
+        <source>Play</source>
+        <translation>Speel</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="42"/>
+        <source>Who is playing?</source>
+        <translation>Wie speelt er?</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="106"/>
+        <source>The learning route content was not found. Set the PB_CONTENT_DIR environment variable to the content folder, or install the content next to the program.</source>
+        <translation>De inhoud van de leerroute is niet gevonden. Stel de omgevingsvariabele PB_CONTENT_DIR in op de map 'content', of installeer de inhoud naast het programma.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="111"/>
+        <source>The learning route could not be opened:
+%1</source>
+        <translation>De leerroute kon niet geopend worden:
+%1</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="122"/>
+        <source>The music file was not found.</source>
+        <translation>Het muziekbestand is niet gevonden.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="124"/>
+        <source>There is no music for this exercise yet.</source>
+        <translation>Voor deze oefening is nog geen muziek.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="126"/>
+        <source>This song is still being checked and is not available yet.</source>
+        <translation>Dit liedje wordt nog gecontroleerd en is nog niet beschikbaar.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="142"/>
+        <source>Well done!</source>
+        <translation>Goed gedaan!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="142"/>
+        <source>Good job!</source>
+        <translation>Goed zo!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="142"/>
+        <source>Nice try!</source>
+        <translation>Mooi geprobeerd!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="143"/>
+        <source>Let's practise this a bit more.</source>
+        <translation>Laten we dit nog even oefenen.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="146"/>
+        <source>You finished this level!</source>
+        <translation>Je hebt dit level af!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="148"/>
+        <source>You earned a star for this part.</source>
+        <translation>Je hebt een ster verdiend voor dit deel.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="150"/>
+        <source>Let's take the practice route for a while. Small steps work!</source>
+        <translation>We nemen een tijdje de oefenroute. Kleine stapjes werken!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="152"/>
+        <source>You are doing great: back to the quick route.</source>
+        <translation>Het gaat super: terug naar de snelle route.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="154"/>
+        <source>You can skip this part and come back to it later if you like.</source>
+        <translation>Je kunt dit deel overslaan en er later op terugkomen als je wilt.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="156"/>
+        <source>Let's try this one more time, a little slower.</source>
+        <translation>We proberen dit nog eens, iets trager.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="158"/>
+        <source>On to the next one!</source>
+        <translation>Op naar de volgende!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="164"/>
+        <source>Next</source>
+        <translation>Volgende</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="165"/>
+        <source>Play again</source>
+        <translation>Nog eens spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="167"/>
+        <source>Try again</source>
+        <translation>Opnieuw proberen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="169"/>
+        <source>Stop for now</source>
+        <translation>Voor nu stoppen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="223"/>
+        <source>Stars: %1</source>
+        <translation>Sterren: %1</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="230"/>
+        <source>New profile</source>
+        <translation>Nieuw profiel</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="230"/>
+        <source>Name or nickname:</source>
+        <translation>Naam of bijnaam:</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="234"/>
+        <source>Child</source>
+        <translation>Kind</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="234"/>
+        <source>Adult (beginner)</source>
+        <translation>Volwassene (beginner)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="234"/>
+        <source>Returning player</source>
+        <translation>Terugkeerder</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="235"/>
+        <source>Profile type:</source>
+        <translation>Soort profiel:</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="250"/>
+        <source>Phase %1: %2</source>
+        <translation>Fase %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="273"/>
+        <source>Choose a level.</source>
+        <translation>Kies een level.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="281"/>
+        <source>The music for this level is still being written.</source>
+        <translation>De muziek voor dit level wordt nog geschreven.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="308"/>
+        <source>Choose an exercise first.</source>
+        <translation>Kies eerst een oefening.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="327"/>
+        <source>Shall we start with a short warm-up game? It takes a few minutes.</source>
+        <translation>Zullen we beginnen met een kort opwarmspelletje? Het duurt enkele minuten.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="328"/>
+        <source>Yes, let's go</source>
+        <translation>Ja, vooruit</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="329"/>
+        <source>Skip it today</source>
+        <translation>Vandaag overslaan</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="340"/>
+        <source>There is nothing to continue yet.</source>
+        <translation>Er is nog niets om mee verder te gaan.</translation>
+    </message>
+</context>
+<context>
+    <name>GuiLightsDialog</name>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="28"/>
+        <source>Keyboard Lights</source>
+        <translation>Lichtgevende toetsen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="30"/>
+        <source>Light up the keys I have to play</source>
+        <translation>Laat de toetsen oplichten die ik moet spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="36"/>
+        <source>Only the keys of the hand you selected (left, right or both) light up. Press "Test the lights": the keys should light up one by one. If nothing happens, check that your keyboard supports lights and try another MIDI channel.</source>
+        <translation>Alleen de toetsen van de gekozen hand (links, rechts of beide) lichten op. Druk op "Test de lichten": de toetsen moeten een voor een oplichten. Gebeurt er niets, controleer dan of je toetsenbord lichten ondersteunt en probeer een ander MIDI-kanaal.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="40"/>
+        <source>Test the lights</source>
+        <translation>Test de lichten</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="45"/>
+        <source>MIDI channel (1 to 16)</source>
+        <translation>MIDI-kanaal (1 tot 16)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="69"/>
+        <source>The program was started with --lights or --no-lights; that choice is used until the next start.</source>
+        <translation>Het programma is gestart met --lights of --no-lights; die keuze geldt tot de volgende start.</translation>
+    </message>
 </context>
 </TS>

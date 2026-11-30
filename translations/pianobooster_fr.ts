@@ -1953,5 +1953,318 @@
         <source>MIDI Files</source>
         <translation>Fichiers MIDI</translation>
     </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="388"/>
+        <source>&amp;Learning Route ...</source>
+        <translation>&amp;Parcours d'apprentissage ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="389"/>
+        <source>Levels, stars and exercises of the learning route</source>
+        <translation>Niveaux, étoiles et exercices du parcours d'apprentissage</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="393"/>
+        <source>&amp;Metronome</source>
+        <translation>&amp;Métronome</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="395"/>
+        <source>Play a click on every beat</source>
+        <translation>Jouer un clic à chaque temps</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="398"/>
+        <source>Keyboard &amp;Lights ...</source>
+        <translation>&amp;Touches lumineuses ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="399"/>
+        <source>Light up the keys you have to play</source>
+        <translation>Allumer les touches que vous devez jouer</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="455"/>
+        <source>&amp;Learn</source>
+        <translation>&amp;Apprendre</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="701"/>
+        <source>Great warm-up! Let's go on.</source>
+        <translation>Bel échauffement ! On continue.</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="703"/>
+        <source>Nice! One short extra exercise first, then we continue.</source>
+        <translation>Bien ! D'abord un court exercice supplémentaire, puis on continue.</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="705"/>
+        <source>Let's practise this a bit more before we continue.</source>
+        <translation>Entraînons-nous encore un peu avant de continuer.</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="706"/>
+        <source>Learning Route</source>
+        <translation>Parcours d'apprentissage</translation>
+    </message>
+</context>
+<context>
+    <name>GuiCourseDialog</name>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="21"/>
+        <source>Learning Route</source>
+        <translation>Parcours d'apprentissage</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="25"/>
+        <source>New profile...</source>
+        <translation>Nouveau profil...</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="27"/>
+        <source>Continue</source>
+        <translation>Continuer</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="30"/>
+        <source>Level</source>
+        <translation>Niveau</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="30"/>
+        <source>Stars</source>
+        <translation>Étoiles</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="33"/>
+        <source>Quick route</source>
+        <translation>Parcours rapide</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="34"/>
+        <source>Practice route</source>
+        <translation>Parcours d'entraînement</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="38"/>
+        <source>Play</source>
+        <translation>Jouer</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="42"/>
+        <source>Who is playing?</source>
+        <translation>Qui joue ?</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="106"/>
+        <source>The learning route content was not found. Set the PB_CONTENT_DIR environment variable to the content folder, or install the content next to the program.</source>
+        <translation>Le contenu du parcours est introuvable. Définissez la variable d'environnement PB_CONTENT_DIR sur le dossier « content » ou installez le contenu à côté du programme.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="111"/>
+        <source>The learning route could not be opened:
+%1</source>
+        <translation>Le parcours n'a pas pu être ouvert :
+%1</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="122"/>
+        <source>The music file was not found.</source>
+        <translation>Le fichier de musique est introuvable.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="124"/>
+        <source>There is no music for this exercise yet.</source>
+        <translation>Il n'y a pas encore de musique pour cet exercice.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="126"/>
+        <source>This song is still being checked and is not available yet.</source>
+        <translation>Ce morceau est encore en cours de vérification et n'est pas encore disponible.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="142"/>
+        <source>Well done!</source>
+        <translation>Bravo !</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="142"/>
+        <source>Good job!</source>
+        <translation>Bien joué !</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="142"/>
+        <source>Nice try!</source>
+        <translation>Bel essai !</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="143"/>
+        <source>Let's practise this a bit more.</source>
+        <translation>Entraînons-nous encore un peu.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="146"/>
+        <source>You finished this level!</source>
+        <translation>Tu as terminé ce niveau !</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="148"/>
+        <source>You earned a star for this part.</source>
+        <translation>Tu as gagné une étoile pour cette partie.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="150"/>
+        <source>Let's take the practice route for a while. Small steps work!</source>
+        <translation>Prenons le parcours d'entraînement un moment. Les petits pas fonctionnent !</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="152"/>
+        <source>You are doing great: back to the quick route.</source>
+        <translation>Ça va très bien : retour au parcours rapide.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="154"/>
+        <source>You can skip this part and come back to it later if you like.</source>
+        <translation>Tu peux passer cette partie et y revenir plus tard si tu veux.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="156"/>
+        <source>Let's try this one more time, a little slower.</source>
+        <translation>Essayons encore une fois, un peu plus lentement.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="158"/>
+        <source>On to the next one!</source>
+        <translation>Passons à la suivante !</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="164"/>
+        <source>Next</source>
+        <translation>Suivant</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="165"/>
+        <source>Play again</source>
+        <translation>Rejouer</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="167"/>
+        <source>Try again</source>
+        <translation>Réessayer</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="169"/>
+        <source>Stop for now</source>
+        <translation>Arrêter pour l'instant</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="223"/>
+        <source>Stars: %1</source>
+        <translation>Étoiles : %1</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="230"/>
+        <source>New profile</source>
+        <translation>Nouveau profil</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="230"/>
+        <source>Name or nickname:</source>
+        <translation>Nom ou surnom :</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="234"/>
+        <source>Child</source>
+        <translation>Enfant</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="234"/>
+        <source>Adult (beginner)</source>
+        <translation>Adulte (débutant)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="234"/>
+        <source>Returning player</source>
+        <translation>Joueur de retour</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="235"/>
+        <source>Profile type:</source>
+        <translation>Type de profil :</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="250"/>
+        <source>Phase %1: %2</source>
+        <translation>Phase %1 : %2</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="273"/>
+        <source>Choose a level.</source>
+        <translation>Choisis un niveau.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="281"/>
+        <source>The music for this level is still being written.</source>
+        <translation>La musique de ce niveau est encore en cours d'écriture.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="308"/>
+        <source>Choose an exercise first.</source>
+        <translation>Choisis d'abord un exercice.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="327"/>
+        <source>Shall we start with a short warm-up game? It takes a few minutes.</source>
+        <translation>On commence par un petit jeu d'échauffement ? Cela prend quelques minutes.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="328"/>
+        <source>Yes, let's go</source>
+        <translation>Oui, allons-y</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="329"/>
+        <source>Skip it today</source>
+        <translation>Passer aujourd'hui</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiCourseDialog.cpp" line="340"/>
+        <source>There is nothing to continue yet.</source>
+        <translation>Il n'y a encore rien à poursuivre.</translation>
+    </message>
+</context>
+<context>
+    <name>GuiLightsDialog</name>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="28"/>
+        <source>Keyboard Lights</source>
+        <translation>Touches lumineuses</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="30"/>
+        <source>Light up the keys I have to play</source>
+        <translation>Allumer les touches que je dois jouer</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="36"/>
+        <source>Only the keys of the hand you selected (left, right or both) light up. Press "Test the lights": the keys should light up one by one. If nothing happens, check that your keyboard supports lights and try another MIDI channel.</source>
+        <translation>Seules les touches de la main choisie (gauche, droite ou les deux) s'allument. Appuyez sur « Tester les lumières » : les touches doivent s'allumer une à une. Si rien ne se passe, vérifiez que votre clavier gère les lumières et essayez un autre canal MIDI.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="40"/>
+        <source>Test the lights</source>
+        <translation>Tester les lumières</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="45"/>
+        <source>MIDI channel (1 to 16)</source>
+        <translation>Canal MIDI (1 à 16)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiLightsDialog.cpp" line="69"/>
+        <source>The program was started with --lights or --no-lights; that choice is used until the next start.</source>
+        <translation>Le programme a été lancé avec --lights ou --no-lights ; ce choix vaut jusqu'au prochain démarrage.</translation>
+    </message>
 </context>
 </TS>
