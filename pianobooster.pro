@@ -17,6 +17,12 @@ HEADERS   = src/QtWindow.h \
             src/GuiPreferencesDialog.h \
             src/GuiSongDetailsDialog.h \
             src/GuiLoopingPopup.h \
+            src/GuiLightsDialog.h \
+            src/GuiCourseDialog.h \
+            src/course/CourseRules.h \
+            src/course/Curriculum.h \
+            src/course/KeyLightPlanner.h \
+            src/course/ProfileStore.h \
             src/Settings.h \
             src/Draw.h \
             src/TrackList.h
@@ -40,6 +46,11 @@ SOURCES   = src/QtMain.cpp  \
             src/GuiPreferencesDialog.cpp \
             src/GuiSongDetailsDialog.cpp \
             src/GuiLoopingPopup.cpp \
+            src/GuiLightsDialog.cpp \
+            src/GuiCourseDialog.cpp \
+            src/course/CourseRules.cpp \
+            src/course/Curriculum.cpp \
+            src/course/ProfileStore.cpp \
             src/GlView.cpp \
             src/MidiFile.cpp  \
             src/MidiTrack.cpp  \
@@ -68,3 +79,4 @@ SOURCES   = src/QtMain.cpp  \
 message(This pianobooster.pro file is only used when running lupdate.)
 error(qmake is no longer supported by PianoBooster. Please use cmake instead.)
 
+QT += sql

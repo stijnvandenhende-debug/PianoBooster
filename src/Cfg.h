@@ -142,6 +142,7 @@ public:
     static bool useLogFile;
     static bool midiInputDump;
     static int keyboardLightsChan;
+    static int keyboardLightsCmdline;   // 0 = not given, 1 = --lights, 2 = --no-lights (these win over the saved setting)
 
 private:
     static float m_staveEndX;

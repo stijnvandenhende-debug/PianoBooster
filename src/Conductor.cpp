@@ -250,7 +250,10 @@ void CConductor::setActiveHand(whichPart_t hand)
 {
     if (CNote::getActiveHand() == hand)
         return;
+    turnOnKeyboardLights(false);  // no light may stay on after a change of hand
     CNote::setActiveHand(hand);
+    m_keyLights.setActiveHand(hand == PB_PART_right ? pbcourse::LightHand::Right :
+                              hand == PB_PART_left ? pbcourse::LightHand::Left : pbcourse::LightHand::Both);
     outputBoostVolume();
     resetWantedChord();
 
@@ -331,6 +334,7 @@ void CConductor::playMusic(bool start)
 {
     reconnectMidi();
     m_playing = start;
+    turnOnKeyboardLights(false);  // stop / pause / start: always begin and end with all lights off
     allSoundOff();
     if (start)
     {
@@ -465,28 +469,59 @@ void CConductor::findSplitPoint()
 
 void CConductor::turnOnKeyboardLights(bool on)
 {
-    int note;
-    int i;
     CMidiEvent event;
 
     // exit if not enable
     if (Cfg::keyboardLightsChan == -1)
         return;
 
-    // exit if keyboard light are already on
-    if (m_KeyboardLightsOn && on)
-        return;
-
-    m_KeyboardLightsOn = on;
-    for(i = 0; i < m_wantedChord.length(); i++)
+    pbcourse::LightChange change;
+    if (on)
     {
-        note = m_wantedChord.getNote(i).pitch();
-        if (on == true)
-            event.noteOnEvent(0, Cfg::keyboardLightsChan, note, 1);
-        else
-            event.noteOffEvent(0, Cfg::keyboardLightsChan, note, 1);
-       playMidiEvent( event ); // don't use the track  settings
+        // Only the notes of the selected hand light up (the other hand stays dark,
+        // even when it is part of the accompaniment).
+        std::vector<pbcourse::LightNote> wanted;
+        for (int i = 0; i < m_wantedChord.length(); i++)
+        {
+            CNote note = m_wantedChord.getNote(i);
+            pbcourse::LightHand hand = pbcourse::LightHand::Both;
+            if (note.part() == PB_PART_right)
+                hand = pbcourse::LightHand::Right;
+            else if (note.part() == PB_PART_left)
+                hand = pbcourse::LightHand::Left;
+            wanted.push_back({note.pitch(), hand});
+        }
+        change = m_keyLights.show(wanted);
     }
+    else
+    {
+        // Switch off exactly the lights we switched on, even if the wanted chord has changed meanwhile.
+        change = m_keyLights.clear();
+    }
+
+    for (int note : change.off)
+    {
+        event.noteOffEvent(0, Cfg::keyboardLightsChan, note, 1);
+        playMidiEvent( event ); // don't use the track  settings
+    }
+    for (int note : change.on)
+    {
+        event.noteOnEvent(0, Cfg::keyboardLightsChan, note, 1);
+        playMidiEvent( event );
+    }
+    m_KeyboardLightsOn = m_keyLights.anyLit();
+}
+
+void CConductor::sendKeyboardLight(int note, bool on)
+{
+    if (Cfg::keyboardLightsChan == -1)
+        return;
+    CMidiEvent event;
+    if (on)
+        event.noteOnEvent(0, Cfg::keyboardLightsChan, note, 1);
+    else
+        event.noteOffEvent(0, Cfg::keyboardLightsChan, note, 1);
+    playMidiEvent(event);
 }
 
 void CConductor::fetchNextChord()
@@ -1044,6 +1079,8 @@ void CConductor::realTimeEngine(qint64 mSecTicks)
 void CConductor::rewind()
 {
     int chan;
+
+    turnOnKeyboardLights(false);
 
     for ( chan = 0; chan < MAX_MIDI_CHANNELS; chan++)
     {

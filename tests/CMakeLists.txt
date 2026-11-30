@@ -1,0 +1,32 @@
+# Unit tests of the learning route (Qt Test). Enable with -DPB_BUILD_TESTS=ON, run with ctest.
+# They only need Qt Core, Sql and Test: no OpenGL, MIDI or GUI.
+#
+#   cmake -S src -B build -DPB_BUILD_TESTS=ON && cmake --build build && ctest --test-dir build --output-on-failure
+#
+# They use content/curriculum/curriculum.json: run `python -m pbtool build` (tools/pbtool) first if it is missing.
+
+if(NOT QT_PACKAGE_NAME)
+    set(QT_PACKAGE_NAME Qt6)
+endif()
+find_package(${QT_PACKAGE_NAME} REQUIRED COMPONENTS Core Sql Test)
+
+set(COURSE_DIR ${CMAKE_CURRENT_LIST_DIR}/../src/course)
+set(COURSE_SRCS ${COURSE_DIR}/CourseRules.cpp ${COURSE_DIR}/Curriculum.cpp ${COURSE_DIR}/ProfileStore.cpp)
+set(CONTENT_DIR ${CMAKE_CURRENT_LIST_DIR}/../content)
+
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+function(pb_add_test name)
+    add_executable(${name} ${name}.cpp ${COURSE_SRCS})
+    target_include_directories(${name} PRIVATE ${COURSE_DIR})
+    target_compile_definitions(${name} PRIVATE PB_CONTENT_DIR="${CONTENT_DIR}")
+    target_link_libraries(${name} PRIVATE ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Sql ${QT_PACKAGE_NAME}::Test)
+    add_test(NAME ${name} COMMAND ${name})
+endfunction()
+
+pb_add_test(tst_courserules)
+pb_add_test(tst_keylightplanner)
+pb_add_test(tst_curriculum)
+pb_add_test(tst_profilestore)

@@ -39,6 +39,7 @@ bool Cfg::experimentalNoteLength = false;
 bool Cfg::useLogFile = false;
 bool Cfg::midiInputDump = false;
 int Cfg::keyboardLightsChan = -1;
+int Cfg::keyboardLightsCmdline = 0;
 
 int Cfg::experimentalSwapInterval = -1;
 int Cfg::tickRate;

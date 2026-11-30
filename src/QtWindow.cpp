@@ -65,6 +65,7 @@ QtWindow::QtWindow()
     Cfg::setDefaults();
 
     decodeCommandLine();
+    GuiLightsDialog::applySavedSettings(m_settings);  // saved lights choice, unless --lights / --no-lights was given
 
     auto fmt = QSurfaceFormat::defaultFormat();
     if (Cfg::experimentalSwapInterval != -1)
@@ -280,8 +281,16 @@ void QtWindow::decodeCommandLine()
             else if (arg.startsWith("-Xswap"))
                 Cfg::experimentalSwapInterval = decodeIntegerParam(arg, 100);
 
+            else if (arg.startsWith("--no-lights"))
+            {
+                Cfg::keyboardLightsChan = -1;
+                Cfg::keyboardLightsCmdline = 2;
+            }
             else if (arg.startsWith("--lights"))
+            {
                 Cfg::keyboardLightsChan = 1-1;  // Channel 1 (really a zero)
+                Cfg::keyboardLightsCmdline = 1;
+            }
 
             else if (arg.startsWith("-h") || arg.startsWith("-?") || arg.startsWith("--help"))
             {
@@ -375,6 +384,15 @@ void QtWindow::createActions()
     m_setupPreferencesAct->setShortcut(tr("Ctrl+P"));
     connect(m_setupPreferencesAct, SIGNAL(triggered()), this, SLOT(showPreferencesDialog()));
 
+    m_courseAct = new QAction(tr("&Learning Route ..."), this);
+    m_courseAct->setStatusTip(tr("Levels, stars and exercises of the learning route"));
+    m_courseAct->setToolTip(tr("Levels, stars and exercises of the learning route"));
+    connect(m_courseAct, SIGNAL(triggered()), this, SLOT(showCourseDialog()));
+
+    m_setupLightsAct = new QAction(tr("Keyboard &Lights ..."), this);
+    m_setupLightsAct->setToolTip(tr("Light up the keys you have to play"));
+    connect(m_setupLightsAct, SIGNAL(triggered()), this, SLOT(showLightsDialog()));
+
     m_songDetailsAct = new QAction(tr("Song &Details ..."), this);
     m_songDetailsAct->setToolTip(tr("Song Settings"));
     m_songDetailsAct->setShortcut(tr("Ctrl+D"));
@@ -428,6 +446,10 @@ void QtWindow::createMenus()
     m_viewMenu->addAction(m_fullScreenStateAct);
     m_viewMenu->addAction(m_viewPianoKeyboard);
 
+    m_courseMenu = menuBar()->addMenu(tr("&Learn"));
+    m_courseMenu->setToolTipsVisible(true);
+    m_courseMenu->addAction(m_courseAct);
+
     m_songMenu = menuBar()->addMenu(tr("&Song"));
     m_songMenu->setToolTipsVisible(true);
     m_songMenu->addAction(m_songDetailsAct);
@@ -436,6 +458,7 @@ void QtWindow::createMenus()
     m_setupMenu->setToolTipsVisible(true);
     m_setupMenu->addAction(m_setupMidiAct);
     m_setupMenu->addAction(m_setupKeyboardAct);
+    m_setupMenu->addAction(m_setupLightsAct);
     m_setupMenu->addAction(m_setupPreferencesAct);
 
     m_helpMenu = menuBar()->addMenu(tr("&Help"));

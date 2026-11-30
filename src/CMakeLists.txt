@@ -4,13 +4,14 @@ option(WITH_INTERNAL_FLUIDSYNTH "Build with an internal FluidSynth sound generat
 option(USE_FTGL "Build with ftgl for notes localization" ON)
 option(USE_SYSTEM_FONT "Build with system font" OFF)
 option(USE_JACK "Build with Jack (Only required for BSD Unix)" OFF)
+option(PB_BUILD_TESTS "Build the unit tests of the learning route (tests/, run with ctest)" OFF)
 if(${CMAKE_SYSTEM} MATCHES "Linux")
    option(USE_BUNDLED_RTMIDI "Build with bundled rtmidi (for older distributions only)" OFF)
 else()
    option(USE_BUNDLED_RTMIDI "Build with bundled rtmidi" ON)
 endif()
 
-cmake_minimum_required(VERSION 2.4)
+cmake_minimum_required(VERSION 3.5)
 if(COMMAND cmake_policy)
     cmake_policy(SET CMP0003 NEW)
 endif(COMMAND cmake_policy)
@@ -74,8 +75,8 @@ endif()
 
 # Finds Qt libraries
 set(QT_PACKAGE_NAME Qt5 CACHE STRING "Name of the Qt package to use, set e.g. to \"Qt6\" to use Qt 6")
-set(QT_COMPONENTS Core Gui Widgets LinguistTools OpenGL Xml)
-set(QT_LIBS ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Widgets ${QT_PACKAGE_NAME}::Xml ${QT_PACKAGE_NAME}::OpenGL)
+set(QT_COMPONENTS Core Gui Widgets LinguistTools OpenGL Xml Sql)
+set(QT_LIBS ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Widgets ${QT_PACKAGE_NAME}::Xml ${QT_PACKAGE_NAME}::OpenGL ${QT_PACKAGE_NAME}::Sql)
 if (QT_PACKAGE_NAME STREQUAL Qt6)
     list(APPEND QT_COMPONENTS OpenGLWidgets Core5Compat)
     list(APPEND QT_LIBS ${QT_PACKAGE_NAME}::OpenGLWidgets ${QT_PACKAGE_NAME}::Core5Compat)
@@ -172,6 +173,11 @@ SET( PIANOBOOSTER_SRCS
     GuiPreferencesDialog.cpp
     GuiSongDetailsDialog.cpp
     GuiLoopingPopup.cpp
+    GuiLightsDialog.cpp
+    GuiCourseDialog.cpp
+    course/CourseRules.cpp
+    course/Curriculum.cpp
+    course/ProfileStore.cpp
     GlView.cpp
     ${PB_BASE_SRCS}
     StavePosition.cpp
@@ -201,6 +207,8 @@ SET( PIANOBOOSTER_MOC_HDRS
     GuiPreferencesDialog.h
     GuiSongDetailsDialog.h
     GuiLoopingPopup.h
+    GuiLightsDialog.h
+    GuiCourseDialog.h
 )
 
 # some .ui files
@@ -375,3 +383,7 @@ endif ()
 
 configure_file(${CMAKE_CURRENT_SOURCE_DIR}/../music/BoosterMusicBooks.zip ${CMAKE_CURRENT_BINARY_DIR}/ COPYONLY)
 
+if(PB_BUILD_TESTS)
+    enable_testing()
+    add_subdirectory(../tests tests)
+endif()

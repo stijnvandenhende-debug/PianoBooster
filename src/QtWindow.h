@@ -38,6 +38,8 @@
 #include "GuiPreferencesDialog.h"
 #include "GuiSongDetailsDialog.h"
 #include "GuiLoopingPopup.h"
+#include "GuiLightsDialog.h"
+#include "GuiCourseDialog.h"
 #include "Settings.h"
 
 class CGLView;
@@ -102,6 +104,23 @@ private slots:
         GuiSongDetailsDialog songDetailsDialog(this);
         songDetailsDialog.init(m_song, m_settings);
         songDetailsDialog.exec();
+    }
+
+    void showLightsDialog()
+    {
+        GuiLightsDialog lightsDialog(this);
+        lightsDialog.init(m_song, m_settings);
+        lightsDialog.exec();
+    }
+
+    void showCourseDialog()
+    {
+        m_glWidget->stopTimerEvent();
+        GuiCourseDialog courseDialog(this);
+        if (courseDialog.init(m_settings))
+            courseDialog.exec();
+        m_song->flushMidiInput();
+        m_glWidget->startTimerEvent();
     }
 
     void showKeyboardSetup()
@@ -217,9 +236,12 @@ private:
     QAction *m_fullScreenStateAct;
     QAction *m_setupPreferencesAct;
     QAction *m_songDetailsAct;
+    QAction *m_courseAct;
+    QAction *m_setupLightsAct;
 
     QMenu *m_fileMenu;
     QMenu *m_viewMenu;
+    QMenu *m_courseMenu;
     QMenu *m_songMenu;
     QMenu *m_setupMenu;
     QMenu *m_helpMenu;

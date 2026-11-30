@@ -37,6 +37,7 @@
 #include "Rating.h"
 #include "Tempo.h"
 #include "Bar.h"
+#include "course/KeyLightPlanner.h"
 
 class CScore;
 class CPiano;
@@ -153,6 +154,11 @@ public:
     static playMode_t getPlayMode() {return m_playMode;}
 
     CChord getWantedChord() {return m_wantedChord;}
+
+    /// Switch off every keyboard light that is on (e.g. before the lights are disabled in the settings).
+    void clearKeyboardLights() { turnOnKeyboardLights(false); }
+    /// Switch one light on or off directly; used by the "Test the lights" button.
+    void sendKeyboardLight(int note, bool on);
     void setActiveHand(whichPart_t hand);
 
     void setActiveChannel(int channel);
@@ -279,7 +285,8 @@ private:
     CChord m_savedWantedChord; // A copy of the wanted chord complete with both left and right parts
     CChord m_goodPlayedNotes;  // The good notes the pianist plays
     CTempo m_tempo;
-    bool m_KeyboardLightsOn;
+    bool m_KeyboardLightsOn = false;
+    pbcourse::KeyLightPlanner m_keyLights; // which keyboard lights are on, filtered per hand
 
     int m_pianistSplitPoint;    // Defines which notes go in the base and treble clef
     bool m_followSkillAdvanced;

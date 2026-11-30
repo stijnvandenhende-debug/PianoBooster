@@ -59,7 +59,7 @@ TEMPO_LADDER = (0.50, 0.60, 0.70, 0.85, 1.00)
 
 def tempo_ladder(target_bpm):
     """Tempo steps (50, 60, 70, 85, 100 percent) for the 'tempotrap'."""
-    return [max(20, int(round(target_bpm * f))) for f in TEMPO_LADDER]
+    return [max(20, int(target_bpm * f + 0.5)) for f in TEMPO_LADDER]  # half up, same as the C++ code
 
 
 # ---------------------------------------------------------------- help levels
