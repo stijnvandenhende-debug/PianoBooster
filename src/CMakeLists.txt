@@ -180,12 +180,14 @@ SET( PIANOBOOSTER_SRCS
     GuiCourseDialog.cpp
     GuiHomeDialog.cpp
     GuiFallingBars.cpp
+    GuiImportDialog.cpp
     course/CourseRules.cpp
     course/CourseSession.cpp
     course/Curriculum.cpp
     course/ProfileStore.cpp
     course/Theme.cpp
     course/SmfReader.cpp
+    course/Simplifier.cpp
     course/FallingBarsModel.cpp
     course/PicoArt.cpp
     GlView.cpp
@@ -221,6 +223,7 @@ SET( PIANOBOOSTER_MOC_HDRS
     GuiCourseDialog.h
     GuiHomeDialog.h
     GuiFallingBars.h
+    GuiImportDialog.h
 )
 
 # some .ui files

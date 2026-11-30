@@ -393,6 +393,10 @@ void QtWindow::createActions()
     m_setupPreferencesAct->setShortcut(tr("Ctrl+P"));
     connect(m_setupPreferencesAct, SIGNAL(triggered()), this, SLOT(showPreferencesDialog()));
 
+    m_importAct = new QAction(tr("&Import and simplify ..."), this);
+    m_importAct->setToolTip(tr("Open your own MIDI file and make it fit the notes you know"));
+    connect(m_importAct, SIGNAL(triggered()), this, SLOT(showImportDialog()));
+
     m_homeAct = new QAction(tr("&Start screen ..."), this);
     m_homeAct->setToolTip(tr("Pico welcomes you and continues where you stopped"));
     connect(m_homeAct, SIGNAL(triggered()), this, SLOT(showHomeDialog()));
@@ -451,6 +455,7 @@ void QtWindow::createMenus()
     m_fileMenu = menuBar()->addMenu(tr("&File"));
     m_fileMenu->setToolTipsVisible(true);
     m_fileMenu->addAction(m_openAct);
+    m_fileMenu->addAction(m_importAct);
     m_separatorAct = m_fileMenu->addSeparator();
     for (int i = 0; i < maxRecentFiles(); ++i)
        m_fileMenu->addAction(m_recentFileActs[i]);
@@ -760,6 +765,17 @@ void QtWindow::applyAppearance()
     }
     qApp->setStyleSheet(theme.styleSheet(size));
     m_fallingBars->setTheme(theme);
+}
+
+void QtWindow::showImportDialog()
+{
+    if (!GuiCourseDialog::openSession(&m_courseSession, this))
+        return;
+    m_glWidget->stopTimerEvent();
+    GuiImportDialog dialog(this, m_settings, &m_courseSession);
+    dialog.exec();
+    m_song->flushMidiInput();
+    m_glWidget->startTimerEvent();
 }
 
 void QtWindow::onFallingBarsToggled(bool on)

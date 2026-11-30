@@ -157,6 +157,43 @@ private slots:
         QCOMPARE(s.preference(id, QStringLiteral("k"), QStringLiteral("none")), QStringLiteral("none"));
     }
 
+    void imports_are_stored_per_profile()
+    {
+        ProfileStore s(QStringLiteral(":memory:"));
+        QVERIFY(s.open());
+        const int a = s.createProfile(QStringLiteral("Lotte"));
+        const int b = s.createProfile(QStringLiteral("Papa"));
+        ProfileStore::ImportRecord r;
+        r.hash = QStringLiteral("abc");
+        r.title = QStringLiteral("My song");
+        r.settingsJson = QStringLiteral("{\"difficulty\":1}");
+        r.midiPath = QStringLiteral("/x/song.mid");
+        QVERIFY(s.recordImport(a, r));
+        QCOMPARE(s.imports(a).size(), 1);
+        QCOMPARE(s.imports(a).first().title, QStringLiteral("My song"));
+        QCOMPARE(s.imports(b).size(), 0);
+        QVERIFY(s.recordImport(a, r));              // the same file with the same settings is one entry
+        QCOMPARE(s.imports(a).size(), 1);
+        QVERIFY(s.deleteProfile(a));
+        QCOMPARE(s.imports(a).size(), 0);
+    }
+
+    void reopening_keeps_the_data_at_the_current_version()
+    {
+        QTemporaryDir dir;
+        QVERIFY(dir.isValid());
+        const QString path = dir.filePath(QStringLiteral("old.sqlite"));
+        {
+            ProfileStore s(path);
+            QVERIFY(s.open());
+            s.createProfile(QStringLiteral("Old"));
+        }
+        ProfileStore again(path);
+        QVERIFY(again.open());
+        QCOMPARE(again.schemaVersion(), 2);
+        QCOMPARE(again.profiles().size(), 1);   // data survives the upgrade
+    }
+
     void export_json_and_csv()
     {
         ProfileStore s(QStringLiteral(":memory:"));

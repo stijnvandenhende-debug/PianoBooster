@@ -90,7 +90,7 @@ struct NoteEvent
 class ProfileStore
 {
 public:
-    static constexpr int currentSchemaVersion() { return 1; }
+    static constexpr int currentSchemaVersion() { return 2; }
 
     explicit ProfileStore(const QString& databasePath);
     ~ProfileStore();
@@ -137,6 +137,11 @@ public:
     std::map<ItemKey, ItemStat> allItemStats(int profileId) const;
     /// Items whose review date is today or earlier (oldest first).
     QList<ItemKey> dueItems(int profileId, const QDate& today) const;
+
+    // --- imported (simplified) files of a profile; the original stays where the student keeps it
+    struct ImportRecord { QString hash, title, settingsJson, midiPath; QDateTime created; };
+    bool recordImport(int profileId, const ImportRecord& r);
+    QList<ImportRecord> imports(int profileId) const;
 
     // --- preferences per profile (theme, button size, lights, guide mode, ...)
     bool setPreference(int profileId, const QString& key, const QString& value);

@@ -63,6 +63,13 @@ const char* const kMigration1[] = {
     "  sleutel TEXT NOT NULL, waarde TEXT, PRIMARY KEY (leerling_id, sleutel))",
 };
 
+const char* const kMigration2[] = {
+    "CREATE TABLE import_bestand ("
+    "  leerling_id INTEGER NOT NULL REFERENCES leerling(id) ON DELETE CASCADE,"
+    "  bestand_hash TEXT NOT NULL, titel TEXT, instellingen TEXT, midi_pad TEXT, aangemaakt TEXT NOT NULL,"
+    "  PRIMARY KEY (leerling_id, bestand_hash, instellingen))",
+};
+
 QString trackToString(Track t) { return t == Track::Supported ? QStringLiteral("ondersteund") : QStringLiteral("snel"); }
 Track trackFromString(const QString& s) { return s == QLatin1String("ondersteund") ? Track::Supported : Track::Fast; }
 
@@ -138,6 +145,20 @@ bool ProfileStore::open(QString* error)
         d->db.commit();
         version = 1;
     }
+    if (version < 2) {
+        d->db.transaction();
+        for (const char* sql : kMigration2) {
+            if (!d->exec(QString::fromLatin1(sql))) {
+                if (error)
+                    *error = d->db.lastError().text();
+                d->db.rollback();
+                return false;
+            }
+        }
+        d->exec(QStringLiteral("UPDATE schema_version SET version = 2"));
+        d->db.commit();
+        version = 2;
+    }
     d->schema = version;
     return true;
 }
@@ -202,6 +223,7 @@ bool ProfileStore::deleteProfile(int id)
     ok = ok && d->exec(QStringLiteral("DELETE FROM sublevel_voortgang WHERE leerling_id = ?"), {id});
     ok = ok && d->exec(QStringLiteral("DELETE FROM sessie_speler WHERE leerling_id = ?"), {id});
     ok = ok && d->exec(QStringLiteral("DELETE FROM voorkeur WHERE leerling_id = ?"), {id});
+    ok = ok && d->exec(QStringLiteral("DELETE FROM import_bestand WHERE leerling_id = ?"), {id});
     ok = ok && d->exec(QStringLiteral("DELETE FROM leerling WHERE id = ?"), {id});
     if (ok)
         d->db.commit();
@@ -422,6 +444,30 @@ QList<ItemKey> ProfileStore::dueItems(int profileId, const QDate& today) const
     if (q.exec())
         while (q.next())
             out.append({q.value(0).toString().toStdString(), q.value(1).toString().toStdString()});
+    return out;
+}
+
+// ------------------------------------------------------------------ imports
+
+bool ProfileStore::recordImport(int profileId, const ImportRecord& r)
+{
+    return d->exec(QStringLiteral("INSERT OR REPLACE INTO import_bestand (leerling_id, bestand_hash, titel, instellingen, midi_pad, "
+                                  "aangemaakt) VALUES (?, ?, ?, ?, ?, ?)"),
+                   {profileId, r.hash, r.title, r.settingsJson, r.midiPath,
+                    (r.created.isValid() ? r.created : QDateTime::currentDateTimeUtc()).toString(Qt::ISODate)});
+}
+
+QList<ProfileStore::ImportRecord> ProfileStore::imports(int profileId) const
+{
+    QList<ImportRecord> out;
+    QSqlQuery q(d->db);
+    q.prepare(QStringLiteral("SELECT bestand_hash, titel, instellingen, midi_pad, aangemaakt FROM import_bestand "
+                             "WHERE leerling_id = ? ORDER BY aangemaakt DESC"));
+    q.addBindValue(profileId);
+    if (q.exec())
+        while (q.next())
+            out.append({q.value(0).toString(), q.value(1).toString(), q.value(2).toString(), q.value(3).toString(),
+                        QDateTime::fromString(q.value(4).toString(), Qt::ISODate)});
     return out;
 }
 

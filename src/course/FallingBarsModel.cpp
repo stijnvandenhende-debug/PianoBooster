@@ -63,8 +63,12 @@ bool FallingBarsModel::load(const QString& midiPath, QString* error)
 
     // fingers per hand, in playing order, from the annotation (checked against the pitches)
     QList<QPair<int, int>> annRight, annLeft;   // (pitch, finger)
-    QFile ann(annotationPathFor(midiPath));
-    if (!annotationPathFor(midiPath).isEmpty() && ann.open(QIODevice::ReadOnly)) {
+    // content files have their annotation in content/annotaties; an imported (simplified) file has it next to it
+    QString annotationPath = annotationPathFor(midiPath);
+    if (annotationPath.isEmpty() && midiPath.endsWith(QStringLiteral(".mid"), Qt::CaseInsensitive))
+        annotationPath = midiPath.left(midiPath.size() - 4) + QStringLiteral(".json");
+    QFile ann(annotationPath);
+    if (!annotationPath.isEmpty() && ann.open(QIODevice::ReadOnly)) {
         const QJsonArray notes = QJsonDocument::fromJson(ann.readAll()).object().value(QStringLiteral("noten")).toArray();
         for (const QJsonValue& v : notes) {
             const QJsonObject o = v.toObject();
