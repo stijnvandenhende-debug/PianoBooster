@@ -11,6 +11,9 @@
 #include "CourseSession.h"
 
 #include <QFileInfo>
+#include <QStandardPaths>
+
+#include "ExerciseMusic.h"
 
 #include <algorithm>
 
@@ -87,30 +90,33 @@ const Exercise* CourseSession::following(const Exercise& e, Track track) const
 
 QString CourseSession::musicPath(const Exercise& e, MusicProblem* problem, bool allowUnchecked) const
 {
+    Q_UNUSED(allowUnchecked);
     MusicProblem dummy;
     MusicProblem& prob = problem ? *problem : dummy;
     prob = MusicProblem::None;
     const Level* lv = m_curriculum.level(e.level);
+    if (!lv) {
+        prob = MusicProblem::NoMusic;
+        return QString();
+    }
+    // 1. a song with a file (only songs whose rights status is "vrij" are shipped)
     if (!e.songId.isEmpty()) {
         const Song* song = m_curriculum.song(e.songId);
-        const SongVersion* v = lv ? m_curriculum.versionFor(e.songId, lv->hand, lv->number()) : nullptr;
-        if (!song || !v) {
-            prob = MusicProblem::NoMusic;
-            return QString();
+        const SongVersion* v = m_curriculum.versionFor(e.songId, lv->hand, lv->number());
+        if (song && v && song->ships) {
+            const QString path = m_curriculum.absolutePath(v->midi);
+            if (QFileInfo::exists(path))
+                return path;
         }
-        if (!song->ships && !allowUnchecked) {
-            prob = MusicProblem::NotAvailable;
-            return QString();
-        }
-        return m_curriculum.absolutePath(v->midi);
     }
-    // generated reading exercises have their own file
-    const QString generated = m_curriculum.absolutePath(
-        QStringLiteral("midi/L%1/oefeningen/%2.mid").arg(lv ? lv->number() : 0, 2, 10, QLatin1Char('0')).arg(e.id));
-    if (QFileInfo::exists(generated))
-        return generated;
-    prob = MusicProblem::NoMusic;
-    return QString();
+    // 2. every other exercise (and songs that are not shipped, or have no file yet) gets music made from the
+    //    notes of the level, so that no exercise is ever without music
+    const double bpm = e.tempo > 0 ? e.tempo : (e.track == Track::Supported ? lv->startTempoSupported : lv->startTempo);
+    const QString folder = QStandardPaths::writableLocation(QStandardPaths::AppDataLocation) + QStringLiteral("/generated");
+    const QString path = writeExerciseMusic(m_curriculum, e, bpm, folder);
+    if (path.isEmpty())
+        prob = MusicProblem::NoMusic;
+    return path;
 }
 
 namespace {

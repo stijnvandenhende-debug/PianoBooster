@@ -190,6 +190,7 @@ SET( PIANOBOOSTER_SRCS
     course/SmfReader.cpp
     course/Simplifier.cpp
     course/Duo.cpp
+    course/ExerciseMusic.cpp
     course/FallingBarsModel.cpp
     course/PicoArt.cpp
     GlView.cpp

@@ -11,7 +11,7 @@ endif()
 find_package(${QT_PACKAGE_NAME} REQUIRED COMPONENTS Core Sql Test)
 
 set(COURSE_DIR ${CMAKE_CURRENT_LIST_DIR}/../src/course)
-set(COURSE_SRCS ${COURSE_DIR}/CourseRules.cpp ${COURSE_DIR}/Curriculum.cpp ${COURSE_DIR}/ProfileStore.cpp ${COURSE_DIR}/CourseSession.cpp ${COURSE_DIR}/SmfReader.cpp ${COURSE_DIR}/FallingBarsModel.cpp ${COURSE_DIR}/Simplifier.cpp ${COURSE_DIR}/Duo.cpp)
+set(COURSE_SRCS ${COURSE_DIR}/CourseRules.cpp ${COURSE_DIR}/Curriculum.cpp ${COURSE_DIR}/ProfileStore.cpp ${COURSE_DIR}/CourseSession.cpp ${COURSE_DIR}/SmfReader.cpp ${COURSE_DIR}/FallingBarsModel.cpp ${COURSE_DIR}/Simplifier.cpp ${COURSE_DIR}/Duo.cpp ${COURSE_DIR}/ExerciseMusic.cpp)
 set(CONTENT_DIR ${CMAKE_CURRENT_LIST_DIR}/../content)
 
 set(CMAKE_AUTOMOC ON)
@@ -35,6 +35,7 @@ pb_add_test(tst_smf)
 pb_add_test(tst_fallingbars)
 pb_add_test(tst_simplifier)
 pb_add_test(tst_duo)
+pb_add_test(tst_exercisemusic)
 
 # tst_bar needs the real bar counter and the MIDI file classes (static pulses-per-quarter-note)
 find_package(${QT_PACKAGE_NAME} REQUIRED COMPONENTS Gui Widgets)
