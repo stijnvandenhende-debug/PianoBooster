@@ -1,0 +1,126 @@
+{
+ "liedje": "arpeggio-a-klein",
+ "hand": "beide",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "RH",
+   "midi": 69,
+   "vinger": 1,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 1,
+   "hand": "RH",
+   "midi": 72,
+   "vinger": 2,
+   "naam": "C5",
+   "solfege": "do"
+  },
+  {
+   "index": 2,
+   "hand": "RH",
+   "midi": 76,
+   "vinger": 3,
+   "naam": "E5",
+   "solfege": "mi"
+  },
+  {
+   "index": 3,
+   "hand": "RH",
+   "midi": 81,
+   "vinger": 5,
+   "naam": "A5",
+   "solfege": "la"
+  },
+  {
+   "index": 4,
+   "hand": "RH",
+   "midi": 76,
+   "vinger": 3,
+   "naam": "E5",
+   "solfege": "mi"
+  },
+  {
+   "index": 5,
+   "hand": "RH",
+   "midi": 72,
+   "vinger": 2,
+   "naam": "C5",
+   "solfege": "do"
+  },
+  {
+   "index": 6,
+   "hand": "RH",
+   "midi": 69,
+   "vinger": 1,
+   "naam": "A4",
+   "solfege": "la"
+  },
+  {
+   "index": 7,
+   "hand": "LH",
+   "midi": 45,
+   "vinger": 5,
+   "naam": "A2",
+   "solfege": "la"
+  },
+  {
+   "index": 8,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 3,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 9,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 2,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 10,
+   "hand": "LH",
+   "midi": 57,
+   "vinger": 1,
+   "naam": "A3",
+   "solfege": "la"
+  },
+  {
+   "index": 11,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 2,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 3,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 13,
+   "hand": "LH",
+   "midi": 45,
+   "vinger": 5,
+   "naam": "A2",
+   "solfege": "la"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

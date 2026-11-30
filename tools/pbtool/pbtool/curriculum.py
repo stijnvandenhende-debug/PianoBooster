@@ -344,13 +344,37 @@ def version_index():
             label=v["label"], level=v["level"], hand=v["hand"], positie=v["position"], maten=S.bars_of(v),
             midi="midi/%s/%s.mid" % (S.level_dir(v), S.file_stem(v)),
             annotatie="annotaties/%s/%s.json" % (S.level_dir(v), S.file_stem(v)),
-            maatsoort="%d/%d" % v["time"], toonsoort="C", noten=len([n for n in v["notes"] if n[0] is not None])))
+            maatsoort="%d/%d" % v["time"], toonsoort="C", noten=sum(1 for _h, part in S.parts_of(v) for n in part if n[0] is not None)))
     return idx
+
+
+def _assign_technique_songs(pieces):
+    """Attach the technique pieces to their levels (and give levels with pieces full content)."""
+    by_id = {lv["id"]: lv for lv in L}
+    extra = {"32": ["ode-to-joy-bourdon", "jingle-bells-kwartbas"]}
+    for pc in pieces:
+        extra.setdefault(str(pc["level"]), [])
+        if pc["song"] not in extra[str(pc["level"])]:
+            extra[str(pc["level"])].append(pc["song"])
+    for lid, songs in extra.items():
+        lv = by_id[lid]
+        for sid in songs:
+            if sid not in lv["liedjes"]:
+                lv["liedjes"].append(sid)
+        lv["inhoud_status"] = "volledig"
 
 
 def build_curriculum():
     vidx = version_index()
-    library = build_library(vidx)
+    from . import technique
+    pieces = technique.pieces()
+    seen, tech = set(), []
+    for pc in pieces:
+        if pc["song"] not in seen:
+            seen.add(pc["song"])
+            tech.append((pc["song"], pc["title"].split(",")[0] if pc["label"] != "beide" else pc["title"], pc["level"]))
+    library = build_library(vidx, tech)
+    _assign_technique_songs(pieces)
     library_ids = {s["id"] for s in library}
     songs_by_id = {sid: vers for sid, vers in vidx.items()}
     levels = phase0_levels() + build_levels(library_ids)

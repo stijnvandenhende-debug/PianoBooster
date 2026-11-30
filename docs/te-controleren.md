@@ -21,32 +21,6 @@ brondata (`tools/pbtool/pbtool/`) en bouw opnieuw.
 
 ## Levels waarvan de melodieen nog geschreven moeten worden (skelet)
 
-- Level 23: Toonladder C groot met de linkerhand (B3 en C4)
-- Level 24: Basnoten en linkerhandpatronen
-- Level 25: Unisono in octaven
-- Level 26: Spiegelbeweging
-- Level 27: Bourdon
-- Level 28: Canon of ronde
-- Level 29: Kwartnoot-bas
-- Level 30: 3/4-bas
-- Level 31: Wisselen van taak
-- Level 32: Volledige tweehandige arrangementen
-- Level 33: Intervallen: terts en kwint
-- Level 34: Drieklank C groot
-- Level 35: G groot en G7
-- Level 36: F groot en de I-IV-V
-- Level 37: Omkeringen en vloeiende overgangen
-- Level 38: Kleine drieklanken Am, Dm, Em
-- Level 39: Begeleidingspatronen
-- Level 40: Liedbegeleiding
-- Level 41: G groot (F#), voortekens lezen
-- Level 42: F groot (Bb)
-- Level 43: D groot (F#, C#)
-- Level 44: A klein (natuurlijk en harmonisch)
-- Level 45: E klein en D klein, relatieve mineur
-- Level 46: Chromatische toonladder
-- Level 47: Arpeggio's
-- Level 48: Twee octaven en transponeren
 - Level 49: Frasering, legato, portato, staccato en het sustainpedaal
 - Level 50: Syncope, swingritme, punt-achtste met zestiende
 - Level 51: Zestiende noten, triolen en 6/8-maat
@@ -71,3 +45,16 @@ brondata (`tools/pbtool/pbtool/`) en bouw opnieuw.
 - Twinkle Twinkle LH-akkoordenschema (level 29): voorstel in het document, controleren bij opname.
 - Frere Jacques slot C G C: komt in level 10 (lage G), nog niet opgenomen.
 - Alle eendjes: het document vraagt zelf om controle tegen de bladmuziek.
+
+## Technische oefeningen (levels 11-48, `tools/pbtool/pbtool/technique*.py`)
+
+Opgebouwd uit noten en vingerzettingen die het document zelf uitschrijft (eigen werk, status `vrij`).
+Keuzes die het document niet vastlegt en die een leraar moet bevestigen:
+
+- Level 15, chromatisch begin: vingers 1-3-1-3-1 (document zegt alleen "vinger 1-2-3").
+- Level 37, omkeringen LH op B D G: vingers 5-2-1 (voorstel; het document geeft alleen RH 1-2-5).
+- Level 46, chromatische toonladder: witte toets duim, zwarte toets vinger 3, ook in de linkerhand.
+- Level 27, bourdon bij Ode to Joy: G in maat 4 en 8, C in de andere maten (het document noemt alleen de eerste zin).
+- Level 28, ronde: de linkerhand begint twee maten later, een octaaf lager; totale lengte 6 maten.
+- Level 30, 3/4-bas: eigen oefening (LH tel 1, RH tikt 1-2-3); *Happy Birthday* zit er niet in (rechten).
+- Levels 49-60 (pedaal, swing, 6/8, 7e-akkoorden, repertoire, blad lezen, gehoor, improvisatie, examen) hebben nog geen oefenmateriaal.

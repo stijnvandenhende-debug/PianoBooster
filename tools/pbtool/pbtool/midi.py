@@ -31,40 +31,62 @@ def _track(events):
     return b"MTrk" + struct.pack(">I", len(body)) + body
 
 
-def build_midi(notes, bpm=60, numerator=4, denominator=4, name="", lyrics=None,
-               program=0, channel=0, ticks=TICKS, velocity=64):
-    """Return the bytes of a one-melody type-1 file (conductor track + note track).
-
-    notes: list of (pitch or None for rest, beats[, ...]); beats are quarter notes.
-    lyrics: optional dict {note_index: text}, written as lyric meta events (0x05).
-    Rests are encoded as time gaps.
-    """
-    lyrics = lyrics or {}
-    tempo = int(round(60_000_000 / bpm))
-    dd = {1: 0, 2: 1, 4: 2, 8: 3, 16: 4}[denominator]
-    cond = [
-        _meta(0, 0x03, b"conductor"),
-        _meta(0, 0x51, tempo.to_bytes(3, "big")),
-        _meta(0, 0x58, bytes([numerator, dd, 24, 8])),
-    ]
-    trk = []
-    if name:
-        trk.append(_meta(0, 0x03, name.encode("utf-8")))
-    trk.append(bytes([0x00, 0xC0 | channel, program]))
-    gap = 0
+def _note_events(notes, channel, velocity, ticks, lyrics):
+    """Track body events for [(pitch|[pitches]|None, beats, ...)]; a list of pitches is a chord."""
+    ev, gap = [], 0
     for idx, item in enumerate(notes):
         pitch, beats = item[0], item[1]
         length = int(round(beats * ticks))
         if pitch is None:
             gap += length
             continue
+        pitches = list(pitch) if isinstance(pitch, (list, tuple)) else [pitch]
         if idx in lyrics:
-            trk.append(_meta(gap, 0x05, lyrics[idx].encode("utf-8")))
+            ev.append(_meta(gap, 0x05, lyrics[idx].encode("utf-8")))
             gap = 0
-        trk.append(_vlq(gap) + bytes([0x90 | channel, pitch, velocity]))
-        trk.append(_vlq(length) + bytes([0x80 | channel, pitch, 0]))
+        for k, p in enumerate(pitches):
+            ev.append(_vlq(gap if k == 0 else 0) + bytes([0x90 | channel, p, velocity]))
+        for k, p in enumerate(pitches):
+            ev.append(_vlq(length if k == 0 else 0) + bytes([0x80 | channel, p, 0]))
         gap = 0
-    return b"MThd" + struct.pack(">IHHH", 6, 1, 2, ticks) + _track(cond) + _track(trk)
+    return ev
+
+
+def build_midi_tracks(tracks, bpm=60, numerator=4, denominator=4, name="", ticks=TICKS, velocity=64):
+    """Type-1 file with a conductor track and one track per part.
+
+    tracks: list of dict(notes=[(pitch|[pitches]|None, beats, ...)], channel=int, name=str, program=int,
+    lyrics={index: text}). A list of pitches is a chord. Right hand first, then left hand.
+    """
+    tempo = int(round(60_000_000 / bpm))
+    dd = {1: 0, 2: 1, 4: 2, 8: 3, 16: 4}[denominator]
+    cond = [
+        _meta(0, 0x03, (name or "conductor").encode("utf-8")),
+        _meta(0, 0x51, tempo.to_bytes(3, "big")),
+        _meta(0, 0x58, bytes([numerator, dd, 24, 8])),
+    ]
+    chunks = [_track(cond)]
+    for tr in tracks:
+        ch = tr.get("channel", 0)
+        body = []
+        if tr.get("name"):
+            body.append(_meta(0, 0x03, tr["name"].encode("utf-8")))
+        body.append(bytes([0x00, 0xC0 | ch, tr.get("program", 0)]))
+        body += _note_events(tr["notes"], ch, velocity, ticks, tr.get("lyrics") or {})
+        chunks.append(_track(body))
+    return b"MThd" + struct.pack(">IHHH", 6, 1, len(chunks), ticks) + b"".join(chunks)
+
+
+def build_midi(notes, bpm=60, numerator=4, denominator=4, name="", lyrics=None,
+               program=0, channel=0, ticks=TICKS, velocity=64):
+    """Return the bytes of a one-melody type-1 file (conductor track + note track).
+
+    notes: list of (pitch or None for rest, beats[, ...]); beats are quarter notes; a list of pitches
+    is a chord. lyrics: optional dict {note_index: text}, written as lyric meta events (0x05).
+    """
+    return build_midi_tracks([dict(notes=notes, channel=channel, name=name, program=program, lyrics=lyrics)],
+                             bpm=bpm, numerator=numerator, denominator=denominator, name="", ticks=ticks,
+                             velocity=velocity)
 
 
 def write_midi(path, notes, **kwargs):

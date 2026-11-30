@@ -11,6 +11,7 @@
  "noten": [
   {
    "index": 0,
+   "hand": "RH",
    "midi": 60,
    "vinger": 1,
    "naam": "C4",
@@ -18,6 +19,7 @@
   },
   {
    "index": 1,
+   "hand": "RH",
    "midi": 60,
    "vinger": 1,
    "naam": "C4",
@@ -25,6 +27,7 @@
   },
   {
    "index": 2,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -32,6 +35,7 @@
   },
   {
    "index": 3,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -39,6 +43,7 @@
   },
   {
    "index": 4,
+   "hand": "RH",
    "midi": 69,
    "vinger": 5,
    "naam": "A4",
@@ -46,6 +51,7 @@
   },
   {
    "index": 5,
+   "hand": "RH",
    "midi": 69,
    "vinger": 5,
    "naam": "A4",
@@ -53,6 +59,7 @@
   },
   {
    "index": 6,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -60,6 +67,7 @@
   },
   {
    "index": 7,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -67,6 +75,7 @@
   },
   {
    "index": 8,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -74,6 +83,7 @@
   },
   {
    "index": 9,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -81,6 +91,7 @@
   },
   {
    "index": 10,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -88,6 +99,7 @@
   },
   {
    "index": 11,
+   "hand": "RH",
    "midi": 62,
    "vinger": 2,
    "naam": "D4",
@@ -95,6 +107,7 @@
   },
   {
    "index": 12,
+   "hand": "RH",
    "midi": 62,
    "vinger": 2,
    "naam": "D4",
@@ -102,6 +115,7 @@
   },
   {
    "index": 13,
+   "hand": "RH",
    "midi": 60,
    "vinger": 1,
    "naam": "C4",
@@ -109,6 +123,7 @@
   },
   {
    "index": 14,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -116,6 +131,7 @@
   },
   {
    "index": 15,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -123,6 +139,7 @@
   },
   {
    "index": 16,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -130,6 +147,7 @@
   },
   {
    "index": 17,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -137,6 +155,7 @@
   },
   {
    "index": 18,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -144,6 +163,7 @@
   },
   {
    "index": 19,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -151,6 +171,7 @@
   },
   {
    "index": 20,
+   "hand": "RH",
    "midi": 62,
    "vinger": 2,
    "naam": "D4",
@@ -158,6 +179,7 @@
   },
   {
    "index": 21,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -165,6 +187,7 @@
   },
   {
    "index": 22,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -172,6 +195,7 @@
   },
   {
    "index": 23,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -179,6 +203,7 @@
   },
   {
    "index": 24,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -186,6 +211,7 @@
   },
   {
    "index": 25,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -193,6 +219,7 @@
   },
   {
    "index": 26,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -200,6 +227,7 @@
   },
   {
    "index": 27,
+   "hand": "RH",
    "midi": 62,
    "vinger": 2,
    "naam": "D4",
@@ -207,6 +235,7 @@
   },
   {
    "index": 28,
+   "hand": "RH",
    "midi": 60,
    "vinger": 1,
    "naam": "C4",
@@ -214,6 +243,7 @@
   },
   {
    "index": 29,
+   "hand": "RH",
    "midi": 60,
    "vinger": 1,
    "naam": "C4",
@@ -221,6 +251,7 @@
   },
   {
    "index": 30,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -228,6 +259,7 @@
   },
   {
    "index": 31,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -235,6 +267,7 @@
   },
   {
    "index": 32,
+   "hand": "RH",
    "midi": 69,
    "vinger": 5,
    "naam": "A4",
@@ -242,6 +275,7 @@
   },
   {
    "index": 33,
+   "hand": "RH",
    "midi": 69,
    "vinger": 5,
    "naam": "A4",
@@ -249,6 +283,7 @@
   },
   {
    "index": 34,
+   "hand": "RH",
    "midi": 67,
    "vinger": 5,
    "naam": "G4",
@@ -256,6 +291,7 @@
   },
   {
    "index": 35,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -263,6 +299,7 @@
   },
   {
    "index": 36,
+   "hand": "RH",
    "midi": 65,
    "vinger": 4,
    "naam": "F4",
@@ -270,6 +307,7 @@
   },
   {
    "index": 37,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -277,6 +315,7 @@
   },
   {
    "index": 38,
+   "hand": "RH",
    "midi": 64,
    "vinger": 3,
    "naam": "E4",
@@ -284,6 +323,7 @@
   },
   {
    "index": 39,
+   "hand": "RH",
    "midi": 62,
    "vinger": 2,
    "naam": "D4",
@@ -291,6 +331,7 @@
   },
   {
    "index": 40,
+   "hand": "RH",
    "midi": 62,
    "vinger": 2,
    "naam": "D4",
@@ -298,6 +339,7 @@
   },
   {
    "index": 41,
+   "hand": "RH",
    "midi": 60,
    "vinger": 1,
    "naam": "C4",

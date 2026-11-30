@@ -182,9 +182,24 @@ def build_version(song_id, label, melody_id, hand, position, shift, level):
 
 
 def all_versions():
-    return [build_version(*v) for v in VERSIONS]
+    """Melody versions of the document plus the technique pieces (scales, chords, patterns)."""
+    from . import technique
+    out = [build_version(*v) for v in VERSIONS]
+    for piece in technique.pieces():
+        hand = piece["label"] if piece["label"] in ("RH", "LH") else "beide"
+        out.append(dict(song=piece["song"], label=piece["label"], melody=None, hand=hand, position="",
+                        level=piece["level"], time=piece["time"], notes=piece["notes"], parts=piece["parts"],
+                        title=piece["title"]))
+    return out
+
+
+def parts_of(version):
+    """[(hand, notes)] for a version; melody versions have a single part."""
+    if "parts" in version:
+        return [(p["hand"], p["notes"]) for p in version["parts"]]
+    return [(version["hand"], version["notes"])]
 
 
 def bars_of(version):
     num, den = version["time"]
-    return sum(n[1] for n in version["notes"]) / (num * 4 / den)
+    return max(sum(n[1] for n in notes) for _h, notes in parts_of(version)) / (num * 4 / den)

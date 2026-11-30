@@ -168,8 +168,8 @@ def _check_version_files(song, version, level, content_dir):
         return ["%s: unreadable MIDI: %s" % (tag, exc)]
     with open(ann_path, encoding="utf-8") as fh:
         ann = json.load(fh)
-    pitches = [n[2] for n in parsed["notes"]]
-    ann_pitches = [n["midi"] for n in ann["noten"]]
+    pitches = sorted(n[2] for n in parsed["notes"])
+    ann_pitches = sorted(n["midi"] for n in ann["noten"])
     if pitches != ann_pitches:
         errors.append("%s: MIDI notes differ from annotation notes" % tag)
     known = set(level["bekende_noten"])

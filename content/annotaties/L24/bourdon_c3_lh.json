@@ -1,0 +1,46 @@
+{
+ "liedje": "bourdon-c3",
+ "hand": "LH",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 2,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 3,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

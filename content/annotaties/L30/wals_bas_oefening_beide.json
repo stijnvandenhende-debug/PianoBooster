@@ -1,0 +1,142 @@
+{
+ "liedje": "wals-bas-oefening",
+ "hand": "beide",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 2,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 3,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 4,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 5,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 6,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 7,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 8,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 9,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 10,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 11,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 13,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 14,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 15,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

@@ -1,0 +1,238 @@
+{
+ "liedje": "drieklank-c-groot",
+ "hand": "beide",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 2,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 3,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 4,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 5,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 6,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 7,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 8,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 9,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 10,
+   "hand": "RH",
+   "midi": 60,
+   "vinger": 1,
+   "naam": "C4",
+   "solfege": "do"
+  },
+  {
+   "index": 11,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 12,
+   "hand": "RH",
+   "midi": 67,
+   "vinger": 5,
+   "naam": "G4",
+   "solfege": "sol"
+  },
+  {
+   "index": 13,
+   "hand": "RH",
+   "midi": 64,
+   "vinger": 3,
+   "naam": "E4",
+   "solfege": "mi"
+  },
+  {
+   "index": 14,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 15,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 16,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 17,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 18,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 19,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 20,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 21,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 22,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 23,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 24,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 25,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  },
+  {
+   "index": 26,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 27,
+   "hand": "LH",
+   "midi": 52,
+   "vinger": 3,
+   "naam": "E3",
+   "solfege": "mi"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

@@ -1,0 +1,142 @@
+{
+ "liedje": "basnoten-grondtoon-kwint",
+ "hand": "LH",
+ "startpositie": {},
+ "noten": [
+  {
+   "index": 0,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 1,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 2,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 3,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 4,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 5,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 6,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 7,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 8,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 9,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 10,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 11,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 12,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 13,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  },
+  {
+   "index": 14,
+   "hand": "LH",
+   "midi": 48,
+   "vinger": 5,
+   "naam": "C3",
+   "solfege": "do"
+  },
+  {
+   "index": 15,
+   "hand": "LH",
+   "midi": 55,
+   "vinger": 1,
+   "naam": "G3",
+   "solfege": "sol"
+  }
+ ],
+ "tips": [
+  {
+   "vanaf": 0,
+   "tekst": "Pols vlak, vingers gebogen."
+  }
+ ],
+ "licentie": "CC BY 4.0 (eigen arrangement)"
+}

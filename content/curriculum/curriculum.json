@@ -908,7 +908,9 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
+   "liedjes": [
+    "toonladder-c-groot"
+   ],
    "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
@@ -1022,7 +1024,9 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
+   "liedjes": [
+    "vijfvingerpositie-d"
+   ],
    "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
@@ -1076,7 +1080,9 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
+   "liedjes": [
+    "vijfvingerpositie-f"
+   ],
    "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
@@ -1137,7 +1143,9 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
+   "liedjes": [
+    "chromatisch-begin"
+   ],
    "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
@@ -1543,8 +1551,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-c-groot"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1594,8 +1604,12 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "basnoten-grondtoon-kwint",
+    "bourdon-c3",
+    "gebroken-akkoord-c-links"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1657,8 +1671,11 @@
    "starttempo": 54,
    "starttempo_ondersteund": 39,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-c-groot",
+    "octaven-samen"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1720,8 +1737,10 @@
    "starttempo": 54,
    "starttempo_ondersteund": 39,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "spiegelbeweging"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1783,8 +1802,12 @@
    "starttempo": 54,
    "starttempo_ondersteund": 39,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "ode-to-joy-bourdon",
+    "au-clair-bourdon",
+    "mary-bourdon"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1846,8 +1869,10 @@
    "starttempo": 54,
    "starttempo_ondersteund": 39,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "canon-frere-jacques"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1909,8 +1934,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "jingle-bells-kwartbas"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -1972,8 +1999,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "wals-bas-oefening"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2035,8 +2064,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "ode-to-joy-melodie-links"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2098,8 +2129,11 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "ode-to-joy-bourdon",
+    "jingle-bells-kwartbas"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2162,8 +2196,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "intervallen-terts-kwint"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2226,8 +2262,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "drieklank-c-groot"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2289,8 +2327,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "c-en-g7-wisselen"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2353,8 +2393,10 @@
    "starttempo": 60,
    "starttempo_ondersteund": 45,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "c-f-c-g7-c"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2416,8 +2458,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "omkeringen-c-f-g-c"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2479,8 +2523,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "kleine-drieklanken"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2545,8 +2591,13 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "begeleiding-blok",
+    "begeleiding-gebroken",
+    "begeleiding-alberti",
+    "begeleiding-wals"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2608,8 +2659,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "leadsheet-c-f-g7-c"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2671,8 +2724,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-g-groot"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2734,8 +2789,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-f-groot"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2797,8 +2854,10 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-d-groot"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2860,8 +2919,11 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-a-klein-natuurlijk",
+    "toonladder-a-klein-harmonisch"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2923,8 +2985,11 @@
    "starttempo": 66,
    "starttempo_ondersteund": 51,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-e-klein-natuurlijk",
+    "toonladder-d-klein-natuurlijk"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -2986,8 +3051,12 @@
    "starttempo": 72,
    "starttempo_ondersteund": 57,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-a-groot",
+    "toonladder-e-groot",
+    "toonladder-chromatisch"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -3049,8 +3118,15 @@
    "starttempo": 72,
    "starttempo_ondersteund": 57,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-bes-groot",
+    "toonladder-es-groot",
+    "arpeggio-c",
+    "arpeggio-g",
+    "arpeggio-f",
+    "arpeggio-a-klein"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -3112,8 +3188,10 @@
    "starttempo": 72,
    "starttempo_ondersteund": 57,
    "drempel": 80,
-   "liedjes": [],
-   "inhoud_status": "skelet",
+   "liedjes": [
+    "toonladder-c-twee-octaven"
+   ],
+   "inhoud_status": "volledig",
    "let_op": null,
    "sublevels": [
     "A",
@@ -14948,10 +15026,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L11-11B-S07",
@@ -15163,10 +15240,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L11-11C-S12",
@@ -15598,9 +15674,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L11-11B-06",
@@ -15612,9 +15694,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L11-11B-07",
@@ -15748,9 +15848,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L11-11C-03",
@@ -15762,9 +15869,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L11-11C-04",
@@ -15885,7 +16010,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -15899,7 +16024,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -17308,10 +17433,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L13-13B-S07",
@@ -17526,10 +17650,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L13-13C-S12",
@@ -17912,9 +18035,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L13-13B-06",
@@ -17926,9 +18055,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L13-13B-07",
@@ -18054,9 +18201,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L13-13C-03",
@@ -18068,9 +18222,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L13-13C-04",
@@ -18193,7 +18365,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -18207,7 +18379,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-d",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -18410,10 +18582,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L14-14B-S07",
@@ -18631,10 +18802,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L14-14C-S12",
@@ -19022,9 +19192,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L14-14B-06",
@@ -19036,9 +19212,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L14-14B-07",
@@ -19165,9 +19359,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L14-14C-03",
@@ -19179,9 +19380,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L14-14C-04",
@@ -19306,7 +19525,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -19320,7 +19539,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "vijfvingerpositie-f",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -19530,10 +19749,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L15-15B-S07",
@@ -19757,10 +19975,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L15-15C-S12",
@@ -20164,9 +20381,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L15-15B-06",
@@ -20178,9 +20401,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L15-15B-07",
@@ -20310,9 +20551,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L15-15C-03",
@@ -20324,9 +20572,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L15-15C-04",
@@ -20455,7 +20721,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -20469,7 +20735,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "chromatisch-begin",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -27880,7 +28146,13 @@
    "naam": "Kennismaking",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27894,7 +28166,13 @@
    "naam": "Zien en benoemen",
    "modus": "quiz",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27908,7 +28186,13 @@
    "naam": "Eenzame noot",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27922,7 +28206,45 @@
    "naam": "Buurnoten",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27936,7 +28258,45 @@
    "naam": "Leesreeks 1",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27951,10 +28311,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L23-23B-S07",
@@ -27965,7 +28324,45 @@
    "naam": "Sprongen en combinaties",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 4,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27979,7 +28376,31 @@
    "naam": "Ritme-oefening",
    "modus": "ritme",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "maten": 4,
+    "maatsoort": "4/4",
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ]
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -27993,7 +28414,45 @@
    "naam": "Leesreeks 2",
    "modus": "tempo",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28007,7 +28466,45 @@
    "naam": "Herhalingsmix",
    "modus": "mix",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28022,10 +28519,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L23-23C-S12",
@@ -28052,7 +28548,13 @@
    "naam": "Luisteren",
    "modus": "luister",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
@@ -28066,7 +28568,13 @@
    "naam": "Handzetting voelen",
    "modus": "voel",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
@@ -28080,7 +28588,13 @@
    "naam": "Kennismaking",
    "modus": "wacht",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28095,7 +28609,13 @@
    "naam": "Zien en benoemen",
    "modus": "quiz",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28109,7 +28629,23 @@
    "naam": "Echo",
    "modus": "echo",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "lengtes": [
+     2,
+     3
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true,
@@ -28127,7 +28663,13 @@
    "naam": "Eenzame noot",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28141,7 +28683,13 @@
    "naam": "Mini-quiz A",
    "modus": "quiz",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28157,7 +28705,45 @@
    "naam": "Buurparen",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28171,7 +28757,45 @@
    "naam": "Trap",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28185,7 +28809,23 @@
    "naam": "Echo van 3 noten",
    "modus": "echo",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "lengtes": [
+     2,
+     3
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true,
@@ -28202,7 +28842,45 @@
    "naam": "Leesreeks 1",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28217,9 +28895,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L23-23B-06",
@@ -28231,9 +28915,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L23-23B-07",
@@ -28244,7 +28946,45 @@
    "naam": "Sprongen",
    "modus": "wacht",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 4,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28258,7 +28998,13 @@
    "naam": "Mini-quiz B",
    "modus": "quiz",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28274,7 +29020,31 @@
    "naam": "Ritme klappen",
    "modus": "ritme",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "maten": 4,
+    "maatsoort": "4/4",
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ]
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
@@ -28289,9 +29059,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L23-23C-03",
@@ -28303,9 +29080,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L23-23C-04",
@@ -28316,7 +29111,45 @@
    "naam": "Leesreeks 2",
    "modus": "tempo",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28330,7 +29163,45 @@
    "naam": "Herhalingsmix",
    "modus": "mix",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28346,7 +29217,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -28360,7 +29231,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -28393,7 +29264,19 @@
    "naam": "Kennismaking",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28407,7 +29290,19 @@
    "naam": "Zien en benoemen",
    "modus": "quiz",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28421,7 +29316,19 @@
    "naam": "Eenzame noot",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28435,7 +29342,45 @@
    "naam": "Buurnoten",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28449,7 +29394,45 @@
    "naam": "Leesreeks 1",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28464,10 +29447,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "basnoten-grondtoon-kwint",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L24-24B-S07",
@@ -28478,7 +29460,45 @@
    "naam": "Sprongen en combinaties",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 4,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28492,7 +29512,31 @@
    "naam": "Ritme-oefening",
    "modus": "ritme",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "maten": 4,
+    "maatsoort": "4/4",
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ]
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28506,7 +29550,45 @@
    "naam": "Leesreeks 2",
    "modus": "tempo",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28520,7 +29602,45 @@
    "naam": "Herhalingsmix",
    "modus": "mix",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 66,
    "optioneel_voor_snel_spoor": false
@@ -28535,10 +29655,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "bourdon-c3",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L24-24C-S12",
@@ -28565,7 +29684,19 @@
    "naam": "Luisteren",
    "modus": "luister",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
@@ -28579,7 +29710,19 @@
    "naam": "Handzetting voelen",
    "modus": "voel",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
@@ -28593,7 +29736,19 @@
    "naam": "Kennismaking",
    "modus": "wacht",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28608,7 +29763,19 @@
    "naam": "Zien en benoemen",
    "modus": "quiz",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28622,7 +29789,23 @@
    "naam": "Echo",
    "modus": "echo",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "lengtes": [
+     2,
+     3
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true,
@@ -28640,7 +29823,19 @@
    "naam": "Eenzame noot",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28654,7 +29849,19 @@
    "naam": "Mini-quiz A",
    "modus": "quiz",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28670,7 +29877,45 @@
    "naam": "Buurparen",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28684,7 +29929,45 @@
    "naam": "Trap",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28698,7 +29981,23 @@
    "naam": "Echo van 3 noten",
    "modus": "echo",
    "hulpniveau_standaard": 3,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "lengtes": [
+     2,
+     3
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true,
@@ -28715,7 +30014,45 @@
    "naam": "Leesreeks 1",
    "modus": "wacht",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28730,9 +30067,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "basnoten-grondtoon-kwint",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L24-24B-06",
@@ -28744,9 +30087,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "basnoten-grondtoon-kwint",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L24-24B-07",
@@ -28757,7 +30130,45 @@
    "naam": "Sprongen",
    "modus": "wacht",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 4,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28771,7 +30182,19 @@
    "naam": "Mini-quiz B",
    "modus": "quiz",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28787,7 +30210,31 @@
    "naam": "Ritme klappen",
    "modus": "ritme",
    "hulpniveau_standaard": 2,
-   "generator": null,
+   "generator": {
+    "maten": 4,
+    "maatsoort": "4/4",
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ]
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
@@ -28802,9 +30249,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "bourdon-c3",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L24-24C-03",
@@ -28816,9 +30270,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "bourdon-c3",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L24-24C-04",
@@ -28829,7 +30301,45 @@
    "naam": "Leesreeks 2",
    "modus": "tempo",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
@@ -28843,7 +30353,45 @@
    "naam": "Herhalingsmix",
    "modus": "mix",
    "hulpniveau_standaard": 1,
-   "generator": null,
+   "generator": {
+    "noten": [
+     48,
+     50,
+     52,
+     53,
+     55,
+     57,
+     59,
+     60
+    ],
+    "maten": 4,
+    "maatsoort": "4/4",
+    "max_stap": 2,
+    "ritmes": [
+     [
+      "k",
+      "k",
+      "h"
+     ],
+     [
+      "h",
+      "k",
+      "k"
+     ],
+     [
+      "w"
+     ],
+     [
+      "k",
+      "k",
+      "k",
+      "k"
+     ]
+    ],
+    "begin_op": 48,
+    "einde_op": 48,
+    "positie": "C-LH"
+   },
    "liedje": null,
    "tempo": 51,
    "optioneel_voor_snel_spoor": false,
@@ -28859,7 +30407,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "gebroken-akkoord-c-links",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -28873,7 +30421,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "basnoten-grondtoon-kwint",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -28977,10 +30525,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L25-25B-S07",
@@ -29048,10 +30595,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "octaven-samen",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L25-25C-S12",
@@ -29243,9 +30789,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L25-25B-06",
@@ -29257,9 +30809,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L25-25B-07",
@@ -29315,9 +30885,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "octaven-samen",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L25-25C-03",
@@ -29329,9 +30906,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "octaven-samen",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L25-25C-04",
@@ -29372,7 +30967,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "octaven-samen",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -29386,7 +30981,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-groot",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -29490,10 +31085,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L26-26B-S07",
@@ -29561,10 +31155,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L26-26C-S12",
@@ -29756,9 +31349,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L26-26B-06",
@@ -29770,9 +31369,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L26-26B-07",
@@ -29828,9 +31445,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L26-26C-03",
@@ -29842,9 +31466,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     3
+    ],
+    [
+     1,
+     3
+    ],
+    [
+     1,
+     3
+    ]
+   ]
   },
   {
    "id": "L26-26C-04",
@@ -29885,7 +31527,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -29899,7 +31541,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "spiegelbeweging",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -30003,10 +31645,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L27-27B-S07",
@@ -30074,10 +31715,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "au-clair-bourdon",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L27-27C-S12",
@@ -30269,9 +31909,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L27-27B-06",
@@ -30283,9 +31929,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L27-27B-07",
@@ -30341,9 +32017,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "au-clair-bourdon",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L27-27C-03",
@@ -30355,9 +32038,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "au-clair-bourdon",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L27-27C-04",
@@ -30398,7 +32099,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "mary-bourdon",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -30412,7 +32113,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -30516,10 +32217,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L28-28B-S07",
@@ -30587,10 +32287,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 54,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L28-28C-S12",
@@ -30782,9 +32481,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L28-28B-06",
@@ -30796,9 +32501,31 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ]
+   ]
   },
   {
    "id": "L28-28B-07",
@@ -30854,9 +32581,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L28-28C-03",
@@ -30868,9 +32602,31 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 39,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     6
+    ]
+   ]
   },
   {
    "id": "L28-28C-04",
@@ -30911,7 +32667,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -30925,7 +32681,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "canon-frere-jacques",
    "tempo": 39,
    "optioneel_voor_snel_spoor": false
   },
@@ -31029,10 +32785,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L29-29B-S07",
@@ -31100,10 +32855,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L29-29C-S12",
@@ -31295,9 +33049,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L29-29B-06",
@@ -31309,9 +33069,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L29-29B-07",
@@ -31367,9 +33145,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L29-29C-03",
@@ -31381,9 +33166,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L29-29C-04",
@@ -31424,7 +33227,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -31438,7 +33241,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -31542,10 +33345,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L30-30B-S07",
@@ -31613,10 +33415,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L30-30C-S12",
@@ -31808,9 +33609,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L30-30B-06",
@@ -31822,9 +33629,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L30-30B-07",
@@ -31880,9 +33705,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L30-30C-03",
@@ -31894,9 +33726,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L30-30C-04",
@@ -31937,7 +33787,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -31951,7 +33801,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "wals-bas-oefening",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -32055,10 +33905,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L31-31B-S07",
@@ -32126,10 +33975,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L31-31C-S12",
@@ -32321,9 +34169,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L31-31B-06",
@@ -32335,9 +34189,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L31-31B-07",
@@ -32393,9 +34277,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L31-31C-03",
@@ -32407,9 +34298,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L31-31C-04",
@@ -32450,7 +34371,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -32464,7 +34385,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-melodie-links",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -32568,10 +34489,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L32-32B-S07",
@@ -32639,10 +34559,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L32-32C-S12",
@@ -32834,9 +34753,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L32-32B-06",
@@ -32848,9 +34773,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L32-32B-07",
@@ -32906,9 +34861,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L32-32C-03",
@@ -32920,9 +34882,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L32-32C-04",
@@ -32963,7 +34943,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "jingle-bells-kwartbas",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -32977,7 +34957,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "ode-to-joy-bourdon",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -33081,10 +35061,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L33-33B-S07",
@@ -33152,10 +35131,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L33-33C-S12",
@@ -33347,9 +35325,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L33-33B-06",
@@ -33361,9 +35345,19 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
   },
   {
    "id": "L33-33B-07",
@@ -33419,9 +35413,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L33-33C-03",
@@ -33433,9 +35434,19 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     1,
+     2
+    ]
+   ]
   },
   {
    "id": "L33-33C-04",
@@ -33476,7 +35487,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -33490,7 +35501,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "intervallen-terts-kwint",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -33594,10 +35605,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L34-34B-S07",
@@ -33665,10 +35675,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L34-34C-S12",
@@ -33860,9 +35869,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L34-34B-06",
@@ -33874,9 +35889,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L34-34B-07",
@@ -33932,9 +35965,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L34-34C-03",
@@ -33946,9 +35986,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L34-34C-04",
@@ -33989,7 +36047,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -34003,7 +36061,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "drieklank-c-groot",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -34107,10 +36165,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L35-35B-S07",
@@ -34178,10 +36235,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L35-35C-S12",
@@ -34373,9 +36429,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L35-35B-06",
@@ -34387,7 +36449,7 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 45,
    "optioneel_voor_snel_spoor": true
   },
@@ -34445,9 +36507,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L35-35C-03",
@@ -34459,7 +36528,7 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 45,
    "optioneel_voor_snel_spoor": true
   },
@@ -34502,7 +36571,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -34516,7 +36585,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-en-g7-wisselen",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -34620,10 +36689,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L36-36B-S07",
@@ -34691,10 +36759,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 60,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L36-36C-S12",
@@ -34886,9 +36953,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L36-36B-06",
@@ -34900,7 +36973,7 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 45,
    "optioneel_voor_snel_spoor": true
   },
@@ -34958,9 +37031,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 45,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L36-36C-03",
@@ -34972,7 +37052,7 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 45,
    "optioneel_voor_snel_spoor": true
   },
@@ -35015,7 +37095,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -35029,7 +37109,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "c-f-c-g7-c",
    "tempo": 45,
    "optioneel_voor_snel_spoor": false
   },
@@ -35133,10 +37213,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L37-37B-S07",
@@ -35204,10 +37283,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L37-37C-S12",
@@ -35399,9 +37477,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L37-37B-06",
@@ -35413,9 +37497,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L37-37B-07",
@@ -35471,9 +37573,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L37-37C-03",
@@ -35485,9 +37594,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L37-37C-04",
@@ -35528,7 +37655,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -35542,7 +37669,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "omkeringen-c-f-g-c",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -35646,10 +37773,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L38-38B-S07",
@@ -35717,10 +37843,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L38-38C-S12",
@@ -35912,9 +38037,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L38-38B-06",
@@ -35926,9 +38057,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L38-38B-07",
@@ -35984,9 +38133,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L38-38C-03",
@@ -35998,9 +38154,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L38-38C-04",
@@ -36041,7 +38215,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -36055,7 +38229,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "kleine-drieklanken",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -36159,10 +38333,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-blok",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L39-39B-S07",
@@ -36230,10 +38403,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-gebroken",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L39-39C-S12",
@@ -36425,9 +38597,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-blok",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L39-39B-06",
@@ -36439,7 +38617,7 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-blok",
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
   },
@@ -36497,9 +38675,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-gebroken",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L39-39C-03",
@@ -36511,7 +38696,7 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-gebroken",
    "tempo": 51,
    "optioneel_voor_snel_spoor": true
   },
@@ -36554,7 +38739,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-alberti",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -36568,7 +38753,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "begeleiding-blok",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -36672,10 +38857,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L40-40B-S07",
@@ -36743,10 +38927,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L40-40C-S12",
@@ -36938,9 +39121,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L40-40B-06",
@@ -36952,9 +39141,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L40-40B-07",
@@ -37010,9 +39217,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L40-40C-03",
@@ -37024,9 +39238,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L40-40C-04",
@@ -37067,7 +39299,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -37081,7 +39313,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "leadsheet-c-f-g7-c",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -37185,10 +39417,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L41-41B-S07",
@@ -37256,10 +39487,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L41-41C-S12",
@@ -37451,9 +39681,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L41-41B-06",
@@ -37465,9 +39701,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L41-41B-07",
@@ -37523,9 +39777,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L41-41C-03",
@@ -37537,9 +39798,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L41-41C-04",
@@ -37580,7 +39859,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -37594,7 +39873,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-g-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -37698,10 +39977,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L42-42B-S07",
@@ -37769,10 +40047,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L42-42C-S12",
@@ -37964,9 +40241,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L42-42B-06",
@@ -37978,9 +40261,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L42-42B-07",
@@ -38036,9 +40337,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L42-42C-03",
@@ -38050,9 +40358,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L42-42C-04",
@@ -38093,7 +40419,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -38107,7 +40433,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-f-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -38211,10 +40537,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L43-43B-S07",
@@ -38282,10 +40607,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L43-43C-S12",
@@ -38477,9 +40801,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L43-43B-06",
@@ -38491,9 +40821,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L43-43B-07",
@@ -38549,9 +40897,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L43-43C-03",
@@ -38563,9 +40918,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L43-43C-04",
@@ -38606,7 +40979,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -38620,7 +40993,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-groot",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -38724,10 +41097,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-natuurlijk",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L44-44B-S07",
@@ -38795,10 +41167,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-harmonisch",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L44-44C-S12",
@@ -38990,9 +41361,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-natuurlijk",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L44-44B-06",
@@ -39004,9 +41381,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-natuurlijk",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L44-44B-07",
@@ -39062,9 +41457,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-harmonisch",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L44-44C-03",
@@ -39076,9 +41478,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-harmonisch",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L44-44C-04",
@@ -39119,7 +41539,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-harmonisch",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -39133,7 +41553,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-klein-natuurlijk",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -39237,10 +41657,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-klein-natuurlijk",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L45-45B-S07",
@@ -39308,10 +41727,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-klein-natuurlijk",
    "tempo": 66,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L45-45C-S12",
@@ -39503,9 +41921,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-klein-natuurlijk",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L45-45B-06",
@@ -39517,9 +41941,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-klein-natuurlijk",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L45-45B-07",
@@ -39575,9 +42017,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-klein-natuurlijk",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L45-45C-03",
@@ -39589,9 +42038,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-klein-natuurlijk",
    "tempo": 51,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L45-45C-04",
@@ -39632,7 +42099,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-d-klein-natuurlijk",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -39646,7 +42113,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-klein-natuurlijk",
    "tempo": 51,
    "optioneel_voor_snel_spoor": false
   },
@@ -39750,10 +42217,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-groot",
    "tempo": 72,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L46-46B-S07",
@@ -39821,10 +42287,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-groot",
    "tempo": 72,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L46-46C-S12",
@@ -40016,9 +42481,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L46-46B-06",
@@ -40030,9 +42501,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L46-46B-07",
@@ -40088,9 +42577,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L46-46C-03",
@@ -40102,9 +42598,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-e-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L46-46C-04",
@@ -40145,7 +42659,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-chromatisch",
    "tempo": 57,
    "optioneel_voor_snel_spoor": false
   },
@@ -40159,7 +42673,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-a-groot",
    "tempo": 57,
    "optioneel_voor_snel_spoor": false
   },
@@ -40263,10 +42777,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-bes-groot",
    "tempo": 72,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L47-47B-S07",
@@ -40334,10 +42847,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-es-groot",
    "tempo": 72,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L47-47C-S12",
@@ -40529,9 +43041,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-bes-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L47-47B-06",
@@ -40543,9 +43061,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-bes-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L47-47B-07",
@@ -40601,9 +43137,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-es-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L47-47C-03",
@@ -40615,9 +43158,27 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-es-groot",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     1,
+     4
+    ]
+   ]
   },
   {
    "id": "L47-47C-04",
@@ -40658,7 +43219,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "arpeggio-c",
    "tempo": 57,
    "optioneel_voor_snel_spoor": false
   },
@@ -40672,7 +43233,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-bes-groot",
    "tempo": 57,
    "optioneel_voor_snel_spoor": false
   },
@@ -40776,10 +43337,9 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 72,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L48-48B-S07",
@@ -40847,10 +43407,9 @@
    "modus": "tempo",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 72,
-   "optioneel_voor_snel_spoor": false,
-   "opmerking": "geen liedje beschikbaar: eigen mini-stukje of nog te schrijven"
+   "optioneel_voor_snel_spoor": false
   },
   {
    "id": "L48-48C-S12",
@@ -41042,9 +43601,15 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "stukjes": [
+    [
+     1,
+     1
+    ]
+   ]
   },
   {
    "id": "L48-48B-06",
@@ -41056,9 +43621,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L48-48B-07",
@@ -41114,9 +43709,16 @@
    "modus": "tempotrap",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": false
+   "optioneel_voor_snel_spoor": false,
+   "tempotrap": [
+    50,
+    60,
+    70,
+    85,
+    100
+   ]
   },
   {
    "id": "L48-48C-03",
@@ -41128,9 +43730,39 @@
    "modus": "wacht",
    "hulpniveau_standaard": 2,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 57,
-   "optioneel_voor_snel_spoor": true
+   "optioneel_voor_snel_spoor": true,
+   "stukjes": [
+    [
+     1,
+     2
+    ],
+    [
+     3,
+     4
+    ],
+    [
+     5,
+     6
+    ],
+    [
+     7,
+     8
+    ],
+    [
+     1,
+     4
+    ],
+    [
+     5,
+     8
+    ],
+    [
+     1,
+     8
+    ]
+   ]
   },
   {
    "id": "L48-48C-04",
@@ -41171,7 +43803,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 1,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 57,
    "optioneel_voor_snel_spoor": false
   },
@@ -41185,7 +43817,7 @@
    "modus": "meespelen",
    "hulpniveau_standaard": 0,
    "generator": null,
-   "liedje": null,
+   "liedje": "toonladder-c-twee-octaven",
    "tempo": 57,
    "optioneel_voor_snel_spoor": false
   },
@@ -47495,6 +50127,156 @@
    "levert_mee": false
   },
   {
+   "id": "arpeggio-a-klein",
+   "titel": "Arpeggio A klein",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 47,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 47,
+     "hand": "beide",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L47/arpeggio_a_klein_beide.mid",
+     "annotatie": "annotaties/L47/arpeggio_a_klein_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 14
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "arpeggio-c",
+   "titel": "Arpeggio C groot",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 47,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 47,
+     "hand": "beide",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L47/arpeggio_c_beide.mid",
+     "annotatie": "annotaties/L47/arpeggio_c_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 14
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "arpeggio-f",
+   "titel": "Arpeggio F groot",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 47,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 47,
+     "hand": "beide",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L47/arpeggio_f_beide.mid",
+     "annotatie": "annotaties/L47/arpeggio_f_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 14
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "arpeggio-g",
+   "titel": "Arpeggio G groot",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 47,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 47,
+     "hand": "beide",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L47/arpeggio_g_beide.mid",
+     "annotatie": "annotaties/L47/arpeggio_g_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 14
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "au-clair-bourdon",
+   "titel": "Au clair de la lune met bourdon",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 27,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 27,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L27/au_clair_bourdon_beide.mid",
+     "annotatie": "annotaties/L27/au_clair_bourdon_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 15
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "au-clair-de-la-lune",
    "titel": "Au clair de la lune",
    "soort": "kinderlied",
@@ -47554,6 +50336,156 @@
    "levert_mee": false
   },
   {
+   "id": "basnoten-grondtoon-kwint",
+   "titel": "Grondtoon en kwint",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 24,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 24,
+     "hand": "LH",
+     "positie": "",
+     "maten": 8.0,
+     "midi": "midi/L24/basnoten_grondtoon_kwint_lh.mid",
+     "annotatie": "annotaties/L24/basnoten_grondtoon_kwint_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 16
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "begeleiding-alberti",
+   "titel": "Begeleiding: Alberti-bas C G E G",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 39,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 39,
+     "hand": "LH",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L39/begeleiding_alberti_lh.mid",
+     "annotatie": "annotaties/L39/begeleiding_alberti_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 16
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "begeleiding-blok",
+   "titel": "Begeleiding: blokakkoord op elke tel",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 39,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 39,
+     "hand": "LH",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L39/begeleiding_blok_lh.mid",
+     "annotatie": "annotaties/L39/begeleiding_blok_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 8
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "begeleiding-gebroken",
+   "titel": "Begeleiding: gebroken akkoord C E G E",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 39,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 39,
+     "hand": "LH",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L39/begeleiding_gebroken_lh.mid",
+     "annotatie": "annotaties/L39/begeleiding_gebroken_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 8
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "begeleiding-wals",
+   "titel": "Begeleiding: wals (basnoot",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 39,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 39,
+     "hand": "LH",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L39/begeleiding_wals_lh.mid",
+     "annotatie": "annotaties/L39/begeleiding_wals_lh.json",
+     "maatsoort": "3/4",
+     "toonsoort": "C",
+     "noten": 12
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "berend-botje",
    "titel": "Berend Botje",
    "soort": "kinderlied",
@@ -47588,6 +50520,96 @@
    "levert_mee": false
   },
   {
+   "id": "bourdon-c3",
+   "titel": "Bourdon op C",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 24,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 24,
+     "hand": "LH",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L24/bourdon_c3_lh.mid",
+     "annotatie": "annotaties/L24/bourdon_c3_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 4
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "c-en-g7-wisselen",
+   "titel": "Wisselen tussen C en G7",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 35,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 35,
+     "hand": "LH",
+     "positie": "",
+     "maten": 8.0,
+     "midi": "midi/L35/c_en_g7_wisselen_lh.mid",
+     "annotatie": "annotaties/L35/c_en_g7_wisselen_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 16
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "c-f-c-g7-c",
+   "titel": "I-IV-V: C - F - C - G7 - C",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 36,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 36,
+     "hand": "LH",
+     "positie": "",
+     "maten": 10.0,
+     "midi": "midi/L36/c_f_c_g7_c_lh.mid",
+     "annotatie": "annotaties/L36/c_f_c_g7_c_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 10
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "camptown-races",
    "titel": "Camptown Races",
    "soort": "traditional",
@@ -47603,6 +50625,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "canon-frere-jacques",
+   "titel": "Frere Jacques als ronde",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 28,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 28,
+     "hand": "beide",
+     "positie": "",
+     "maten": 6.0,
+     "midi": "midi/L28/canon_frere_jacques_beide.mid",
+     "annotatie": "annotaties/L28/canon_frere_jacques_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 28
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "canon-in-d-pachelbel",
@@ -47637,6 +50689,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "chromatisch-begin",
+   "titel": "Chromatisch: C C# D D# E",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 15,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "RH",
+     "level": 15,
+     "hand": "RH",
+     "positie": "",
+     "maten": 3.0,
+     "midi": "midi/L15/chromatisch_begin_rh.mid",
+     "annotatie": "annotaties/L15/chromatisch_begin_rh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 9
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "clair-de-lune-debussy",
@@ -47824,6 +50906,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "drieklank-c-groot",
+   "titel": "Drieklank C groot: blok en gebroken",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 34,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 34,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L34/drieklank_c_groot_beide.mid",
+     "annotatie": "annotaties/L34/drieklank_c_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 20
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "echo-stukje",
@@ -48050,6 +51162,36 @@
      "maatsoort": "3/4",
      "toonsoort": "C",
      "noten": 9
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "gebroken-akkoord-c-links",
+   "titel": "Gebroken akkoord C",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 24,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "LH",
+     "level": 24,
+     "hand": "LH",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L24/gebroken_akkoord_c_links_lh.mid",
+     "annotatie": "annotaties/L24/gebroken_akkoord_c_links_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 16
     }
    ],
    "levert_mee": true
@@ -48445,6 +51587,66 @@
    "levert_mee": false
   },
   {
+   "id": "intervallen-terts-kwint",
+   "titel": "Intervallen: terts en kwint",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 33,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 33,
+     "hand": "beide",
+     "positie": "",
+     "maten": 2.0,
+     "midi": "midi/L33/intervallen_terts_kwint_beide.mid",
+     "annotatie": "annotaties/L33/intervallen_terts_kwint_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 8
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "jingle-bells-kwartbas",
+   "titel": "Jingle Bells (refrein) met kwartnoot-bas",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 29,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 29,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L29/jingle_bells_kwartbas_beide.mid",
+     "annotatie": "annotaties/L29/jingle_bells_kwartbas_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 27
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "jingle-bells-refrein",
    "titel": "Jingle Bells (refrein)",
    "soort": "kerst",
@@ -48568,6 +51770,36 @@
    "levert_mee": false
   },
   {
+   "id": "kleine-drieklanken",
+   "titel": "Kleine drieklanken Am, Dm, Em",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 38,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 38,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L38/kleine_drieklanken_beide.mid",
+     "annotatie": "annotaties/L38/kleine_drieklanken_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 8
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "kling-klokje-klingelingeling",
    "titel": "Kling klokje klingelingeling",
    "soort": "kerst",
@@ -48600,6 +51832,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "leadsheet-c-f-g7-c",
+   "titel": "Liedbegeleiding: melodie met akkoordsymbolen C - F - G7 - C",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 40,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 40,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L40/leadsheet_c_f_g7_c_beide.mid",
+     "annotatie": "annotaties/L40/leadsheet_c_f_g7_c_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 8
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "lightly-row",
@@ -48676,6 +51938,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "mary-bourdon",
+   "titel": "Mary Had a Little Lamb met bourdon",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 27,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 27,
+     "hand": "beide",
+     "positie": "",
+     "maten": 8.0,
+     "midi": "midi/L27/mary_bourdon_beide.mid",
+     "annotatie": "annotaties/L27/mary_bourdon_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 34
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "mary-had-a-little-lamb",
@@ -48834,6 +52126,36 @@
    "levert_mee": false
   },
   {
+   "id": "octaven-samen",
+   "titel": "Octaven samen: C D E F G",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 25,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 25,
+     "hand": "beide",
+     "positie": "",
+     "maten": 3.0,
+     "midi": "midi/L25/octaven_samen_beide.mid",
+     "annotatie": "annotaties/L25/octaven_samen_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 18
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "ode-to-joy",
    "titel": "Ode to Joy",
    "soort": "klassiek",
@@ -48871,6 +52193,66 @@
      "maatsoort": "4/4",
      "toonsoort": "C",
      "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "ode-to-joy-bourdon",
+   "titel": "Ode to Joy met bourdon",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 27,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 27,
+     "hand": "beide",
+     "positie": "",
+     "maten": 8.0,
+     "midi": "midi/L27/ode_to_joy_bourdon_beide.mid",
+     "annotatie": "annotaties/L27/ode_to_joy_bourdon_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 38
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "ode-to-joy-melodie-links",
+   "titel": "Ode to Joy: melodie links, bourdon rechts",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 31,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 31,
+     "hand": "beide",
+     "positie": "",
+     "maten": 8.0,
+     "midi": "midi/L31/ode_to_joy_melodie_links_beide.mid",
+     "annotatie": "annotaties/L31/ode_to_joy_melodie_links_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 38
     }
    ],
    "levert_mee": true
@@ -48942,6 +52324,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "omkeringen-c-f-g-c",
+   "titel": "Omkeringen: C E G - C F A - B D G - C E G",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 37,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 37,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L37/omkeringen_c_f_g_c_beide.mid",
+     "annotatie": "annotaties/L37/omkeringen_c_f_g_c_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 8
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "op-een-grote-paddestoel",
@@ -49220,6 +52632,36 @@
    "levert_mee": false
   },
   {
+   "id": "spiegelbeweging",
+   "titel": "Spiegelbeweging: RH omhoog, LH omlaag",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 26,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 26,
+     "hand": "beide",
+     "positie": "",
+     "maten": 3.0,
+     "midi": "midi/L26/spiegelbeweging_beide.mid",
+     "annotatie": "annotaties/L26/spiegelbeweging_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 18
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "stille-nacht-silent-night",
    "titel": "Stille nacht (Silent Night)",
    "soort": "kerst",
@@ -49235,6 +52677,450 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "toonladder-a-groot",
+   "titel": "Toonladder A groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 46,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 46,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L46/toonladder_a_groot_beide.mid",
+     "annotatie": "annotaties/L46/toonladder_a_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-a-klein-harmonisch",
+   "titel": "Toonladder A klein (harmonisch), beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 44,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 44,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L44/toonladder_a_klein_harmonisch_beide.mid",
+     "annotatie": "annotaties/L44/toonladder_a_klein_harmonisch_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-a-klein-natuurlijk",
+   "titel": "Toonladder A klein (natuurlijk), beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 44,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 44,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L44/toonladder_a_klein_natuurlijk_beide.mid",
+     "annotatie": "annotaties/L44/toonladder_a_klein_natuurlijk_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-bes-groot",
+   "titel": "Toonladder Bb groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 47,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 47,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L47/toonladder_bes_groot_beide.mid",
+     "annotatie": "annotaties/L47/toonladder_bes_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-c-groot",
+   "titel": "Toonladder C groot",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 11,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "RH",
+     "level": 11,
+     "hand": "RH",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L11/toonladder_c_groot_rh.mid",
+     "annotatie": "annotaties/L11/toonladder_c_groot_rh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 15
+    },
+    {
+     "label": "LH",
+     "level": 23,
+     "hand": "LH",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L23/toonladder_c_groot_lh.mid",
+     "annotatie": "annotaties/L23/toonladder_c_groot_lh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 15
+    },
+    {
+     "label": "beide",
+     "level": 25,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L25/toonladder_c_groot_beide.mid",
+     "annotatie": "annotaties/L25/toonladder_c_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-c-twee-octaven",
+   "titel": "C groot over twee octaven",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 48,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 48,
+     "hand": "beide",
+     "positie": "",
+     "maten": 8.0,
+     "midi": "midi/L48/toonladder_c_twee_octaven_beide.mid",
+     "annotatie": "annotaties/L48/toonladder_c_twee_octaven_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 58
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-chromatisch",
+   "titel": "Chromatische toonladder, een octaaf",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 46,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 46,
+     "hand": "beide",
+     "positie": "",
+     "maten": 7.0,
+     "midi": "midi/L46/toonladder_chromatisch_beide.mid",
+     "annotatie": "annotaties/L46/toonladder_chromatisch_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 50
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-d-groot",
+   "titel": "Toonladder D groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 43,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 43,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L43/toonladder_d_groot_beide.mid",
+     "annotatie": "annotaties/L43/toonladder_d_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-d-klein-natuurlijk",
+   "titel": "Toonladder D klein (natuurlijk), beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 45,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 45,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L45/toonladder_d_klein_natuurlijk_beide.mid",
+     "annotatie": "annotaties/L45/toonladder_d_klein_natuurlijk_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-e-groot",
+   "titel": "Toonladder E groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 46,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 46,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L46/toonladder_e_groot_beide.mid",
+     "annotatie": "annotaties/L46/toonladder_e_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-e-klein-natuurlijk",
+   "titel": "Toonladder E klein (natuurlijk), beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 45,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 45,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L45/toonladder_e_klein_natuurlijk_beide.mid",
+     "annotatie": "annotaties/L45/toonladder_e_klein_natuurlijk_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-es-groot",
+   "titel": "Toonladder Eb groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 47,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 47,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L47/toonladder_es_groot_beide.mid",
+     "annotatie": "annotaties/L47/toonladder_es_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-f-groot",
+   "titel": "Toonladder F groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 42,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 42,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L42/toonladder_f_groot_beide.mid",
+     "annotatie": "annotaties/L42/toonladder_f_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "toonladder-g-groot",
+   "titel": "Toonladder G groot, beide handen",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 41,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 41,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L41/toonladder_g_groot_beide.mid",
+     "annotatie": "annotaties/L41/toonladder_g_groot_beide.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 30
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "tsjaikovski-oud-frans-liedje-album-voor-de-jeugd",
@@ -49330,6 +53216,66 @@
    "levert_mee": false
   },
   {
+   "id": "vijfvingerpositie-d",
+   "titel": "D-positie met F#",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 13,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "RH",
+     "level": 13,
+     "hand": "RH",
+     "positie": "",
+     "maten": 3.0,
+     "midi": "midi/L13/vijfvingerpositie_d_rh.mid",
+     "annotatie": "annotaties/L13/vijfvingerpositie_d_rh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 9
+    }
+   ],
+   "levert_mee": true
+  },
+  {
+   "id": "vijfvingerpositie-f",
+   "titel": "F-positie met Bb",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 14,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "RH",
+     "level": 14,
+     "hand": "RH",
+     "positie": "",
+     "maten": 3.0,
+     "midi": "midi/L14/vijfvingerpositie_f_rh.mid",
+     "annotatie": "annotaties/L14/vijfvingerpositie_f_rh.json",
+     "maatsoort": "4/4",
+     "toonsoort": "C",
+     "noten": 9
+    }
+   ],
+   "levert_mee": true
+  },
+  {
    "id": "visje-visje-in-het-water",
    "titel": "Visje, visje in het water",
    "soort": "kinderlied",
@@ -49345,6 +53291,36 @@
    "gecontroleerd_op": null,
    "versies": [],
    "levert_mee": false
+  },
+  {
+   "id": "wals-bas-oefening",
+   "titel": "3/4-bas: LH tel 1, RH tikt 1-2-3",
+   "soort": "techniek",
+   "lijst": "eigen",
+   "bron": "eigen oefening uit docs/leerschema.md",
+   "rechten_tekst": "Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+   "status": "vrij",
+   "richtniveau": 30,
+   "componist": "PianoBooster Leerroute",
+   "overleden": null,
+   "arrangement": "eigen werk",
+   "gecontroleerd_door": null,
+   "gecontroleerd_op": null,
+   "versies": [
+    {
+     "label": "beide",
+     "level": 30,
+     "hand": "beide",
+     "positie": "",
+     "maten": 4.0,
+     "midi": "midi/L30/wals_bas_oefening_beide.mid",
+     "annotatie": "annotaties/L30/wals_bas_oefening_beide.json",
+     "maatsoort": "3/4",
+     "toonsoort": "C",
+     "noten": 16
+    }
+   ],
+   "levert_mee": true
   },
   {
    "id": "waltzing-matilda",

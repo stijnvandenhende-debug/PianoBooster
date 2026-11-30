@@ -169,7 +169,7 @@ ALIASES = {
 }
 
 
-def build_library(version_index):
+def build_library(version_index, technique=()):
     """Return the list of song records.
 
     version_index: {song_id: [version dicts]} describing the melody versions that exist.
@@ -186,6 +186,12 @@ def build_library(version_index):
             id=slugify(titel), titel=titel, soort=soort, lijst=lijst, bron="eigen werk",
             rechten_tekst=rechten, status=status, richtniveau=niveau, componist="PianoBooster Leerroute",
             overleden=None, arrangement="eigen werk", gecontroleerd_door=None, gecontroleerd_op=None)
+    for sid, title, level in technique:
+        by_title["technique:" + sid] = dict(
+            id=sid, titel=title, soort="techniek", lijst="eigen", bron="eigen oefening uit docs/leerschema.md",
+            rechten_tekst="Eigen werk (CC BY 4.0), opgebouwd uit noten en vingerzettingen van het document",
+            status="vrij", richtniveau=level, componist="PianoBooster Leerroute", overleden=None,
+            arrangement="eigen werk", gecontroleerd_door=None, gecontroleerd_op=None)
     songs = {}
     for song in by_title.values():
         songs[song["id"]] = song

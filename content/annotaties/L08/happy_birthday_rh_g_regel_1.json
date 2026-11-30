@@ -11,6 +11,7 @@
  "noten": [
   {
    "index": 0,
+   "hand": "RH",
    "midi": 67,
    "vinger": 1,
    "naam": "G4",
@@ -18,6 +19,7 @@
   },
   {
    "index": 1,
+   "hand": "RH",
    "midi": 67,
    "vinger": 1,
    "naam": "G4",
@@ -25,6 +27,7 @@
   },
   {
    "index": 2,
+   "hand": "RH",
    "midi": 69,
    "vinger": 2,
    "naam": "A4",
@@ -32,6 +35,7 @@
   },
   {
    "index": 3,
+   "hand": "RH",
    "midi": 67,
    "vinger": 1,
    "naam": "G4",
@@ -39,6 +43,7 @@
   },
   {
    "index": 4,
+   "hand": "RH",
    "midi": 72,
    "vinger": 4,
    "naam": "C5",
@@ -46,6 +51,7 @@
   },
   {
    "index": 5,
+   "hand": "RH",
    "midi": 71,
    "vinger": 3,
    "naam": "B4",

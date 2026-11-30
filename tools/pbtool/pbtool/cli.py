@@ -29,15 +29,24 @@ def _write_json(path, data):
 
 
 def annotation_for(version):
-    """Annotation sidecar (document format): fingers, start position, tips."""
-    pos = C.POSITIONS[version["position"]]
+    """Annotation sidecar (document format): fingers, start position, tips; one entry per played note."""
+    pos = C.POSITIONS.get(version["position"])
+    ann_notes, index = [], 0
+    for hand, part in S.parts_of(version):
+        for pitch, _beats, finger in part:
+            if pitch is None:
+                continue
+            for p, f in zip(pitch if isinstance(pitch, list) else [pitch], finger if isinstance(finger, list) else [finger]):
+                ann_notes.append({"index": index, "hand": hand, "midi": p, "vinger": f, "naam": N.name(p),
+                                  "solfege": N.solfege(p)})
+                index += 1
+    tip = "Pols vlak, vingers gebogen."
+    if pos and "1" in pos["vingers"]:
+        tip = "Duim op %s, pols vlak, vingers gebogen." % N.name(pos["vingers"]["1"])
     return {
         "liedje": version["song"], "hand": version["hand"],
-        "startpositie": pos["vingers"],
-        "noten": [{"index": i, "midi": p, "vinger": f, "naam": N.name(p), "solfege": N.solfege(p)}
-                  for i, (p, _b, f) in enumerate([n for n in version["notes"] if n[0] is not None])],
-        "tips": [{"vanaf": 0, "tekst": "Duim op %s, pols vlak, vingers gebogen." % N.name(
-            pos["vingers"].get("1", pos["vingers"].get("5"))) if "1" in pos["vingers"] else "Pols vlak, vingers gebogen."}],
+        "startpositie": pos["vingers"] if pos else {},
+        "noten": ann_notes, "tips": [{"vanaf": 0, "tekst": tip}],
         "licentie": "CC BY 4.0 (eigen arrangement)",
     }
 
@@ -50,8 +59,10 @@ def build(content_dir):
         bpm = [lv for lv in cur["levels"] if lv["id"] == str(v["level"])][0]["starttempo"]
         mid_path = os.path.join(content_dir, "midi", ldir, stem + ".mid")
         os.makedirs(os.path.dirname(mid_path), exist_ok=True)
-        M.write_midi(mid_path, v["notes"], bpm=bpm, numerator=v["time"][0], denominator=v["time"][1],
-                     name=v["song"])
+        tracks = [dict(notes=part, channel=i, name=hand) for i, (hand, part) in enumerate(S.parts_of(v))]
+        with open(mid_path, "wb") as fh:
+            fh.write(M.build_midi_tracks(tracks, bpm=bpm, numerator=v["time"][0], denominator=v["time"][1],
+                                         name=v["song"]))
         _write_json(os.path.join(content_dir, "annotaties", ldir, stem + ".json"), annotation_for(v))
         written += 2
     # pre-generated reading sequences (fixed seed) for levels with real content
@@ -107,7 +118,20 @@ def review_markdown(cur):
               "- Fur Elise thema (level 16): genoteerd in 3/4 met achtste noten; in de bron staat 3/8.",
               "- Twinkle Twinkle LH-akkoordenschema (level 29): voorstel in het document, controleren bij opname.",
               "- Frere Jacques slot C G C: komt in level 10 (lage G), nog niet opgenomen.",
-              "- Alle eendjes: het document vraagt zelf om controle tegen de bladmuziek.", ""]
+              "- Alle eendjes: het document vraagt zelf om controle tegen de bladmuziek.",
+              "",
+              "## Technische oefeningen (levels 11-48, `tools/pbtool/pbtool/technique*.py`)", "",
+              "Opgebouwd uit noten en vingerzettingen die het document zelf uitschrijft (eigen werk, status `vrij`).",
+              "Keuzes die het document niet vastlegt en die een leraar moet bevestigen:",
+              "",
+              "- Level 15, chromatisch begin: vingers 1-3-1-3-1 (document zegt alleen \"vinger 1-2-3\").",
+              "- Level 37, omkeringen LH op B D G: vingers 5-2-1 (voorstel; het document geeft alleen RH 1-2-5).",
+              "- Level 46, chromatische toonladder: witte toets duim, zwarte toets vinger 3, ook in de linkerhand.",
+              "- Level 27, bourdon bij Ode to Joy: G in maat 4 en 8, C in de andere maten (het document noemt alleen de eerste zin).",
+              "- Level 28, ronde: de linkerhand begint twee maten later, een octaaf lager; totale lengte 6 maten.",
+              "- Level 30, 3/4-bas: eigen oefening (LH tel 1, RH tikt 1-2-3); *Happy Birthday* zit er niet in (rechten).",
+              "- Levels 49-60 (pedaal, swing, 6/8, 7e-akkoorden, repertoire, blad lezen, gehoor, improvisatie, examen) hebben nog geen oefenmateriaal.",
+              ""]
     return "\n".join(lines)
 
 

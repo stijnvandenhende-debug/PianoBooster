@@ -11,6 +11,7 @@
  "noten": [
   {
    "index": 0,
+   "hand": "LH",
    "midi": 55,
    "vinger": 1,
    "naam": "G3",
@@ -18,6 +19,7 @@
   },
   {
    "index": 1,
+   "hand": "LH",
    "midi": 55,
    "vinger": 1,
    "naam": "G3",
@@ -25,6 +27,7 @@
   },
   {
    "index": 2,
+   "hand": "LH",
    "midi": 55,
    "vinger": 1,
    "naam": "G3",
@@ -32,6 +35,7 @@
   },
   {
    "index": 3,
+   "hand": "LH",
    "midi": 55,
    "vinger": 1,
    "naam": "G3",
@@ -39,6 +43,7 @@
   },
   {
    "index": 4,
+   "hand": "LH",
    "midi": 55,
    "vinger": 1,
    "naam": "G3",
@@ -46,6 +51,7 @@
   },
   {
    "index": 5,
+   "hand": "LH",
    "midi": 55,
    "vinger": 1,
    "naam": "G3",
