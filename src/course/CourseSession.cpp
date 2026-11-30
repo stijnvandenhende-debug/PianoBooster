@@ -113,12 +113,97 @@ QString CourseSession::musicPath(const Exercise& e, MusicProblem* problem, bool 
     return QString();
 }
 
+namespace {
+const Exercise* findExercise(const Curriculum& c, const QString& id)
+{
+    for (const Exercise& e : c.exercises())
+        if (e.id == id)
+            return &e;
+    return nullptr;
+}
+
+// A short warm-up for one level: a reading exercise, a song and the repetition mix (2 to 3 minutes).
+QStringList warmupSet(const Curriculum& c, const QString& levelId, bool levelTest)
+{
+    QStringList ids;
+    const QList<Exercise> list = c.exercisesFor(levelId, Track::Fast);
+    if (levelTest) {
+        for (const Exercise& e : list)
+            if (e.type == QLatin1String("K"))
+                ids << e.id;
+        return ids;
+    }
+    QString reading, song, mix;
+    for (const Exercise& e : list) {
+        if (reading.isEmpty() && e.type == QLatin1String("F") && e.sublevel == QLatin1String("C"))
+            reading = e.id;
+        if (song.isEmpty() && e.type == QLatin1String("I") && !e.songId.isEmpty())
+            song = e.id;
+        if (mix.isEmpty() && e.type == QLatin1String("J"))
+            mix = e.id;
+    }
+    for (const QString& id : {reading, song, mix})
+        if (!id.isEmpty())
+            ids << id;
+    return ids;
+}
+} // namespace
+
+bool CourseSession::prepareWarmup(const QDateTime& now)
+{
+    m_warmupActive = false;
+    m_warmupQueue.clear();
+    m_warmupScores.clear();
+    if (!m_store)
+        return false;
+    const ResumePoint rp = m_store->resume(m_profile);
+    if (!rp.valid() || !rp.lastSession.isValid())
+        return false;  // first start of this profile: no warm-up
+    if (!needsWarmup(rp.lastSession.secsTo(now), false))
+        return false;
+    const int daysAway = static_cast<int>(rp.lastSession.daysTo(now));
+    // the levels before the current one that are real levels (not the preparation phase)
+    QStringList previous;
+    const Level* cur = m_curriculum.level(rp.level);
+    const Level* p = cur ? m_curriculum.previousLevel(cur->id) : nullptr;
+    const int count = (daysAway > 7) ? 2 : 1;
+    while (p && previous.size() < count && p->phase >= 1) {
+        previous << p->id;
+        p = m_curriculum.previousLevel(p->id);
+    }
+    if (previous.isEmpty())
+        return false;
+    const bool levelTest = daysAway > 30;
+    for (const QString& id : previous)
+        m_warmupQueue << warmupSet(m_curriculum, id, levelTest);
+    if (m_warmupQueue.isEmpty())
+        return false;
+    m_warmupLevels = previous;
+    m_warmupResumeLevel = rp.level;
+    m_warmupActive = true;
+    return true;
+}
+
+const Exercise* CourseSession::warmupNext() const
+{
+    if (!m_warmupActive || m_warmupQueue.isEmpty())
+        return nullptr;
+    return findExercise(m_curriculum, m_warmupQueue.first());
+}
+
+void CourseSession::skipWarmup()
+{
+    m_warmupActive = false;
+    m_warmupQueue.clear();
+    m_warmupScores.clear();
+}
+
 void CourseSession::begin(const Exercise& e, int tempo)
 {
     m_current = e;
     m_tempo = tempo > 0 ? tempo : (e.tempo > 0 ? e.tempo : 60);
     m_active = true;
-    if (m_store) {
+    if (m_store && !m_warmupActive) {  // a warm-up never moves the resume point
         ResumePoint rp;
         rp.level = e.level;
         rp.sublevel = e.sublevel;
@@ -155,6 +240,50 @@ Outcome CourseSession::finish(double scorePercent)
     if (!m_active || !m_store)
         return out;
     m_active = false;
+
+    if (m_warmupActive) {
+        // The warm-up gives no stars and no progress, but it is recorded (item statistics, daily goal).
+        m_store->recordAttempt(m_profile, m_current.id, m_tempo, scorePercent, out.stars);
+        out.warmup = true;
+        m_warmupScores.append(scorePercent);
+        if (!m_warmupQueue.isEmpty() && m_warmupQueue.first() == m_current.id)
+            m_warmupQueue.removeFirst();
+        if (!m_warmupQueue.isEmpty()) {
+            out.nextExerciseId = m_warmupQueue.first();
+            return out;
+        }
+        double sum = 0;
+        for (double v : m_warmupScores)
+            sum += v;
+        out.warmupDone = true;
+        out.warmupScore = m_warmupScores.isEmpty() ? 100 : sum / m_warmupScores.size();
+        out.warmupResult = warmupDecision(out.warmupScore);
+        m_warmupActive = false;
+        ++m_warmupRound;
+        // what comes next: continue, a short remedy, or the previous level again (at most two rounds)
+        const bool again = out.warmupResult == WarmupResult::RepeatPreviousLevel && m_warmupRound < maxWarmupRounds();
+        QString next;
+        if (again && !m_warmupLevels.isEmpty()) {
+            const Exercise* first = firstOf(m_warmupLevels.first(), Track::Fast);
+            if (first)
+                next = first->id;
+        } else if (out.warmupResult == WarmupResult::ShortRemedy && !m_warmupLevels.isEmpty()) {
+            for (const Exercise& e : m_curriculum.exercisesFor(m_warmupLevels.first(), Track::Fast))
+                if (e.type == QLatin1String("J")) {
+                    next = e.id;
+                    break;
+                }
+        }
+        if (next.isEmpty()) {
+            const Exercise* resume = resumeExercise();
+            if (resume)
+                next = resume->id;
+        }
+        out.nextExerciseId = next;
+        out.repeat = false;
+        m_warmupScores.clear();
+        return out;
+    }
 
     const Exercise ex = m_current;
     const QString k = key(ex);

@@ -695,6 +695,25 @@ void QtWindow::courseExerciseFinished(double score)
 {
     m_glWidget->stopTimerEvent();
     const pbcourse::Outcome outcome = m_courseSession.finish(score);
+    if (outcome.warmup) {
+        // warm-up: no stars, no scores shown; a friendly word at the end, never "failed"
+        if (outcome.warmupDone) {
+            QString text = tr("Great warm-up! Let's go on.");
+            if (outcome.warmupResult == pbcourse::WarmupResult::ShortRemedy)
+                text = tr("Nice! One short extra exercise first, then we continue.");
+            else if (outcome.warmupResult == pbcourse::WarmupResult::RepeatPreviousLevel)
+                text = tr("Let's practise this a bit more before we continue.");
+            QMessageBox::information(this, tr("Learning Route"), text);
+        }
+        for (const pbcourse::Exercise& e : m_courseSession.curriculum().exercises())
+            if (e.id == outcome.nextExerciseId) {
+                GuiCourseDialog::startExercise(this, m_settings, &m_courseSession, e);
+                break;
+            }
+        m_song->flushMidiInput();
+        m_glWidget->startTimerEvent();
+        return;
+    }
     const GuiCourseDialog::ResultChoice choice = GuiCourseDialog::showResult(this, m_courseSession, outcome);
     const pbcourse::Exercise* target = nullptr;
     // find the exercise to play next: the suggested one, or the same one again

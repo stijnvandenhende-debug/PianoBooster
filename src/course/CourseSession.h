@@ -53,6 +53,10 @@ struct Outcome
     bool offerSkipSublevel = false;  ///< five failed attempts: offer to skip and come back later
     int helpLevel = 2;
     int nextTempo = 0;             ///< suggested tempo for the next attempt (0 = unchanged)
+    bool warmup = false;           ///< this was a warm-up exercise (no stars, no progress)
+    bool warmupDone = false;       ///< the last warm-up exercise: warmupResult is valid
+    WarmupResult warmupResult = WarmupResult::Continue;
+    double warmupScore = 0;        ///< average of the warm-up
     QString nextExerciseId;        ///< empty at the end of the route
     bool repeat = false;           ///< the next exercise is the same one again
     Track track = Track::Fast;
@@ -92,6 +96,14 @@ public:
     /// Path of the MIDI file to play for an exercise. Only songs whose rights status is "vrij" are
     /// available, unless `allowUnchecked` (developers: environment variable PB_COURSE_DEV).
     QString musicPath(const Exercise& e, MusicProblem* problem, bool allowUnchecked = false) const;
+    /// Warm-up with the previous level at the start of a session (docs/leerschema.md, "Starten met het
+    /// vorige level"). Returns true if a warm-up was prepared; then play warmupNext() until it is empty.
+    /// Not on the first start, only after a pause of more than an hour; the student may skip it.
+    bool prepareWarmup(const QDateTime& now);
+    bool warmupActive() const { return m_warmupActive; }
+    const Exercise* warmupNext() const;     ///< the exercise to play now (nullptr when the warm-up is over)
+    void skipWarmup();
+    int warmupRounds() const { return m_warmupRound; }
     /// First exercise of a level on a track.
     const Exercise* firstOf(const QString& levelId, Track track) const;
 
@@ -105,6 +117,13 @@ private:
     bool m_active = false;
     Exercise m_current;
     int m_tempo = 0;
+    // warm-up state
+    bool m_warmupActive = false;
+    int m_warmupRound = 0;
+    QStringList m_warmupQueue;
+    QList<double> m_warmupScores;
+    QStringList m_warmupLevels;
+    QString m_warmupResumeLevel;
     QHash<QString, QList<double>> m_history;   ///< recent exercise scores per level/sublevel
     QHash<QString, int> m_failedGating;
     QHash<QString, int> m_goodLevelsSupported;

@@ -319,11 +319,29 @@ void GuiCourseDialog::onPlay()
 
 void GuiCourseDialog::onResume()
 {
-    const Exercise* e = m_session->resumeExercise();
+    // Every start (and after a pause of more than an hour) begins with a short warm-up on the previous level.
+    const Exercise* e = nullptr;
+    if (m_session->prepareWarmup(QDateTime::currentDateTimeUtc())) {
+        QMessageBox box(this);
+        box.setWindowTitle(tr("Learning Route"));
+        box.setText(tr("Shall we start with a short warm-up game? It takes a few minutes."));
+        QPushButton* go = box.addButton(tr("Yes, let's go"), QMessageBox::AcceptRole);
+        QPushButton* skip = box.addButton(tr("Skip it today"), QMessageBox::RejectRole);
+        box.setDefaultButton(go);
+        box.exec();
+        if (box.clickedButton() == skip)
+            m_session->skipWarmup();
+        else
+            e = m_session->warmupNext();
+    }
+    if (!e)
+        e = m_session->resumeExercise();
     if (!e) {
         QMessageBox::information(this, tr("Learning Route"), tr("There is nothing to continue yet."));
         return;
     }
     if (startExercise(this, m_settings, m_session, *e))
         accept();
+    else if (m_session->warmupActive())
+        m_session->skipWarmup();  // the warm-up music is missing: do not get stuck
 }
