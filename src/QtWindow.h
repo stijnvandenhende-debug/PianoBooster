@@ -40,6 +40,8 @@
 #include "GuiLoopingPopup.h"
 #include "GuiLightsDialog.h"
 #include "GuiCourseDialog.h"
+#include "GuiHomeDialog.h"
+#include "course/Theme.h"
 #include "Settings.h"
 
 class CGLView;
@@ -121,6 +123,10 @@ private slots:
 
     void showCourseDialog();
     void onMetronomeToggled(bool on);
+    void onThemeChosen(QAction* action);
+    void onGuideChosen(QAction* action);
+    void showHomeDialog();
+    void onButtonSizeChosen(QAction* action);
     void courseExerciseFinished(double score);
 
     void showKeyboardSetup()
@@ -205,6 +211,7 @@ private:
     void refreshTranslate();
 
     void displayUsage();
+    void applyAppearance();
     void createActions();
     void createMenus();
     void readSettings();
@@ -239,6 +246,10 @@ private:
     QAction *m_courseAct;
     QAction *m_setupLightsAct;
     QAction *m_metronomeAct;
+    QActionGroup *m_themeGroup;
+    QActionGroup *m_guideGroup;
+    QAction *m_homeAct;
+    QActionGroup *m_buttonSizeGroup;
 
     QMenu *m_fileMenu;
     QMenu *m_viewMenu;

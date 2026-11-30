@@ -31,6 +31,7 @@
 #include <QDialog>
 
 #include "course/CourseSession.h"
+#include "course/PicoArt.h"
 
 class CSettings;
 class QComboBox;
@@ -60,9 +61,14 @@ public:
     static bool startExercise(QWidget* parent, CSettings* settings, pbcourse::CourseSession* session,
                               const pbcourse::Exercise& e);
 
+    /// "Continue": the warm-up question first (when due), then the exercise to continue with.
+    /// Returns true if an exercise was started.
+    static bool resume(QWidget* parent, CSettings* settings, pbcourse::CourseSession* session);
+
     enum class ResultChoice { Next, TryAgain, Stop };
     /// The friendly result window: stars, one tip in plain language, never a red cross.
-    static ResultChoice showResult(QWidget* parent, const pbcourse::CourseSession& session, const pbcourse::Outcome& outcome);
+    static ResultChoice showResult(QWidget* parent, const pbcourse::CourseSession& session, const pbcourse::Outcome& outcome,
+                                   pbcourse::PicoMode pico = pbcourse::PicoMode::Many, const QColor& picoColor = QColor("#3D5AFE"));
 
 private slots:
     void onProfileChanged();

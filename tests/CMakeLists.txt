@@ -41,3 +41,22 @@ target_include_directories(tst_bar PRIVATE ${SRC_DIR})
 target_link_libraries(tst_bar PRIVATE ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Widgets
                       ${QT_PACKAGE_NAME}::Test)
 add_test(NAME tst_bar COMMAND tst_bar)
+
+# the theme code uses QColor/QPalette (Qt Gui)
+add_executable(tst_theme tst_theme.cpp ${COURSE_DIR}/Theme.cpp)
+target_include_directories(tst_theme PRIVATE ${COURSE_DIR})
+target_link_libraries(tst_theme PRIVATE ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Test)
+add_test(NAME tst_theme COMMAND tst_theme)
+
+# Pico is drawn with QPainter onto a QImage (Qt Gui, no window needed)
+add_executable(tst_pico tst_pico.cpp ${COURSE_DIR}/PicoArt.cpp)
+target_include_directories(tst_pico PRIVATE ${COURSE_DIR})
+target_link_libraries(tst_pico PRIVATE ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Test)
+add_test(NAME tst_pico COMMAND tst_pico)
+
+# screenshots of the new screens per theme (not a test): tests/screenshots <folder>
+find_package(${QT_PACKAGE_NAME} REQUIRED COMPONENTS Widgets)
+add_executable(screenshots screenshots.cpp ${SRC_DIR}/GuiHomeDialog.cpp ${COURSE_DIR}/PicoArt.cpp ${COURSE_DIR}/Theme.cpp)
+target_include_directories(screenshots PRIVATE ${SRC_DIR} ${COURSE_DIR})
+target_link_libraries(screenshots PRIVATE ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Widgets)
+set_target_properties(screenshots PROPERTIES AUTOMOC ON)

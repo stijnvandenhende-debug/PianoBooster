@@ -154,6 +154,7 @@ void QtWindow::init()
     createMenus();
     readSettings();
     m_metronomeAct->setChecked(m_settings->value("Play/metronome", false).toBool());
+    applyAppearance();
 
     refreshTranslate();
     show();
@@ -385,6 +386,10 @@ void QtWindow::createActions()
     m_setupPreferencesAct->setShortcut(tr("Ctrl+P"));
     connect(m_setupPreferencesAct, SIGNAL(triggered()), this, SLOT(showPreferencesDialog()));
 
+    m_homeAct = new QAction(tr("&Start screen ..."), this);
+    m_homeAct->setToolTip(tr("Pico welcomes you and continues where you stopped"));
+    connect(m_homeAct, SIGNAL(triggered()), this, SLOT(showHomeDialog()));
+
     m_courseAct = new QAction(tr("&Learning Route ..."), this);
     m_courseAct->setStatusTip(tr("Levels, stars and exercises of the learning route"));
     m_courseAct->setToolTip(tr("Levels, stars and exercises of the learning route"));
@@ -451,9 +456,58 @@ void QtWindow::createMenus()
     m_viewMenu->addAction(m_sidePanelStateAct);
     m_viewMenu->addAction(m_fullScreenStateAct);
     m_viewMenu->addAction(m_viewPianoKeyboard);
+    m_viewMenu->addSeparator();
+
+    // Theme (light, dark, high contrast) and button size, saved in the settings
+    QMenu* themeMenu = m_viewMenu->addMenu(tr("&Theme"));
+    m_themeGroup = new QActionGroup(this);
+    const struct { const char* text; pbcourse::ThemeId id; } themes[] = {
+        {QT_TR_NOOP("Follow the system"), pbcourse::ThemeId::System}, {QT_TR_NOOP("Light"), pbcourse::ThemeId::Light},
+        {QT_TR_NOOP("Dark"), pbcourse::ThemeId::Dark}, {QT_TR_NOOP("High contrast"), pbcourse::ThemeId::HighContrast},
+        {QT_TR_NOOP("High contrast (yellow on black)"), pbcourse::ThemeId::HighContrastYellow}};
+    const pbcourse::ThemeId savedTheme = pbcourse::themeIdFromString(m_settings->value("View/Theme", "system").toString());
+    for (const auto& t : themes) {
+        QAction* a = themeMenu->addAction(tr(t.text));
+        a->setCheckable(true);
+        a->setData(pbcourse::themeIdToString(t.id));
+        a->setChecked(t.id == savedTheme);
+        m_themeGroup->addAction(a);
+    }
+    connect(m_themeGroup, &QActionGroup::triggered, this, &QtWindow::onThemeChosen);
+
+    QMenu* guideMenu = m_viewMenu->addMenu(tr("&Guide (Pico)"));
+    m_guideGroup = new QActionGroup(this);
+    const struct { const char* text; pbcourse::PicoMode mode; } guides[] = {
+        {QT_TR_NOOP("Pico: a lot"), pbcourse::PicoMode::Many}, {QT_TR_NOOP("Pico: a little"), pbcourse::PicoMode::Few},
+        {QT_TR_NOOP("Pico: off"), pbcourse::PicoMode::Off}};
+    const pbcourse::PicoMode savedGuide = pbcourse::picoModeFromString(m_settings->value("Guide/Mode", "many").toString());
+    for (const auto& g : guides) {
+        QAction* a = guideMenu->addAction(tr(g.text));
+        a->setCheckable(true);
+        a->setData(pbcourse::picoModeToString(g.mode));
+        a->setChecked(g.mode == savedGuide);
+        m_guideGroup->addAction(a);
+    }
+    connect(m_guideGroup, &QActionGroup::triggered, this, &QtWindow::onGuideChosen);
+
+    QMenu* sizeMenu = m_viewMenu->addMenu(tr("&Button size"));
+    m_buttonSizeGroup = new QActionGroup(this);
+    const struct { const char* text; pbcourse::ButtonSize size; } sizes[] = {
+        {QT_TR_NOOP("Normal"), pbcourse::ButtonSize::Normal}, {QT_TR_NOOP("Large"), pbcourse::ButtonSize::Large},
+        {QT_TR_NOOP("Extra large"), pbcourse::ButtonSize::ExtraLarge}, {QT_TR_NOOP("Maximum"), pbcourse::ButtonSize::Maximum}};
+    const pbcourse::ButtonSize savedSize = pbcourse::buttonSizeFromString(m_settings->value("View/ButtonSize", "normal").toString());
+    for (const auto& sz : sizes) {
+        QAction* a = sizeMenu->addAction(tr(sz.text));
+        a->setCheckable(true);
+        a->setData(pbcourse::buttonSizeToString(sz.size));
+        a->setChecked(sz.size == savedSize);
+        m_buttonSizeGroup->addAction(a);
+    }
+    connect(m_buttonSizeGroup, &QActionGroup::triggered, this, &QtWindow::onButtonSizeChosen);
 
     m_courseMenu = menuBar()->addMenu(tr("&Learn"));
     m_courseMenu->setToolTipsVisible(true);
+    m_courseMenu->addAction(m_homeAct);
     m_courseMenu->addAction(m_courseAct);
 
     m_songMenu = menuBar()->addMenu(tr("&Song"));
@@ -672,6 +726,79 @@ void QtWindow::keyboardShortcuts()
     msgBox.exec();
 }
 
+// Applies the saved theme and button size to the whole program (menus, dialogs, buttons).
+// The OpenGL score area keeps its own colours.
+void QtWindow::applyAppearance()
+{
+    const pbcourse::ThemeId id = pbcourse::themeIdFromString(m_settings->value("View/Theme", "system").toString());
+    const pbcourse::ButtonSize size = pbcourse::buttonSizeFromString(m_settings->value("View/ButtonSize", "normal").toString());
+    if (id == pbcourse::ThemeId::System && size == pbcourse::ButtonSize::Normal) {
+        qApp->setStyleSheet(QString());   // nothing chosen: leave the platform look alone
+        return;
+    }
+    bool systemDark = false;
+#if QT_VERSION >= QT_VERSION_CHECK(6, 5, 0)
+    systemDark = QGuiApplication::styleHints()->colorScheme() == Qt::ColorScheme::Dark;
+#endif
+    const pbcourse::Theme theme = pbcourse::themeFor(id, systemDark);
+    if (id != pbcourse::ThemeId::System) {
+        qApp->setStyle(QStringLiteral("Fusion"));  // Fusion follows the palette faithfully
+        qApp->setPalette(theme.palette());
+    }
+    qApp->setStyleSheet(theme.styleSheet(size));
+}
+
+void QtWindow::onGuideChosen(QAction* action)
+{
+    m_settings->setValue("Guide/Mode", action->data().toString());
+}
+
+// The start screen: Pico greets the student, "Play on" continues where they stopped.
+void QtWindow::showHomeDialog()
+{
+    if (!GuiCourseDialog::openSession(&m_courseSession, this))
+        return;
+    QString name = tr("friend");
+    bool child = false;
+    for (const pbcourse::Profile& p : m_courseSession.store().profiles())
+        if (p.id == m_courseSession.profile()) {
+            name = p.name;
+            child = p.childMode;
+        }
+    const pbcourse::PicoMode mode = pbcourse::picoModeFromString(m_settings->value("Guide/Mode", "many").toString());
+    const QColor color = pbcourse::picoColor(m_settings->value("Guide/Color", 0).toInt());
+    GuiHomeDialog home(name, child, child ? pbcourse::PicoMode::Many : mode, color, this);
+    home.exec();
+    switch (home.choice()) {
+    case GuiHomeDialog::Choice::Continue:
+        m_glWidget->stopTimerEvent();
+        GuiCourseDialog::resume(this, m_settings, &m_courseSession);
+        m_song->flushMidiInput();
+        m_glWidget->startTimerEvent();
+        break;
+    case GuiHomeDialog::Choice::Levels:
+        showCourseDialog();
+        break;
+    case GuiHomeDialog::Choice::Songs:
+        open();
+        break;
+    case GuiHomeDialog::Choice::None:
+        break;
+    }
+}
+
+void QtWindow::onThemeChosen(QAction* action)
+{
+    m_settings->setValue("View/Theme", action->data().toString());
+    applyAppearance();
+}
+
+void QtWindow::onButtonSizeChosen(QAction* action)
+{
+    m_settings->setValue("View/ButtonSize", action->data().toString());
+    applyAppearance();
+}
+
 void QtWindow::onMetronomeToggled(bool on)
 {
     m_song->setMetronome(on);
@@ -714,7 +841,9 @@ void QtWindow::courseExerciseFinished(double score)
         m_glWidget->startTimerEvent();
         return;
     }
-    const GuiCourseDialog::ResultChoice choice = GuiCourseDialog::showResult(this, m_courseSession, outcome);
+    const GuiCourseDialog::ResultChoice choice = GuiCourseDialog::showResult(
+        this, m_courseSession, outcome, pbcourse::picoModeFromString(m_settings->value("Guide/Mode", "many").toString()),
+        pbcourse::picoColor(m_settings->value("Guide/Color", 0).toInt()));
     const pbcourse::Exercise* target = nullptr;
     // find the exercise to play next: the suggested one, or the same one again
     const QString wanted = choice == GuiCourseDialog::ResultChoice::TryAgain && !outcome.repeat ? m_courseSession.current().id

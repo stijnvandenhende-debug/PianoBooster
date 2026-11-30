@@ -178,10 +178,13 @@ SET( PIANOBOOSTER_SRCS
     GuiLoopingPopup.cpp
     GuiLightsDialog.cpp
     GuiCourseDialog.cpp
+    GuiHomeDialog.cpp
     course/CourseRules.cpp
     course/CourseSession.cpp
     course/Curriculum.cpp
     course/ProfileStore.cpp
+    course/Theme.cpp
+    course/PicoArt.cpp
     GlView.cpp
     ${PB_BASE_SRCS}
     StavePosition.cpp
@@ -213,6 +216,7 @@ SET( PIANOBOOSTER_MOC_HDRS
     GuiLoopingPopup.h
     GuiLightsDialog.h
     GuiCourseDialog.h
+    GuiHomeDialog.h
 )
 
 # some .ui files

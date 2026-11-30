@@ -133,7 +133,8 @@ bool GuiCourseDialog::startExercise(QWidget* parent, CSettings* settings, Course
     return true;
 }
 
-GuiCourseDialog::ResultChoice GuiCourseDialog::showResult(QWidget* parent, const CourseSession& session, const Outcome& o)
+GuiCourseDialog::ResultChoice GuiCourseDialog::showResult(QWidget* parent, const CourseSession& session, const Outcome& o,
+                                                           PicoMode pico, const QColor& picoColor)
 {
     QMessageBox box(parent);
     box.setWindowTitle(tr("Learning Route"));
@@ -158,6 +159,11 @@ GuiCourseDialog::ResultChoice GuiCourseDialog::showResult(QWidget* parent, const
         tip = tr("On to the next one!");
     box.setText(QStringLiteral("<h2>%1</h2><p style='font-size:28pt'>%2</p><p>%3</p><p>%4%</p>")
                     .arg(headline.toHtmlEscaped(), starText, tip.toHtmlEscaped()).arg(qRound(o.score)));
+    if (pico != PicoMode::Off) {  // Pico cheers after a good result and encourages gently otherwise
+        const PicoExpression e = o.stars >= 2 ? PicoExpression::Cheer : (o.stars == 1 ? PicoExpression::Cheerful : PicoExpression::Think);
+        const QSize size = pico == PicoMode::Many ? QSize(120, 156) : QSize(72, 94);
+        box.setIconPixmap(QPixmap::fromImage(renderPico(size, e, picoColor)));
+    }
     QPushButton* next = nullptr;
     QPushButton* again = nullptr;
     if (!o.nextExerciseId.isEmpty() && !o.repeat) {
@@ -317,12 +323,12 @@ void GuiCourseDialog::onPlay()
         }
 }
 
-void GuiCourseDialog::onResume()
+bool GuiCourseDialog::resume(QWidget* parent, CSettings* settings, CourseSession* session)
 {
     // Every start (and after a pause of more than an hour) begins with a short warm-up on the previous level.
     const Exercise* e = nullptr;
-    if (m_session->prepareWarmup(QDateTime::currentDateTimeUtc())) {
-        QMessageBox box(this);
+    if (session->prepareWarmup(QDateTime::currentDateTimeUtc())) {
+        QMessageBox box(parent);
         box.setWindowTitle(tr("Learning Route"));
         box.setText(tr("Shall we start with a short warm-up game? It takes a few minutes."));
         QPushButton* go = box.addButton(tr("Yes, let's go"), QMessageBox::AcceptRole);
@@ -330,18 +336,25 @@ void GuiCourseDialog::onResume()
         box.setDefaultButton(go);
         box.exec();
         if (box.clickedButton() == skip)
-            m_session->skipWarmup();
+            session->skipWarmup();
         else
-            e = m_session->warmupNext();
+            e = session->warmupNext();
     }
     if (!e)
-        e = m_session->resumeExercise();
+        e = session->resumeExercise();
     if (!e) {
-        QMessageBox::information(this, tr("Learning Route"), tr("There is nothing to continue yet."));
-        return;
+        QMessageBox::information(parent, tr("Learning Route"), tr("There is nothing to continue yet."));
+        return false;
     }
-    if (startExercise(this, m_settings, m_session, *e))
+    if (startExercise(parent, settings, session, *e))
+        return true;
+    if (session->warmupActive())
+        session->skipWarmup();  // the warm-up music is missing: do not get stuck
+    return false;
+}
+
+void GuiCourseDialog::onResume()
+{
+    if (resume(this, m_settings, m_session))
         accept();
-    else if (m_session->warmupActive())
-        m_session->skipWarmup();  // the warm-up music is missing: do not get stuck
 }
