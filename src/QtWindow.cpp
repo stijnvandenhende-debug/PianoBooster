@@ -393,6 +393,10 @@ void QtWindow::createActions()
     m_setupPreferencesAct->setShortcut(tr("Ctrl+P"));
     connect(m_setupPreferencesAct, SIGNAL(triggered()), this, SLOT(showPreferencesDialog()));
 
+    m_duoAct = new QAction(tr("&Play Together ..."), this);
+    m_duoAct->setToolTip(tr("Two players on one keyboard, or two keyboards"));
+    connect(m_duoAct, SIGNAL(triggered()), this, SLOT(showDuoDialog()));
+
     m_importAct = new QAction(tr("&Import and simplify ..."), this);
     m_importAct->setToolTip(tr("Open your own MIDI file and make it fit the notes you know"));
     connect(m_importAct, SIGNAL(triggered()), this, SLOT(showImportDialog()));
@@ -526,6 +530,7 @@ void QtWindow::createMenus()
     m_courseMenu->setToolTipsVisible(true);
     m_courseMenu->addAction(m_homeAct);
     m_courseMenu->addAction(m_courseAct);
+    m_courseMenu->addAction(m_duoAct);
 
     m_songMenu = menuBar()->addMenu(tr("&Song"));
     m_songMenu->setToolTipsVisible(true);
@@ -765,6 +770,14 @@ void QtWindow::applyAppearance()
     }
     qApp->setStyleSheet(theme.styleSheet(size));
     m_fallingBars->setTheme(theme);
+}
+
+void QtWindow::showDuoDialog()
+{
+    if (!GuiCourseDialog::openSession(&m_courseSession, this))
+        return;
+    GuiDuoDialog dialog(this, m_settings, &m_courseSession);
+    dialog.exec();
 }
 
 void QtWindow::showImportDialog()

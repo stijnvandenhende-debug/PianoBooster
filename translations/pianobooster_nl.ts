@@ -2008,6 +2008,126 @@
         <source>Learning Route</source>
         <translation>Leerroute</translation>
     </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="396"/>
+        <source>&amp;Play Together ...</source>
+        <translation>&amp;Samen spelen ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="397"/>
+        <source>Two players on one keyboard, or two keyboards</source>
+        <translation>Twee spelers op een toetsenbord, of twee toetsenborden</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="400"/>
+        <source>&amp;Import and simplify ...</source>
+        <translation>&amp;Importeren en vereenvoudigen ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="401"/>
+        <source>Open your own MIDI file and make it fit the notes you know</source>
+        <translation>Open je eigen MIDI-bestand en pas het aan de noten die je kent aan</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="404"/>
+        <source>&amp;Start screen ...</source>
+        <translation>&amp;Startscherm ...</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="405"/>
+        <source>Pico welcomes you and continues where you stopped</source>
+        <translation>Pico verwelkomt je en gaat verder waar je gestopt bent</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="475"/>
+        <source>&amp;Falling Bars</source>
+        <translation>&amp;Vallende balken</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="477"/>
+        <source>Show the notes as bars that fall onto a keyboard, with fingers</source>
+        <translation>Toon de noten als balken die op een toetsenbord vallen, met vingers</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="483"/>
+        <source>&amp;Theme</source>
+        <translation>&amp;Thema</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="486"/>
+        <source>Follow the system</source>
+        <translation>Volg het systeem</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="486"/>
+        <source>Light</source>
+        <translation>Licht</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="487"/>
+        <source>Dark</source>
+        <translation>Donker</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="487"/>
+        <source>High contrast</source>
+        <translation>Hoog contrast</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="488"/>
+        <source>High contrast (yellow on black)</source>
+        <translation>Hoog contrast (geel op zwart)</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="499"/>
+        <source>&amp;Guide (Pico)</source>
+        <translation>&amp;Gids (Pico)</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="502"/>
+        <source>Pico: a lot</source>
+        <translation>Pico: veel</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="502"/>
+        <source>Pico: a little</source>
+        <translation>Pico: weinig</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="503"/>
+        <source>Pico: off</source>
+        <translation>Pico: uit</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="514"/>
+        <source>&amp;Button size</source>
+        <translation>&amp;Knopgrootte</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="517"/>
+        <source>Normal</source>
+        <translation>Normaal</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="517"/>
+        <source>Large</source>
+        <translation>Groot</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="518"/>
+        <source>Extra large</source>
+        <translation>Extra groot</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="518"/>
+        <source>Maximum</source>
+        <translation>Maximaal</translation>
+    </message>
+    <message>
+        <location filename="../src/QtWindow.cpp" line="810"/>
+        <source>friend</source>
+        <translation>vriend</translation>
+    </message>
 </context>
 <context>
     <name>GuiCourseDialog</name>
@@ -2265,6 +2385,403 @@
         <location filename="../src/GuiLightsDialog.cpp" line="69"/>
         <source>The program was started with --lights or --no-lights; that choice is used until the next start.</source>
         <translation>Het programma is gestart met --lights of --no-lights; die keuze geldt tot de volgende start.</translation>
+    </message>
+</context>
+<context>
+    <name>GuiDuoDialog</name>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="22"/>
+        <source>Play together</source>
+        <translation>Samen spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="25"/>
+        <source>Solo (one player)</source>
+        <translation>Solo (een speler)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="26"/>
+        <source>Two players on one keyboard</source>
+        <translation>Twee spelers op een toetsenbord</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="27"/>
+        <source>Two keyboards</source>
+        <translation>Twee toetsenborden</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="29"/>
+        <source>Wait for both players</source>
+        <translation>Wacht op beide spelers</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="30"/>
+        <source>Everyone waits for their own part</source>
+        <translation>Iedereen wacht op zijn eigen partij</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="31"/>
+        <source>Keep going</source>
+        <translation>Doorspelen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="37"/>
+        <source>(notes below %1 are for the left player)</source>
+        <translation>(noten onder de %1 zijn voor de linkerspeler)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="42"/>
+        <source>Playing</source>
+        <translation>Spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="43"/>
+        <source>When one player is slower</source>
+        <translation>Als een speler trager is</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="44"/>
+        <source>Split point</source>
+        <translation>Splitspunt</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="47"/>
+        <source>Player 1</source>
+        <translation>Speler 1</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="50"/>
+        <source>Profile</source>
+        <translation>Profiel</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="51"/>
+        <source>Plays</source>
+        <translation>Speelt</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="52"/>
+        <source>Instrument</source>
+        <translation>Instrument</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="53"/>
+        <source>Colour</source>
+        <translation>Kleur</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="54"/>
+        <source>Help level</source>
+        <translation>Hulpniveau</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="55"/>
+        <source>Player 2</source>
+        <translation>Speler 2</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="65"/>
+        <source>Playing together does not give stars for a level; it counts for the daily goal and gives a duo star. Everyone keeps their own scores.</source>
+        <translation>Samen spelen geeft geen sterren voor een level; het telt wel mee voor het dagdoel en geeft een duo-ster. Iedereen houdt zijn eigen score.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="93"/>
+        <source>Right hand</source>
+        <translation>Rechterhand</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="94"/>
+        <source>Left hand</source>
+        <translation>Linkerhand</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="95"/>
+        <source>Both hands</source>
+        <translation>Beide handen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="96"/>
+        <source>Melody</source>
+        <translation>Melodie</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="97"/>
+        <source>Accompaniment</source>
+        <translation>Begeleiding</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="100"/>
+        <source>Piano</source>
+        <translation>Piano</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="100"/>
+        <source>Electric piano</source>
+        <translation>E-piano</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="100"/>
+        <source>Organ</source>
+        <translation>Orgel</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="100"/>
+        <source>Strings</source>
+        <translation>Strijkers</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="101"/>
+        <source>Guitar</source>
+        <translation>Gitaar</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="101"/>
+        <source>Marimba</source>
+        <translation>Marimba</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="101"/>
+        <source>Flute</source>
+        <translation>Fluit</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="101"/>
+        <source>Bass</source>
+        <translation>Bas</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="101"/>
+        <source>Drums</source>
+        <translation>Drums</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="106"/>
+        <source>Orange</source>
+        <translation>Oranje</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="107"/>
+        <source>Blue</source>
+        <translation>Blauw</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="108"/>
+        <source>Green</source>
+        <translation>Groen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="109"/>
+        <source>Purple</source>
+        <translation>Paars</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="113"/>
+        <source>Level %1</source>
+        <translation>Niveau %1</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiDuoDialog.cpp" line="174"/>
+        <source>Choose two different players.</source>
+        <translation>Kies twee verschillende spelers.</translation>
+    </message>
+</context>
+<context>
+    <name>GuiFallingBars</name>
+    <message>
+        <location filename="../src/GuiFallingBars.cpp" line="19"/>
+        <source>Falling bars: the notes you have to play</source>
+        <translation>Vallende balken: de noten die je moet spelen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiFallingBars.cpp" line="20"/>
+        <source>Bars fall onto the keyboard. The right hand is orange with stripes, the left hand is blue with dots. The finger number is shown in each bar.</source>
+        <translation>Balken vallen op het toetsenbord. De rechterhand is oranje met strepen, de linkerhand blauw met stippen. Het vingernummer staat in elke balk.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiFallingBars.cpp" line="109"/>
+        <source>Open a song to see the falling bars</source>
+        <translation>Open een liedje om de vallende balken te zien</translation>
+    </message>
+</context>
+<context>
+    <name>GuiHomeDialog</name>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="25"/>
+        <source>PianoBooster</source>
+        <translation>PianoBooster</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="30"/>
+        <source>Hi %1!</source>
+        <translation>Hoi %1!</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="31"/>
+        <source>Ready to play on?</source>
+        <translation>Klaar om verder te spelen?</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="40"/>
+        <source>PLAY ON</source>
+        <translation>SPEEL VERDER</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="48"/>
+        <source>Play on with the next exercise</source>
+        <translation>Verder spelen met de volgende oefening</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="59"/>
+        <source>Levels</source>
+        <translation>Levels</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="60"/>
+        <source>Songs</source>
+        <translation>Liedjes</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="65"/>
+        <source>Show the levels</source>
+        <translation>Toon de levels</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="66"/>
+        <source>Choose a song</source>
+        <translation>Kies een liedje</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiHomeDialog.cpp" line="82"/>
+        <source>Pico, your guide</source>
+        <translation>Pico, je gids</translation>
+    </message>
+</context>
+<context>
+    <name>GuiImportDialog</name>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="21"/>
+        <source>Import and simplify</source>
+        <translation>Importeren en vereenvoudigen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="24"/>
+        <source>Choose a MIDI file...</source>
+        <translation>Kies een MIDI-bestand...</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="25"/>
+        <source>No file chosen</source>
+        <translation>Geen bestand gekozen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="37"/>
+        <source>Level %1: %2</source>
+        <translation>Level %1: %2</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="45"/>
+        <source>Difficulty</source>
+        <translation>Moeilijkheid</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="47"/>
+        <source>Right hand only</source>
+        <translation>Alleen rechterhand</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="52"/>
+        <source>all</source>
+        <translation>alle</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="55"/>
+        <source>Play</source>
+        <translation>Speel</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="59"/>
+        <source>This is for your own use. You are responsible for the rights of the file. The file stays on this computer: nothing is uploaded or shared, and the original is not changed. This is no legal advice.</source>
+        <translation>Dit is voor eigen gebruik. Jij staat in voor de rechten van het bestand. Het bestand blijft op deze computer: er wordt niets geüpload of gedeeld en het origineel wordt niet gewijzigd. Dit is geen juridisch advies.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="65"/>
+        <source>My level</source>
+        <translation>Mijn level</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="69"/>
+        <source>Start at bar</source>
+        <translation>Begin bij maat</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="70"/>
+        <source>Number of bars</source>
+        <translation>Aantal maten</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="115"/>
+        <source>Open MIDI File</source>
+        <translation>MIDI-bestand openen</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="116"/>
+        <source>MIDI Files</source>
+        <translation>MIDI-bestanden</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="121"/>
+        <source>The file could not be opened.</source>
+        <translation>Het bestand kon niet geopend worden.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="128"/>
+        <source>This file cannot be used: it is damaged or not a standard MIDI file.</source>
+        <translation>Dit bestand kan niet gebruikt worden: het is beschadigd of geen standaard MIDI-bestand.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="142"/>
+        <source>Basic</source>
+        <translation>Basis</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="142"/>
+        <source>Easy</source>
+        <translation>Eenvoudig</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="142"/>
+        <source>Medium</source>
+        <translation>Gemiddeld</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="142"/>
+        <source>Almost original</source>
+        <translation>Bijna origineel</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="151"/>
+        <source>Choose a MIDI file of a song you like.</source>
+        <translation>Kies een MIDI-bestand van een liedje dat je mooi vindt.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="157"/>
+        <source>%1 notes, %2 bars, tempo %3, %4 notes you do not know yet at this level.</source>
+        <translation>%1 noten, %2 maten, tempo %3, %4 noten die je op dit level nog niet kent.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="161"/>
+        <source>There is nothing to play yet with the notes you know. Try a higher level.</source>
+        <translation>Met de noten die je kent valt er nog niets te spelen. Probeer een hoger level.</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="165"/>
+        <source>What changed: %1. (%2 notes left of %3.)</source>
+        <translation>Wat veranderd is: %1. (%2 noten over van %3.)</translation>
+    </message>
+    <message>
+        <location filename="../src/GuiImportDialog.cpp" line="182"/>
+        <source>The simplified file could not be saved.</source>
+        <translation>Het vereenvoudigde bestand kon niet bewaard worden.</translation>
     </message>
 </context>
 </TS>

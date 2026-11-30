@@ -112,3 +112,10 @@ Thanks to everyone who has already made contributions to the Piano Booster proje
 This fork adds a learning route from complete beginner to advanced (levels, stars, profiles, exercises,
 key lights per hand, metronome). Start with `docs/IMPLEMENTATIE.md` (what exists and what does not),
 `docs/BUILDING.md` (build and test) and `docs/leerschema.md` (the full specification, in Dutch).
+
+### Install (Windows)
+
+Download the latest `PianoBooster-Leerroute-<version>-win64.zip` from the *Releases* page, **extract it fully**,
+connect a USB MIDI keyboard and start `pianobooster.exe`. The learning route is in the **Learn** menu. Details,
+troubleshooting ("Qt6Gui.dll not found" means you started a raw build instead of the package), Linux/macOS build
+notes and what is not tested yet: `docs/INSTALL.md` (Dutch). Build instructions: `docs/BUILDING.md`.

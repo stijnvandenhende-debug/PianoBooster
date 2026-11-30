@@ -181,6 +181,7 @@ SET( PIANOBOOSTER_SRCS
     GuiHomeDialog.cpp
     GuiFallingBars.cpp
     GuiImportDialog.cpp
+    GuiDuoDialog.cpp
     course/CourseRules.cpp
     course/CourseSession.cpp
     course/Curriculum.cpp
@@ -188,6 +189,7 @@ SET( PIANOBOOSTER_SRCS
     course/Theme.cpp
     course/SmfReader.cpp
     course/Simplifier.cpp
+    course/Duo.cpp
     course/FallingBarsModel.cpp
     course/PicoArt.cpp
     GlView.cpp
@@ -224,6 +226,7 @@ SET( PIANOBOOSTER_MOC_HDRS
     GuiHomeDialog.h
     GuiFallingBars.h
     GuiImportDialog.h
+    GuiDuoDialog.h
 )
 
 # some .ui files
@@ -303,6 +306,11 @@ endif(NOT APPLE)
 if(NOT NO_DOCS)
     INSTALL( FILES ../README.md DESTINATION share/doc/pianobooster/ )
     INSTALL( FILES ../doc/faq.md DESTINATION share/doc/pianobooster/ )
+endif()
+
+# learning route content (curriculum, MIDI, annotations): found next to the program or in the data directory
+if(NOT WIN32)
+    install(DIRECTORY ../content/ DESTINATION ${DATA_DIR}/content)
 endif()
 
 if(NOT NO_LICENSE)
@@ -402,3 +410,18 @@ if(PB_BUILD_TESTS)
     enable_testing()
     add_subdirectory(../tests tests)
 endif()
+
+# CPack: "cpack" in the build folder makes a ZIP (Windows), a DMG (macOS) or a TGZ (Linux).
+# The Windows package with all Qt libraries is made by tools/package-windows.ps1.
+set(CPACK_PACKAGE_NAME "PianoBooster-Leerroute")
+set(CPACK_PACKAGE_VENDOR "PianoBooster contributors")
+set(CPACK_PACKAGE_DESCRIPTION_SUMMARY "PianoBooster with a learning route from beginner to advanced")
+set(CPACK_RESOURCE_FILE_LICENSE "${CMAKE_CURRENT_SOURCE_DIR}/../license.txt")
+if(WIN32)
+    set(CPACK_GENERATOR "ZIP")
+elseif(APPLE)
+    set(CPACK_GENERATOR "DragNDrop")
+else()
+    set(CPACK_GENERATOR "TGZ")
+endif()
+include(CPack)

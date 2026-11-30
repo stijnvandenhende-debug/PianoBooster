@@ -201,6 +201,9 @@ def merge(extracted_path, ts_path, table):
 
 
 if __name__ == "__main__":
+    import os
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import translations_more as more
     extracted = sys.argv[1]
-    for lang, table in (("nl", NL), ("fr", FR)):
+    for lang, table in (("nl", {**NL, **more.NL}), ("fr", {**FR, **more.FR})):
         print(lang, merge(extracted, "translations/pianobooster_%s.ts" % lang, table), "messages added")

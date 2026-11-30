@@ -471,6 +471,51 @@ QList<ProfileStore::ImportRecord> ProfileStore::imports(int profileId) const
     return out;
 }
 
+// ------------------------------------------------------------------ sessions
+
+int ProfileStore::startSession(const QString& type)
+{
+    QSqlQuery q(d->db);
+    q.prepare(QStringLiteral("INSERT INTO sessie (type, begin) VALUES (?, ?)"));
+    q.addBindValue(type);
+    q.addBindValue(QDateTime::currentDateTimeUtc().toString(Qt::ISODate));
+    return q.exec() ? q.lastInsertId().toInt() : 0;
+}
+
+bool ProfileStore::addSessionPlayer(int sessionId, const SessionPlayer& p)
+{
+    return d->exec(QStringLiteral("INSERT OR REPLACE INTO sessie_speler (sessie_id, leerling_id, rol, instrument, apparaat, kleur, score) "
+                                  "VALUES (?, ?, ?, ?, ?, ?, ?)"),
+                   {sessionId, p.profileId, p.role, p.instrument, p.device, p.color, p.score});
+}
+
+bool ProfileStore::finishSession(int sessionId)
+{
+    return d->exec(QStringLiteral("UPDATE sessie SET einde = ? WHERE id = ?"),
+                   {QDateTime::currentDateTimeUtc().toString(Qt::ISODate), sessionId});
+}
+
+QString ProfileStore::sessionType(int sessionId) const
+{
+    QSqlQuery q(d->db);
+    q.prepare(QStringLiteral("SELECT type FROM sessie WHERE id = ?"));
+    q.addBindValue(sessionId);
+    return (q.exec() && q.next()) ? q.value(0).toString() : QString();
+}
+
+QList<ProfileStore::SessionPlayer> ProfileStore::sessionPlayers(int sessionId) const
+{
+    QList<SessionPlayer> out;
+    QSqlQuery q(d->db);
+    q.prepare(QStringLiteral("SELECT leerling_id, rol, instrument, apparaat, kleur, score FROM sessie_speler WHERE sessie_id = ? ORDER BY rowid"));
+    q.addBindValue(sessionId);
+    if (q.exec())
+        while (q.next())
+            out.append({q.value(0).toInt(), q.value(1).toString(), q.value(2).toString(), q.value(3).toString(),
+                        q.value(4).toString(), q.value(5).toDouble()});
+    return out;
+}
+
 // ------------------------------------------------------------------ preferences
 
 bool ProfileStore::setPreference(int profileId, const QString& key, const QString& value)

@@ -65,3 +65,22 @@ een echt MIDI-toetsenbord (lichten, metronoomgeluid, timing), Linux, macOS en Qt
 Zie ook `docs/te-controleren.md` (gegenereerd). Samengevat: elk level op melodie, ritme en vingers nakijken,
 rechtenstatus van elk liedje controleren, timing en lichten testen met een echt toetsenbord, de nieuwe schermen
 bekijken, proeftests met kinderen, besluiten G1-G7 bevestigen (`docs/decisions.md`), soundfont en gids-figuur kiezen.
+
+## Bijgewerkt: tweede ronde (thema's, Pico, vallende balken, import, duo, pakket)
+
+Gebouwd en getest (12 Qt-testsuites en 99 Python-tests, schone release-bouw met Qt 6.8.3 + MinGW):
+
+| Onderdeel | Waar | Test |
+| --- | --- | --- |
+| Oefenmateriaal voor alle levels 1-60 (ook 7, 10, 18-20 en 49-60: pedaal, swing, 6/8, septiemakkoorden, blues, blad lezen, gehoor) | `tools/pbtool/pbtool/technique*.py` | `test_technique*.py` |
+| Thema's licht, donker, twee hoog-contrast, vier knopgroottes, contrastcontrole (vond en herstelde twee kleuren) | `src/course/Theme.*` | `tst_theme` |
+| Pico in zeven uitdrukkingen (QPainter), gidsstand veel/weinig/uit, startscherm, kindervariant, Pico in het resultaatvenster | `PicoArt.*`, `GuiHomeDialog.*` | `tst_pico`, schermafbeeldingen |
+| Vallende balken met vingers, notennamen, rusten, handkleur met patroon, toetsen lichten op | `FallingBarsModel.*`, `GuiFallingBars.*` | `tst_fallingbars`, schermafbeeldingen |
+| MIDI-lezer en -schrijver in C++ | `SmfReader.*` | `tst_smf` (afkappen, 3000 bitflips) |
+| Import en vereenvoudigen: handen, transpositie, ritme, akkoorden, sprongen, vingerzetting, deel van het stuk | `Simplifier.*`, `GuiImportDialog.*` | `tst_simplifier` (180 willekeurige liedjes, binnen het profiel) |
+| Duo: verdeling van noten (splitspunt, twee toetsenborden), wachtbeleid, samen-in-de-maat, geen levelsterren, sessies in de database | `Duo.*`, `GuiDuoDialog.*`, `ProfileStore` | `tst_duo` |
+| Windows-pakket (zip, SHA256) en `docs/INSTALL.md` | `tools/package-windows.ps1` | start zonder Qt op het PATH |
+
+Nog niet gedaan (zie ook de lijst hierboven): per-noot-gebeurtenissen en alles wat daarop steunt, doorspeelmodus en andere spelmodi,
+vingers en rusten op de OpenGL-notenbalk, partituurweergave, lyrics, Qt Quick, ouderscode, beloningen, duo in de engine
+(`Player`-klasse), pianorol-editor, latentiekalibratie, echte installer en ondertekening, handleiding en proefgroep.

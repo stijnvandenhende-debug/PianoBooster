@@ -143,6 +143,14 @@ public:
     bool recordImport(int profileId, const ImportRecord& r);
     QList<ImportRecord> imports(int profileId) const;
 
+    // --- play sessions (solo or together); players of a duo keep their own scores
+    struct SessionPlayer { int profileId = 0; QString role, instrument, device, color; double score = 0; };
+    int startSession(const QString& type);                       ///< "solo" or "duo"
+    bool addSessionPlayer(int sessionId, const SessionPlayer& p);
+    bool finishSession(int sessionId);
+    QString sessionType(int sessionId) const;
+    QList<SessionPlayer> sessionPlayers(int sessionId) const;
+
     // --- preferences per profile (theme, button size, lights, guide mode, ...)
     bool setPreference(int profileId, const QString& key, const QString& value);
     QString preference(int profileId, const QString& key, const QString& defaultValue = QString()) const;
