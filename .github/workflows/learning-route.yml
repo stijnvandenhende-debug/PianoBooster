@@ -1,0 +1,77 @@
+name: Learning route
+
+# Tests of the learning route: the Python content pipeline, and the C++ unit tests (Qt Test) built with Qt 6.
+# The Linux job is the reference; Windows (MinGW) and macOS are marked experimental until they have run green.
+
+on:
+  pull_request:
+  push:
+    branches:
+      - "develop"
+      - "master"
+      - "feature/**"
+
+jobs:
+  content:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests of pbtool
+        run: python -m unittest discover -s tools/pbtool/tests
+        env:
+          PYTHONPATH: tools/pbtool
+      - name: Content is up to date and valid
+        run: |
+          python -m pbtool build
+          git diff --exit-code content docs/te-controleren.md
+          python -m pbtool validate
+        env:
+          PYTHONPATH: tools/pbtool
+
+  cpp-tests:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-latest
+            arch: ""
+            experimental: false
+          - os: windows-latest
+            arch: win64_mingw
+            tools: tools_mingw1310
+            experimental: true
+          - os: macos-latest
+            arch: ""
+            experimental: true
+    runs-on: ${{ matrix.os }}
+    continue-on-error: ${{ matrix.experimental }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Qt
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: "6.8.*"
+          arch: ${{ matrix.arch }}
+          tools: ${{ matrix.tools }}
+          modules: qt5compat
+          cache: true
+      - name: Linux dependencies
+        if: runner.os == 'Linux'
+        run: sudo apt-get update && sudo apt-get install -y libasound2-dev libgl1-mesa-dev libxkbcommon-dev ninja-build
+      - name: Ninja (macOS)
+        if: runner.os == 'macOS'
+        run: brew install ninja
+      - name: Configure
+        shell: bash
+        run: |
+          cmake -S src -B build -G Ninja -DCMAKE_BUILD_TYPE=Release -DQT_PACKAGE_NAME=Qt6 \
+            -DUSE_FTGL=OFF -DWITH_INTERNAL_FLUIDSYNTH=OFF -DNO_LANGS=ON -DNO_DOCS=ON -DPB_BUILD_TESTS=ON
+      - name: Build
+        run: cmake --build build
+      - name: Test
+        run: ctest --test-dir build --output-on-failure
+        env:
+          QT_QPA_PLATFORM: offscreen

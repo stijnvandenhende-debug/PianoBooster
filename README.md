@@ -106,3 +106,9 @@ We are looking for musicians to make music for pianobooster. It can be education
 
 
 Thanks to everyone who has already made contributions to the Piano Booster project.
+
+## Learning route (work in progress)
+
+This fork adds a learning route from complete beginner to advanced (levels, stars, profiles, exercises,
+key lights per hand, metronome). Start with `docs/IMPLEMENTATIE.md` (what exists and what does not),
+`docs/BUILDING.md` (build and test) and `docs/leerschema.md` (the full specification, in Dutch).

@@ -1,57 +1,67 @@
 # Stand van de implementatie van het leerschema
 
 Bron: `docs/leerschema.md`. Dit overzicht zegt eerlijk wat gebouwd is, wat getest is en wat nog moet.
-Functie-ID's (A1, B1, ...) verwijzen naar de catalogus in het document.
+Functie-ID's (A1, B1, ...) verwijzen naar de catalogus in het document. Bouwen en testen: `docs/BUILDING.md`.
 
-**Testomgeving van deze ronde:** Windows zonder Qt, CMake of C++-compiler. De Python-delen zijn volledig getest
-(67 tests). De Qt-vrije C++-delen (`CourseRules`, `KeyLightPlanner`) zijn apart gecompileerd en gecontroleerd met
-`tests/standalone/rules_check.cpp`. **De Qt-delen (Curriculum, ProfileStore, dialogen, aanpassing in `Conductor`)
-zijn nog nooit gecompileerd of gedraaid.** Bouw ze eerst met Qt 5 of 6 en draai `ctest` voor je ze vertrouwt.
+**Gecontroleerd:** het volledige programma bouwt met Qt 6.8.3 + MinGW 13.1 (Windows 11, C++17). Er draaien
+**85 Python-tests** en **6 Qt-testsuites** (`ctest`), allemaal groen, en het programma start zonder fout.
+**Niet gecontroleerd:** de nieuwe schermen met de hand bekeken (geen scherm beschikbaar tijdens het werk),
+een echt MIDI-toetsenbord (lichten, metronoomgeluid, timing), Linux, macOS en Qt 5.
 
 ## Gebouwd en getest
 
 | Onderdeel | Waar | Test |
 | --- | --- | --- |
 | Document, schetsen, gids Pico | `docs/leerschema.md`, `docs/ui/` | n.v.t. |
-| Curriculum: 8 fases, 8 voorbereidingslevels + levels 1-60, sublevels A/B/C, snel spoor (12) en ondersteund spoor (23) per level (A1, A2, A3 data, A10) | `tools/pbtool/pbtool/curriculum.py` -> `content/curriculum/curriculum.json` | `tools/pbtool/tests/test_content.py` |
-| JSON-schema en validatie (4.1) | `content/curriculum/schema.json`, `pbtool validate` | idem |
-| MIDI-schrijver en -lezer (4.5), defensief tegen beschadigde bestanden | `pbtool/midi.py` | `test_core.py` (afkappen, 2000 bitflips) |
-| Liedjes met afgeleide vingerzetting, geverifieerd tegen de vingers in het document; MIDI en annotaties voor 27 versies (levels 1-6, 8, 9, 12, 16, 17, 21, 22) (F2, E1 data) | `pbtool/songs.py`, `positions.py`, `content/midi`, `content/annotaties` | `test_core.py::SongsTest` |
-| Liedjesbibliotheek met bron en rechtenstatus, 103 titels uit lijst A-G (F5) | `pbtool/library.py` | `test_content.py` |
-| Leesreeksgenerator, ritmegenerator, echo, remedie-stappen (B1, B2, B3, B4 stappen) | `pbtool/generators.py` | eigenschapstests met 100 seeds |
-| Regels: sterren, tempo, tempotrap, hulpniveaus, schakelregels, weging, itemstatistiek, moeilijkheidsscore, Leitner, remedieplanner, opwarming, streak (4.3, 4.4, 6.4, 6.5 regels, 9.1, 9.3) | `pbtool/rules.py` en `src/course/CourseRules.*` | `test_rules.py`, `tests/standalone/rules_check.cpp` |
-| Automatische niveau-analyse van een MIDI-bestand (F6) | `pbtool/levelanalysis.py`, `pbtool analyze` | `test_core.py` |
-| Lichtgevende toetsen alleen voor de gekozen hand, met lijst van aangezette noten (M2-M4, G10) | `src/course/KeyLightPlanner.h`, `Conductor.cpp` | `tests/tst_keylightplanner.cpp`, `rules_check.cpp` |
+| Curriculum: 8 fases, 8 voorbereidingslevels + levels 1-60, sublevels A/B/C, snel spoor (12) en ondersteund spoor (23) per level (A1, A2, A3, A10) | `tools/pbtool/pbtool/curriculum.py` -> `content/curriculum/curriculum.json` | `test_content.py`, `tst_curriculum` |
+| JSON-schema en validatie (4.1) | `content/curriculum/schema.json`, `pbtool validate` | `test_content.py` |
+| MIDI-schrijver (meerdere sporen, akkoorden) en -lezer, defensief tegen beschadigde bestanden (4.5) | `pbtool/midi.py` | `test_core.py` (afkappen, 2000 bitflips) |
+| Liedjes met afgeleide vingerzetting, vergeleken met de vingers in het document (F2) | `songs.py`, `positions.py` | `test_core.py` |
+| **Technische oefeningen voor levels 11-48:** toonladders in 12 toonsoorten, vijfvingerposities, chromatisch, intervallen, drieklanken, omkeringen, begeleidingspatronen, bourdon, ronde, spiegelbeweging, arpeggio's, twee octaven (F3) | `technique.py`, `technique_more.py` | `test_technique.py` (18 tests) |
+| 147 liedjes/oefenstukken met bron en rechtenstatus (F5); 18 versies met melodie en 46 technische stukken met MIDI en annotatie | `library.py`, `content/` | `test_content.py` |
+| Generators: leesreeks, ritme, echo, remedie-stappen (B1, B2, B3, B4) | `generators.py` | eigenschapstests met 100 seeds |
+| Regels: sterren, tempo, tempotrap, hulpniveaus, schakelregels, weging, itemstatistiek, moeilijkheidsscore, Leitner, remedieplanner, opwarming, streak | `rules.py` en `src/course/CourseRules.*` | `test_rules.py`, `tst_courserules`, `tests/standalone/rules_check.cpp` |
+| Niveau-analyse van een MIDI-bestand (F6) | `levelanalysis.py`, `pbtool analyze` | `test_core.py` |
+| Lichtgevende toetsen alleen voor de gekozen hand, opruimen bij handwissel/stop/terugspoelen, instellingenvenster, `--lights`/`--no-lights` (G9, G10, M2-M6) | `KeyLightPlanner.h`, `Conductor.cpp`, `GuiLightsDialog.*` | `tst_keylightplanner` |
+| SQLite-profielen met migraties, meerdere profielen strikt gescheiden, hervatten, itemstatistieken, export JSON/CSV (3.5, 3.7, A13, A16, A17, D10) | `src/course/ProfileStore.*` | `tst_profilestore` |
+| **Sessie:** einde van een oefening scoren, sterren op de afsluitende oefening van een sublevel, levelbadge, hulpniveau afbouwen, spoor wisselen volgens de regels, nooit vast (onder 60 procent dezelfde oefening, na vijf keer aanbod om over te slaan), volgende oefening, hervatpunt (4.3, 4.4, 4.9, A17) | `src/course/CourseSession.*` | `tst_coursesession` |
+| **Opwarming met het vorige level** met de regels voor 80/60 procent, langere afwezigheid, leveltest na 30 dagen, hoogstens twee rondes, overslaan (A18, P4-P6) | `CourseSession::prepareWarmup` | `tst_coursesession` |
+| Menu *Leren > Leerroute*: profielkeuze, levelkaart met sterren, "Doorgaan", start van een oefening, vriendelijk resultaatvenster | `GuiCourseDialog.*`, `QtWindow.*` | bouwt; niet handmatig bekeken |
+| **Metronoom** (menu Setup), accent op de eerste tel, keuze bewaard (C4) | `Bar.*` (beat-bit), `Conductor.*` | `tst_bar` (tellen en maten); geluid niet beluisterd |
+| Nederlandse en Franse vertalingen van alle nieuwe tekst | `translations/`, `tools/add_translations.py` | `lrelease` compileert ze |
+| Bugfixes uit het hoofdproject: #334, #356, #352, #364 | zie pull request #365 | `tst_bar` |
+| Bouw: C++17, MinGW/Windows-botsing `std::byte` opgelost, `Qt Sql` toegevoegd | `src/CMakeLists.txt`, headers | volledige bouw |
+| CI-workflow, `.editorconfig`, `.clang-format`, `CONTRIBUTING.md`, `docs/BUILDING.md` | `.github/workflows/learning-route.yml` | workflow nog niet gedraaid |
 
-## Geschreven, nog niet gecompileerd (Qt)
+## Beperkingen van wat er nu is
 
-| Onderdeel | Waar |
-| --- | --- |
-| Curriculum-lader (A1) | `src/course/Curriculum.*`, `tests/tst_curriculum.cpp` |
-| SQLite-profielen met migraties, meerdere profielen, hervatten, itemstatistieken, export JSON/CSV (3.5, 3.7, A13, A16, A17, D10) | `src/course/ProfileStore.*`, `tests/tst_profilestore.cpp` |
-| Menu Leren > Leerroute: profielkeuze, levelkaart met sterren, "Doorgaan", start van een oefening | `src/GuiCourseDialog.*` |
-| Menu Setup > Keyboard Lights: aan/uit, kanaal, testknop, bewaard, `--lights`/`--no-lights` gaan voor (G9, M5, M6) | `src/GuiLightsDialog.*`, `QtWindow.cpp`, `Cfg.*` |
-| Lichten in `CConductor`: hand-filter, opruimen bij hand-wissel, stop, rewind | `src/Conductor.cpp` |
+- **De score is een grove maat:** het percentage noten dat niet te laat was (`CRating::rating`), gemeten aan het einde
+  van het liedje. Er worden nog geen noten, timing of aarzeling per noot bewaard; dus nog geen zwakke-puntenanalyse,
+  geen remedie-oefeningen in het programma en geen herhalingsdozen (de regels en de opslag bestaan wel).
+- **Oefeningen zonder muziek:** van de 12/23 oefeningen per level hebben alleen de oefeningen met een liedje of een
+  vooraf gegenereerde leesreeks een bestand. Quiz, echo, ritme klappen, tempotrap en de herhalingsmix hebben nog
+  geen eigen weergave; die tonen "nog geen muziek".
+- **Het tempo van een oefening** wordt bewaard en voorgesteld, maar nog niet automatisch in de speler ingesteld.
+- **Liedjes met status "onzeker"** (*Happy Birthday*, *Alle eendjes*) zitten wel in de gegevens, maar worden niet
+  meegeleverd (alleen met `PB_COURSE_DEV=1`).
 
 ## Nog niet gedaan
 
-Volgorde volgens het uitvoeringsplan. Niets hiervan is begonnen.
-
 | Fase | Wat |
 | --- | --- |
-| 0, 1 | Qt 6 als enige doel, CMake 3.21 met presets, CI-matrix, soundfont, clang-tidy, sanitizers |
+| 0, 1 | Qt 5 en macOS/Linux bouw controleren, `CMakePresets.json`, clang-tidy, sanitizers, soundfont meeleveren |
 | 2 | Hotplug, latentiekalibratie, jittermeting, fuzz-test van de C++-parser (de Python-lezer heeft die wel) |
-| 3 | `IScoreSink`, `EventLogger` en haken in `pianistInput`: **er worden nog geen noten of scores bewaard**; het resultaat van een oefening komt dus nog niet in de profielen |
-| 4 | Doorstroming en schakelen in het programma zelf (de regels bestaan, ze zijn nog niet aangesloten), leveltest, mini-concert |
-| 5 | Qt Quick-schermen, resultaatscherm, thema's, kindermodus, knopgroottes, ouderscode, toegankelijkheid |
-| 6 | Doorspeelmodus, loop slepen, metronoom, automatisch tempo in de engine, hulpniveaus in de weergave |
-| 7 | Vingers, rusten, notennamen, handzetting op het toetsenbord, vallende balken, lyrics |
-| 8 | Levels 7, 10, 11, 13-15, 18-20 en 23-60 hebben structuur maar (bijna) geen melodieen (zie `docs/te-controleren.md`); import van een eigen MIDI met vereenvoudigen (alleen de niveau-analyse bestaat) |
-| 9 | Remedie-oefeningen in het programma, 5-minutentraining, opwarming, badges, feedback in gewone taal |
-| 10, 11 | Rest van de catalogus, duo/split met `Player`-klasse, vertalingen, installers, handleiding, proefgroep |
+| 3 | `IScoreSink`, `EventLogger` en haken in `pianistInput` voor gebeurtenissen per noot |
+| 4 | Oefentypes met eigen weergave: quiz, echo, ritme klappen, tempotrap; leveltest met drie onbekende melodieen; mini-concert |
+| 5 | Qt Quick-schermen (levelkaart als pad), resultaatscherm met gekleurde partituur, thema's licht/donker/hoog contrast, kindermodus, knopgroottes, ouderscode, schermlezer |
+| 6 | Doorspeelmodus, loop slepen, automatisch tempo in de engine, hulpniveaus in de weergave, voortellen, BPM-weergave |
+| 7 | Vingers boven de noten, rusten, notennamen, handzetting op het toetsenbord, vallende balken, lyrics |
+| 8 | Melodieen voor levels 7, 10, 18-20 en 49-60; import van een eigen MIDI met vereenvoudigen en vingerzetting |
+| 9 | Remedie-oefeningen, 5-minutentraining, badges en streaks in de interface, feedback in gewone taal |
+| 10, 11 | Rest van de catalogus, Pico, duo/split met `Player`-klasse, installers, handleiding, proefgroep |
 
 ## Wat een mens moet doen (uit het document)
 
 Zie ook `docs/te-controleren.md` (gegenereerd). Samengevat: elk level op melodie, ritme en vingers nakijken,
-rechtenstatus van elk liedje controleren, timing testen met een echt toetsenbord, proeftests met kinderen,
-besluiten G1-G7 bevestigen (`docs/decisions.md`), soundfont en gids-figuur kiezen.
+rechtenstatus van elk liedje controleren, timing en lichten testen met een echt toetsenbord, de nieuwe schermen
+bekijken, proeftests met kinderen, besluiten G1-G7 bevestigen (`docs/decisions.md`), soundfont en gids-figuur kiezen.
