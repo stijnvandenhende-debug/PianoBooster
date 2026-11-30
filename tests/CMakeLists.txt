@@ -11,7 +11,7 @@ endif()
 find_package(${QT_PACKAGE_NAME} REQUIRED COMPONENTS Core Sql Test)
 
 set(COURSE_DIR ${CMAKE_CURRENT_LIST_DIR}/../src/course)
-set(COURSE_SRCS ${COURSE_DIR}/CourseRules.cpp ${COURSE_DIR}/Curriculum.cpp ${COURSE_DIR}/ProfileStore.cpp)
+set(COURSE_SRCS ${COURSE_DIR}/CourseRules.cpp ${COURSE_DIR}/Curriculum.cpp ${COURSE_DIR}/ProfileStore.cpp ${COURSE_DIR}/CourseSession.cpp)
 set(CONTENT_DIR ${CMAKE_CURRENT_LIST_DIR}/../content)
 
 set(CMAKE_AUTOMOC ON)
@@ -30,3 +30,4 @@ pb_add_test(tst_courserules)
 pb_add_test(tst_keylightplanner)
 pb_add_test(tst_curriculum)
 pb_add_test(tst_profilestore)
+pb_add_test(tst_coursesession)

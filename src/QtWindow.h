@@ -64,6 +64,12 @@ public:
 
     void songEventUpdated(eventBits_t eventBits)
     {
+        if ((eventBits & EVENT_BITS_playingStopped) != 0 && m_courseSession.active()
+                && m_song->getRating()->totalNoteCount() > 0){
+            // end of a learning route exercise: score it (after this event, outside the timer callback)
+            const double score = m_song->getRating()->rating();
+            QTimer::singleShot(0, this, [this, score]() { courseExerciseFinished(score); });
+        }
         if ((eventBits & EVENT_BITS_playingStopped) != 0){
             if (m_sidePanel->isRepeatSong()){
                 m_topBar->on_playFromStartButton_clicked(true);
@@ -114,6 +120,7 @@ private slots:
     }
 
     void showCourseDialog();
+    void courseExerciseFinished(double score);
 
     void showKeyboardSetup()
     {
@@ -239,6 +246,7 @@ private:
     QMenu *m_helpMenu;
 
     CSong* m_song;
+    pbcourse::CourseSession m_courseSession;
     CScore* m_score;
     QAction *m_separatorAct;
 

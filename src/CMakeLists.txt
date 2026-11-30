@@ -176,6 +176,7 @@ SET( PIANOBOOSTER_SRCS
     GuiLightsDialog.cpp
     GuiCourseDialog.cpp
     course/CourseRules.cpp
+    course/CourseSession.cpp
     course/Curriculum.cpp
     course/ProfileStore.cpp
     GlView.cpp

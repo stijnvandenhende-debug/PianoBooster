@@ -95,25 +95,95 @@ QString GuiCourseDialog::profileDatabasePath()
     return dir + QStringLiteral("/profiles.sqlite");
 }
 
-bool GuiCourseDialog::init(CSettings* settings)
+bool GuiCourseDialog::openSession(CourseSession* session, QWidget* parent)
 {
-    m_settings = settings;
+    if (session->isOpen())
+        return true;
     const QString file = findCurriculumFile();
     QString error;
-    if (file.isEmpty() || !m_curriculum.load(file, &error)) {
-        QMessageBox::warning(this, tr("Learning Route"),
+    if (file.isEmpty()) {
+        QMessageBox::warning(parent, tr("Learning Route"),
                              tr("The learning route content was not found. Set the PB_CONTENT_DIR environment variable "
-                                "to the content folder, or install the content next to the program.")
-                                 + (error.isEmpty() ? QString() : QStringLiteral("\n\n") + error));
+                                "to the content folder, or install the content next to the program."));
         return false;
     }
-    m_store.reset(new ProfileStore(profileDatabasePath()));
-    if (!m_store->open(&error)) {
-        QMessageBox::warning(this, tr("Learning Route"), tr("The profile database could not be opened:\n%1").arg(error));
+    if (!session->open(file, profileDatabasePath(), &error)) {
+        QMessageBox::warning(parent, tr("Learning Route"), tr("The learning route could not be opened:\n%1").arg(error));
         return false;
     }
-    if (m_store->profiles().isEmpty())
-        m_store->createProfile(tr("Student"), QStringLiteral("volwassene"));
+    return true;
+}
+
+bool GuiCourseDialog::startExercise(QWidget* parent, CSettings* settings, CourseSession* session, const Exercise& e)
+{
+    CourseSession::MusicProblem problem;
+    const QString path = session->musicPath(e, &problem, !qgetenv("PB_COURSE_DEV").isEmpty());
+    if (path.isEmpty() || !QFileInfo::exists(path)) {
+        QString why = tr("The music file was not found.");
+        if (problem == CourseSession::MusicProblem::NoMusic)
+            why = tr("There is no music for this exercise yet.");
+        else if (problem == CourseSession::MusicProblem::NotAvailable)
+            why = tr("This song is still being checked and is not available yet.");
+        QMessageBox::information(parent, tr("Learning Route"), why);
+        return false;
+    }
+    const Level* lv = session->curriculum().level(e.level);
+    session->begin(e, lv ? (e.track == Track::Supported ? lv->startTempoSupported : lv->startTempo) : 60);
+    settings->openSongFile(path);
+    return true;
+}
+
+GuiCourseDialog::ResultChoice GuiCourseDialog::showResult(QWidget* parent, const CourseSession& session, const Outcome& o)
+{
+    QMessageBox box(parent);
+    box.setWindowTitle(tr("Learning Route"));
+    // stars as symbols AND words: colour is never the only signal
+    const QString starText = QString(o.stars, QChar(0x2605)) + QString(3 - o.stars, QChar(0x2606));
+    QString headline = o.stars >= 3 ? tr("Well done!") : o.stars == 2 ? tr("Good job!") : o.stars == 1 ? tr("Nice try!")
+                                                                                                      : tr("Let's practise this a bit more.");
+    QString tip;
+    if (o.levelComplete)
+        tip = tr("You finished this level!");
+    else if (o.sublevelStarEarned)
+        tip = tr("You earned a star for this part.");
+    else if (o.trackChanged && o.track == Track::Supported)
+        tip = tr("Let's take the practice route for a while. Small steps work!");
+    else if (o.trackChanged)
+        tip = tr("You are doing great: back to the quick route.");
+    else if (o.offerSkipSublevel)
+        tip = tr("You can skip this part and come back to it later if you like.");
+    else if (o.repeat)
+        tip = tr("Let's try this one more time, a little slower.");
+    else if (o.passed)
+        tip = tr("On to the next one!");
+    box.setText(QStringLiteral("<h2>%1</h2><p style='font-size:28pt'>%2</p><p>%3</p><p>%4%</p>")
+                    .arg(headline.toHtmlEscaped(), starText, tip.toHtmlEscaped()).arg(qRound(o.score)));
+    QPushButton* next = nullptr;
+    QPushButton* again = nullptr;
+    if (!o.nextExerciseId.isEmpty() && !o.repeat) {
+        next = box.addButton(tr("Next"), QMessageBox::AcceptRole);
+        again = box.addButton(tr("Play again"), QMessageBox::ActionRole);
+    } else {
+        again = box.addButton(o.repeat ? tr("Try again") : tr("Play again"), QMessageBox::AcceptRole);
+    }
+    QPushButton* stop = box.addButton(tr("Stop for now"), QMessageBox::RejectRole);
+    box.setDefaultButton(next ? next : again);
+    box.exec();
+    Q_UNUSED(session);
+    if (box.clickedButton() == next)
+        return ResultChoice::Next;
+    if (box.clickedButton() == again)
+        return ResultChoice::TryAgain;
+    Q_UNUSED(stop);
+    return ResultChoice::Stop;
+}
+
+bool GuiCourseDialog::init(CSettings* settings, CourseSession* session)
+{
+    m_settings = settings;
+    m_session = session;
+    if (!m_session || !m_session->isOpen())
+        return false;
     reloadProfiles();
     return true;
 }
@@ -136,10 +206,10 @@ QString GuiCourseDialog::selectedLevelId() const
 
 void GuiCourseDialog::reloadProfiles()
 {
-    const int previous = currentProfileId();
+    const int previous = m_session->profile();
     m_profileCombo->blockSignals(true);
     m_profileCombo->clear();
-    for (const Profile& p : m_store->profiles())
+    for (const Profile& p : m_session->store().profiles())
         m_profileCombo->addItem(p.name, p.id);
     const int idx = m_profileCombo->findData(previous);
     m_profileCombo->setCurrentIndex(idx >= 0 ? idx : 0);
@@ -149,7 +219,8 @@ void GuiCourseDialog::reloadProfiles()
 
 void GuiCourseDialog::onProfileChanged()
 {
-    m_starsLabel->setText(tr("Stars: %1").arg(m_store->totalStars(currentProfileId())));
+    m_session->setProfile(currentProfileId());
+    m_starsLabel->setText(tr("Stars: %1").arg(m_session->store().totalStars(currentProfileId())));
     fillLevels();
 }
 
@@ -166,34 +237,29 @@ void GuiCourseDialog::onNewProfile()
         return;
     const QString type = chosen == types[0] ? QStringLiteral("kind")
                          : chosen == types[2] ? QStringLiteral("terugkeerder") : QStringLiteral("volwassene");
-    const int id = m_store->createProfile(name, type);
+    const int id = m_session->store().createProfile(name, type);
+    m_session->setProfile(id);
     reloadProfiles();
-    m_profileCombo->setCurrentIndex(m_profileCombo->findData(id));
 }
 
 void GuiCourseDialog::fillLevels()
 {
     m_levels->clear();
     const int profile = currentProfileId();
-    bool unlocked = true;  // levels open up one after the other; nothing is ever taken away
-    for (const Phase& phase : m_curriculum.phases()) {
+    for (const Phase& phase : m_session->curriculum().phases()) {
         QTreeWidgetItem* phaseItem = new QTreeWidgetItem(m_levels, {tr("Phase %1: %2").arg(phase.id).arg(phase.name), QString()});
         phaseItem->setFlags(phaseItem->flags() & ~Qt::ItemIsSelectable);
         for (const QString& id : phase.levels) {
-            const Level* lv = m_curriculum.level(id);
+            const Level* lv = m_session->curriculum().level(id);
             if (!lv)
                 continue;
-            const int stars = m_store->levelStars(profile, id);
-            const bool done = m_store->levelComplete(profile, id);
-            // Never rely on colour alone: a status word and a symbol too.
-            QString status = done ? QStringLiteral("✓ ") : (stars > 0 ? QStringLiteral("◐ ") : QString());
+            const int stars = m_session->store().levelStars(profile, id);
+            const bool done = m_session->levelDone(id);
+            // Never rely on colour alone: a symbol too.
+            const QString status = done ? QStringLiteral("✓ ") : (stars > 0 ? QStringLiteral("◐ ") : QString());
             QTreeWidgetItem* item = new QTreeWidgetItem(phaseItem, {status + id + QStringLiteral("  ") + lv->name,
-                                                                    QStringLiteral("%1/9").arg(stars)});
+                                                                    QStringLiteral("%1").arg(stars)});
             item->setData(0, Qt::UserRole, id);
-            if (!unlocked && !done && stars == 0)
-                item->setForeground(0, palette().brush(QPalette::Disabled, QPalette::Text));
-            if (!done)
-                unlocked = false;
         }
         phaseItem->setExpanded(true);
     }
@@ -202,7 +268,7 @@ void GuiCourseDialog::fillLevels()
 
 void GuiCourseDialog::onLevelSelected()
 {
-    const Level* lv = m_curriculum.level(selectedLevelId());
+    const Level* lv = m_session->curriculum().level(selectedLevelId());
     if (!lv) {
         m_levelInfo->setText(tr("Choose a level."));
         m_exercises->clear();
@@ -225,62 +291,14 @@ void GuiCourseDialog::fillExercises()
     const QString id = selectedLevelId();
     if (id.isEmpty())
         return;
-    for (const Exercise& e : m_curriculum.exercisesFor(id, currentTrack())) {
-        QListWidgetItem* it = new QListWidgetItem(QStringLiteral("%1%2  %3").arg(e.sublevel, QString::number(m_exercises->count() + 1),
-                                                                                    e.name), m_exercises);
+    QList<Exercise> list = m_session->curriculum().exercisesFor(id, currentTrack());
+    if (list.isEmpty())  // phase 0 has one track
+        list = m_session->curriculum().exercisesFor(id, Track::Fast);
+    int nr = 0;
+    for (const Exercise& e : list) {
+        QListWidgetItem* it = new QListWidgetItem(QStringLiteral("%1%2  %3").arg(e.sublevel).arg(++nr).arg(e.name), m_exercises);
         it->setData(Qt::UserRole, e.id);
     }
-    // phase 0 levels have one exercise on the fast track only
-    if (m_exercises->count() == 0 && currentTrack() == Track::Supported)
-        for (const Exercise& e : m_curriculum.exercisesFor(id, Track::Fast)) {
-            QListWidgetItem* it = new QListWidgetItem(e.name, m_exercises);
-            it->setData(Qt::UserRole, e.id);
-        }
-}
-
-QString GuiCourseDialog::exercisePath(const Exercise& e, QString* problem) const
-{
-    const Level* lv = m_curriculum.level(e.level);
-    if (!e.songId.isEmpty()) {
-        const Song* song = m_curriculum.song(e.songId);
-        const SongVersion* v = lv ? m_curriculum.versionFor(e.songId, lv->hand, lv->number()) : nullptr;
-        if (!song || !v) {
-            *problem = tr("There is no music for this exercise yet.");
-            return QString();
-        }
-        // Only songs whose rights status is "vrij" are shipped; others are for developers only.
-        if (!song->ships && qgetenv("PB_COURSE_DEV").isEmpty()) {
-            *problem = tr("This song is still being checked and is not available yet.");
-            return QString();
-        }
-        return m_curriculum.absolutePath(v->midi);
-    }
-    // generated reading exercises have their own file
-    const QString generated = m_curriculum.absolutePath(
-        QStringLiteral("midi/L%1/oefeningen/%2.mid").arg(lv ? lv->number() : 0, 2, 10, QLatin1Char('0')).arg(e.id));
-    if (QFileInfo::exists(generated))
-        return generated;
-    *problem = tr("There is no music for this exercise yet.");
-    return QString();
-}
-
-void GuiCourseDialog::startExercise(const Exercise& e)
-{
-    QString problem;
-    const QString path = exercisePath(e, &problem);
-    if (path.isEmpty() || !QFileInfo::exists(path)) {
-        QMessageBox::information(this, tr("Learning Route"), problem.isEmpty() ? tr("The music file was not found.") : problem);
-        return;
-    }
-    ResumePoint rp;
-    rp.level = e.level;
-    rp.sublevel = e.sublevel;
-    rp.track = e.track;
-    rp.exercise = e.id;
-    rp.lastSession = QDateTime::currentDateTimeUtc();
-    m_store->saveResume(currentProfileId(), rp);
-    m_settings->openSongFile(path);
-    accept();  // back to the main window, which plays the exercise
 }
 
 void GuiCourseDialog::onPlay()
@@ -291,34 +309,21 @@ void GuiCourseDialog::onPlay()
         return;
     }
     const QString id = it->data(Qt::UserRole).toString();
-    for (const Exercise& e : m_curriculum.exercises())
+    for (const Exercise& e : m_session->curriculum().exercises())
         if (e.id == id) {
-            startExercise(e);
+            if (startExercise(this, m_settings, m_session, e))
+                accept();  // back to the main window, which plays the exercise
             return;
         }
 }
 
 void GuiCourseDialog::onResume()
 {
-    const ResumePoint rp = m_store->resume(currentProfileId());
-    QString levelId = rp.valid() ? rp.level : (m_curriculum.levels().isEmpty() ? QString() : m_curriculum.levels().first().id);
-    // "Continue" starts at the first exercise of the first level that is not finished yet
-    if (!rp.valid())
-        for (const Level& l : m_curriculum.levels())
-            if (!m_store->levelComplete(currentProfileId(), l.id) && l.phase >= 0) {
-                levelId = l.id;
-                break;
-            }
-    const Track track = rp.valid() ? rp.track : Track::Fast;
-    const QList<Exercise> list = m_curriculum.exercisesFor(levelId, track);
-    if (list.isEmpty()) {
+    const Exercise* e = m_session->resumeExercise();
+    if (!e) {
         QMessageBox::information(this, tr("Learning Route"), tr("There is nothing to continue yet."));
         return;
     }
-    for (const Exercise& e : list)
-        if (!rp.valid() || e.id == rp.exercise) {
-            startExercise(e);
-            return;
-        }
-    startExercise(list.first());
+    if (startExercise(this, m_settings, m_session, *e))
+        accept();
 }

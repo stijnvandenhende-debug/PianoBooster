@@ -1,12 +1,11 @@
 /*!
     @file           GuiCourseDialog.h
 
-    @brief          "Leerroute": profile choice, level map with stars, and starting an exercise.
+    @brief          "Leerroute": profile choice, level map with stars, starting an exercise, and the
+                    friendly result window after an exercise.
 
-    First step of the learning route interface (docs/leerschema.md): shows the levels of
-    content/curriculum/curriculum.json with stars from the profile database, offers
-    "Speel verder" (resume) and plays the MIDI file of the chosen exercise in the normal
-    PianoBooster view. Scoring of attempts is recorded by the next step (EventLogger).
+    Works on a CourseSession (src/course/CourseSession.h) that is owned by the main window, so
+    progress survives closing the dialog. See docs/leerschema.md.
 
     Copyright (c)   2026, PianoBooster contributors, all rights reserved
 
@@ -30,10 +29,8 @@
 #define GUICOURSEDIALOG_H
 
 #include <QDialog>
-#include <memory>
 
-#include "course/Curriculum.h"
-#include "course/ProfileStore.h"
+#include "course/CourseSession.h"
 
 class CSettings;
 class QComboBox;
@@ -41,7 +38,6 @@ class QLabel;
 class QListWidget;
 class QPushButton;
 class QTreeWidget;
-class QTreeWidgetItem;
 
 class GuiCourseDialog : public QDialog
 {
@@ -51,12 +47,22 @@ public:
     explicit GuiCourseDialog(QWidget* parent = nullptr);
     ~GuiCourseDialog() override;
 
-    /// Returns false (and shows why) if the curriculum could not be found.
-    bool init(CSettings* settings);
+    /// Shows the level map for `session`. Returns false if the session is not open.
+    bool init(CSettings* settings, pbcourse::CourseSession* session);
 
     /// Where curriculum.json is searched: PB_CONTENT_DIR, next to the program, in the data dir, in the source tree.
     static QString findCurriculumFile();
     static QString profileDatabasePath();
+    /// Opens the session (curriculum + profile database) and tells the user if that fails.
+    static bool openSession(pbcourse::CourseSession* session, QWidget* parent);
+
+    /// Starts an exercise: loads its music file in the main view. Returns false (and tells why) if it cannot.
+    static bool startExercise(QWidget* parent, CSettings* settings, pbcourse::CourseSession* session,
+                              const pbcourse::Exercise& e);
+
+    enum class ResultChoice { Next, TryAgain, Stop };
+    /// The friendly result window: stars, one tip in plain language, never a red cross.
+    static ResultChoice showResult(QWidget* parent, const pbcourse::CourseSession& session, const pbcourse::Outcome& outcome);
 
 private slots:
     void onProfileChanged();
@@ -70,15 +76,12 @@ private:
     void reloadProfiles();
     void fillLevels();
     void fillExercises();
-    QString exercisePath(const pbcourse::Exercise& e, QString* problem) const;
     int currentProfileId() const;
     QString selectedLevelId() const;
     pbcourse::Track currentTrack() const;
-    void startExercise(const pbcourse::Exercise& e);
 
     CSettings* m_settings = nullptr;
-    pbcourse::Curriculum m_curriculum;
-    std::unique_ptr<pbcourse::ProfileStore> m_store;
+    pbcourse::CourseSession* m_session = nullptr;
 
     QComboBox* m_profileCombo;
     QPushButton* m_newProfile;

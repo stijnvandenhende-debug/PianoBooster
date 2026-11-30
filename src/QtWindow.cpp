@@ -668,9 +668,34 @@ void QtWindow::keyboardShortcuts()
 void QtWindow::showCourseDialog()
 {
     m_glWidget->stopTimerEvent();
-    GuiCourseDialog courseDialog(this);
-    if (courseDialog.init(m_settings))
-        courseDialog.exec();
+    if (GuiCourseDialog::openSession(&m_courseSession, this)) {
+        GuiCourseDialog courseDialog(this);
+        if (courseDialog.init(m_settings, &m_courseSession))
+            courseDialog.exec();
+    }
+    m_song->flushMidiInput();
+    m_glWidget->startTimerEvent();
+}
+
+// Called when a learning route exercise has been played to the end.
+void QtWindow::courseExerciseFinished(double score)
+{
+    m_glWidget->stopTimerEvent();
+    const pbcourse::Outcome outcome = m_courseSession.finish(score);
+    const GuiCourseDialog::ResultChoice choice = GuiCourseDialog::showResult(this, m_courseSession, outcome);
+    const pbcourse::Exercise* target = nullptr;
+    // find the exercise to play next: the suggested one, or the same one again
+    const QString wanted = choice == GuiCourseDialog::ResultChoice::TryAgain && !outcome.repeat ? m_courseSession.current().id
+                           : (choice == GuiCourseDialog::ResultChoice::Stop ? QString() : outcome.nextExerciseId);
+    if (!wanted.isEmpty()) {
+        for (const pbcourse::Exercise& e : m_courseSession.curriculum().exercises())
+            if (e.id == wanted) {
+                target = &e;
+                break;
+            }
+    }
+    if (target)
+        GuiCourseDialog::startExercise(this, m_settings, &m_courseSession, *target);
     m_song->flushMidiInput();
     m_glWidget->startTimerEvent();
 }
