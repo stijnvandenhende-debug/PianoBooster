@@ -31,3 +31,13 @@ pb_add_test(tst_keylightplanner)
 pb_add_test(tst_curriculum)
 pb_add_test(tst_profilestore)
 pb_add_test(tst_coursesession)
+
+# tst_bar needs the real bar counter and the MIDI file classes (static pulses-per-quarter-note)
+find_package(${QT_PACKAGE_NAME} REQUIRED COMPONENTS Gui Widgets)
+set(SRC_DIR ${CMAKE_CURRENT_LIST_DIR}/../src)
+add_executable(tst_bar tst_bar.cpp ${SRC_DIR}/Bar.cpp ${SRC_DIR}/MidiFile.cpp ${SRC_DIR}/MidiTrack.cpp
+               ${SRC_DIR}/Util.cpp ${SRC_DIR}/Cfg.cpp ${SRC_DIR}/Merge.cpp ${SRC_DIR}/StavePosition.cpp)
+target_include_directories(tst_bar PRIVATE ${SRC_DIR})
+target_link_libraries(tst_bar PRIVATE ${QT_PACKAGE_NAME}::Core ${QT_PACKAGE_NAME}::Gui ${QT_PACKAGE_NAME}::Widgets
+                      ${QT_PACKAGE_NAME}::Test)
+add_test(NAME tst_bar COMMAND tst_bar)

@@ -512,6 +512,18 @@ void CConductor::turnOnKeyboardLights(bool on)
     m_KeyboardLightsOn = m_keyLights.anyLit();
 }
 
+// A click on the General MIDI percussion channel (10, index 9): high / low wood block.
+void CConductor::playMetronomeClick(bool accent)
+{
+    const int percussionChannel = 9;
+    const int note = accent ? 76 : 77;
+    CMidiEvent event;
+    event.noteOnEvent(0, percussionChannel, note, accent ? 110 : 80);
+    playMidiEvent(event);
+    event.noteOffEvent(0, percussionChannel, note, 0);
+    playMidiEvent(event);
+}
+
 void CConductor::sendKeyboardLight(int note, bool on)
 {
     if (Cfg::keyboardLightsChan == -1)
@@ -992,7 +1004,10 @@ void CConductor::realTimeEngine(qint64 mSecTicks)
     if (seekingBarNumber())
         ticks = m_bar.goToBarNumer();
 
-    setEventBits( m_bar.readEventBits());
+    const eventBits_t barBits = m_bar.readEventBits();
+    setEventBits( barBits );
+    if (m_metronomeOn && m_playing && !seekingBarNumber() && (barBits & EVENT_BITS_newBeat) != 0)
+        playMetronomeClick(m_bar.getBeatNumber() == 0);
 
 #if OPTION_DEBUG_CONDUCTOR
     if (m_realTimeEventBits | EVENT_BITS_newBarNumber)

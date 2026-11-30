@@ -38,6 +38,7 @@
 #define EVENT_BITS_newBarNumber            0x0008 // force the bar number to be redrawn
 #define EVENT_BITS_UptoBarReached          0x0010 // Used for looping when playing between two bars.
 #define EVENT_BITS_loadSong                0x0020 // load song
+#define EVENT_BITS_newBeat                 0x0040 // a new beat has started (used by the metronome)
 
 typedef unsigned long eventBits_t;
 
@@ -92,6 +93,8 @@ public:
 
     //
     int getBarNumber(){ return m_barCounter;}
+    /// The beat inside the bar that has just started (0 is the first beat of a bar). Valid after EVENT_BITS_newBeat.
+    int getBeatNumber(){ return m_beatCounter;}
 
     double getCurrentBarPos()
     {

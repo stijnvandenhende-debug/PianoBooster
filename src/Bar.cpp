@@ -77,6 +77,7 @@ qint64 CBar::addDeltaTime(qint64 ticks)
             ppLogDebug("Bar number %d", m_barCounter);
             m_eventBits |= EVENT_BITS_newBarNumber;
         }
+        m_eventBits |= EVENT_BITS_newBeat;
     }
 
     return ticks;

@@ -120,6 +120,7 @@ private slots:
     }
 
     void showCourseDialog();
+    void onMetronomeToggled(bool on);
     void courseExerciseFinished(double score);
 
     void showKeyboardSetup()
@@ -237,6 +238,7 @@ private:
     QAction *m_songDetailsAct;
     QAction *m_courseAct;
     QAction *m_setupLightsAct;
+    QAction *m_metronomeAct;
 
     QMenu *m_fileMenu;
     QMenu *m_viewMenu;

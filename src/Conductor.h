@@ -157,6 +157,10 @@ public:
 
     /// Switch off every keyboard light that is on (e.g. before the lights are disabled in the settings).
     void clearKeyboardLights() { turnOnKeyboardLights(false); }
+
+    /// Metronome: a click on every beat (drum channel), accent on the first beat of the bar.
+    void setMetronome(bool on) { m_metronomeOn = on; }
+    bool isMetronomeOn() const { return m_metronomeOn; }
     /// Switch one light on or off directly; used by the "Test the lights" button.
     void sendKeyboardLight(int note, bool on);
     void setActiveHand(whichPart_t hand);
@@ -286,6 +290,8 @@ private:
     CChord m_goodPlayedNotes;  // The good notes the pianist plays
     CTempo m_tempo;
     bool m_KeyboardLightsOn = false;
+    bool m_metronomeOn = false;
+    void playMetronomeClick(bool accent);
     pbcourse::KeyLightPlanner m_keyLights; // which keyboard lights are on, filtered per hand
 
     int m_pianistSplitPoint;    // Defines which notes go in the base and treble clef

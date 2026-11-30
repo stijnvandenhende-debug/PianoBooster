@@ -153,6 +153,7 @@ void QtWindow::init()
     createActions();
     createMenus();
     readSettings();
+    m_metronomeAct->setChecked(m_settings->value("Play/metronome", false).toBool());
 
     refreshTranslate();
     show();
@@ -389,6 +390,11 @@ void QtWindow::createActions()
     m_courseAct->setToolTip(tr("Levels, stars and exercises of the learning route"));
     connect(m_courseAct, SIGNAL(triggered()), this, SLOT(showCourseDialog()));
 
+    m_metronomeAct = new QAction(tr("&Metronome"), this);
+    m_metronomeAct->setCheckable(true);
+    m_metronomeAct->setToolTip(tr("Play a click on every beat"));
+    connect(m_metronomeAct, SIGNAL(toggled(bool)), this, SLOT(onMetronomeToggled(bool)));
+
     m_setupLightsAct = new QAction(tr("Keyboard &Lights ..."), this);
     m_setupLightsAct->setToolTip(tr("Light up the keys you have to play"));
     connect(m_setupLightsAct, SIGNAL(triggered()), this, SLOT(showLightsDialog()));
@@ -459,6 +465,7 @@ void QtWindow::createMenus()
     m_setupMenu->addAction(m_setupMidiAct);
     m_setupMenu->addAction(m_setupKeyboardAct);
     m_setupMenu->addAction(m_setupLightsAct);
+    m_setupMenu->addAction(m_metronomeAct);
     m_setupMenu->addAction(m_setupPreferencesAct);
 
     m_helpMenu = menuBar()->addMenu(tr("&Help"));
@@ -663,6 +670,12 @@ void QtWindow::keyboardShortcuts()
 
     msgBox.setMinimumWidth(600);
     msgBox.exec();
+}
+
+void QtWindow::onMetronomeToggled(bool on)
+{
+    m_song->setMetronome(on);
+    m_settings->setValue("Play/metronome", on);
 }
 
 void QtWindow::showCourseDialog()
