@@ -316,6 +316,7 @@ void CSettings::openSongFile(const QString & filename)
         ppLogError( "File does not exists %s", qPrintable(filename));
         return;
     }
+    m_lastOpenedFile = filename;
     QDir dirBooks;
     QString  currentSongName;
     if (filename.isEmpty())

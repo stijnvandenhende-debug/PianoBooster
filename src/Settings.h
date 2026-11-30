@@ -85,6 +85,8 @@ public:
 
     void updateTutorPage();
     void openSongFile(const QString & filename);
+    /// The file that was opened last (also files outside the music books, such as learning route exercises).
+    QString lastOpenedFile() const { return m_lastOpenedFile; }
     QString getCurrentSongName() { return m_currentSongName; }
     void setCurrentSongName(const QString & name);
 
@@ -204,6 +206,7 @@ private:
     bool m_followThroughErrorsEnabled;
     QString m_bookPath;
     QString m_currentBookName;
+    QString m_lastOpenedFile;
     QString m_currentSongName;
     QString m_warningMessage;
     QStringList m_fluidSoundFontNames = QStringList();

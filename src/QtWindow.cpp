@@ -110,6 +110,12 @@ QtWindow::QtWindow()
     mainLayout->addWidget(m_sidePanel);
     columnLayout->addWidget(m_topBar);
     columnLayout->addWidget(m_glWidget);
+    // falling bars: hidden until chosen in the View menu; follows the player's position
+    m_fallingBars = new GuiFallingBars(this);
+    m_fallingBars->setPositionProvider([this]() { return m_song->getPositionQuarters(); });
+    m_fallingBars->setFileProvider([this]() { return m_settings->lastOpenedFile(); });
+    m_fallingBars->setVisible(false);
+    columnLayout->addWidget(m_fallingBars);
     columnLayout->addWidget(m_tutorWindow);
     mainLayout->addLayout(columnLayout);
 
@@ -154,6 +160,7 @@ void QtWindow::init()
     createMenus();
     readSettings();
     m_metronomeAct->setChecked(m_settings->value("Play/metronome", false).toBool());
+    m_fallingBarsAct->setChecked(m_settings->value("View/FallingBars", false).toBool());
     applyAppearance();
 
     refreshTranslate();
@@ -456,6 +463,11 @@ void QtWindow::createMenus()
     m_viewMenu->addAction(m_sidePanelStateAct);
     m_viewMenu->addAction(m_fullScreenStateAct);
     m_viewMenu->addAction(m_viewPianoKeyboard);
+    m_fallingBarsAct = new QAction(tr("&Falling Bars"), this);
+    m_fallingBarsAct->setCheckable(true);
+    m_fallingBarsAct->setToolTip(tr("Show the notes as bars that fall onto a keyboard, with fingers"));
+    connect(m_fallingBarsAct, SIGNAL(toggled(bool)), this, SLOT(onFallingBarsToggled(bool)));
+    m_viewMenu->addAction(m_fallingBarsAct);
     m_viewMenu->addSeparator();
 
     // Theme (light, dark, high contrast) and button size, saved in the settings
@@ -734,6 +746,7 @@ void QtWindow::applyAppearance()
     const pbcourse::ButtonSize size = pbcourse::buttonSizeFromString(m_settings->value("View/ButtonSize", "normal").toString());
     if (id == pbcourse::ThemeId::System && size == pbcourse::ButtonSize::Normal) {
         qApp->setStyleSheet(QString());   // nothing chosen: leave the platform look alone
+        m_fallingBars->setTheme(pbcourse::themeFor(pbcourse::ThemeId::Light));
         return;
     }
     bool systemDark = false;
@@ -746,6 +759,13 @@ void QtWindow::applyAppearance()
         qApp->setPalette(theme.palette());
     }
     qApp->setStyleSheet(theme.styleSheet(size));
+    m_fallingBars->setTheme(theme);
+}
+
+void QtWindow::onFallingBarsToggled(bool on)
+{
+    m_fallingBars->setVisible(on);
+    m_settings->setValue("View/FallingBars", on);
 }
 
 void QtWindow::onGuideChosen(QAction* action)

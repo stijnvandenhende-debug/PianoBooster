@@ -41,6 +41,7 @@
 #include "GuiLightsDialog.h"
 #include "GuiCourseDialog.h"
 #include "GuiHomeDialog.h"
+#include "GuiFallingBars.h"
 #include "course/Theme.h"
 #include "Settings.h"
 
@@ -126,6 +127,7 @@ private slots:
     void onThemeChosen(QAction* action);
     void onGuideChosen(QAction* action);
     void showHomeDialog();
+    void onFallingBarsToggled(bool on);
     void onButtonSizeChosen(QAction* action);
     void courseExerciseFinished(double score);
 
@@ -249,6 +251,8 @@ private:
     QActionGroup *m_themeGroup;
     QActionGroup *m_guideGroup;
     QAction *m_homeAct;
+    QAction *m_fallingBarsAct;
+    GuiFallingBars *m_fallingBars;
     QActionGroup *m_buttonSizeGroup;
 
     QMenu *m_fileMenu;

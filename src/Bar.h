@@ -102,6 +102,16 @@ public:
             static_cast<double>(m_deltaTime)/static_cast<double>(m_beatLength * m_currentTimeSigBottom * SPEED_ADJUST_FACTOR);
     }
 
+    /// Where the music is, in quarter notes from the start (follows the wait mode and loops).
+    double getPositionQuarters()
+    {
+        if (m_currentTimeSigBottom == 0 || m_beatLength == 0)
+            return 0.0;
+        const double beats = m_barCounter * static_cast<double>(m_currentTimeSigTop) + m_beatCounter +
+                             static_cast<double>(m_deltaTime) / static_cast<double>(m_beatLength * SPEED_ADJUST_FACTOR);
+        return beats * 4.0 / static_cast<double>(m_currentTimeSigBottom);
+    }
+
     bool seekingBarNumber() { return m_seekingBarNumber;}
 
     // get and reset the current bar event bits

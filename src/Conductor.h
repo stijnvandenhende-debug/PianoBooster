@@ -198,6 +198,7 @@ public:
     int getBarNumber(){ return m_bar.getBarNumber();}
 
     double getCurrentBarPos(){ return m_bar.getCurrentBarPos();}
+    double getPositionQuarters(){ return m_bar.getPositionQuarters();}
 
     void setPlayFromBar(double bar){ m_bar.setPlayFromBar(bar);}
     void setPlayUptoBar(double bar){ m_bar.setPlayUptoBar(bar);}

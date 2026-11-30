@@ -11,6 +11,9 @@
 #include <QTextStream>
 
 #include "GuiHomeDialog.h"
+#include "GuiFallingBars.h"
+#include <QImage>
+#include <QPainter>
 #include "course/PicoArt.h"
 #include "course/Theme.h"
 
@@ -60,6 +63,26 @@ int main(int argc, char** argv)
         l->addWidget(box);
         shot(sample, out + QStringLiteral("/sample-%1.png").arg(c.name));
         log << c.name << " problems: " << t.problems().join("; ") << "\n";
+    }
+    // falling bars (needs the content folder: screenshots <out> <content>)
+    if (argc > 2) {
+        const QString content = QString::fromLocal8Bit(argv[2]);
+        struct Piece { const char* file; double position; const char* name; };
+        const Piece pieces[] = {{"midi/L03/hot_cross_buns_rh.mid", 4.5, "bars-hot-cross-buns"},
+                                {"midi/L28/canon_frere_jacques_beide.mid", 9.5, "bars-canon"},
+                                {"midi/L34/drieklank_c_groot_beide.mid", 4.5, "bars-chords"}};
+        for (ThemeId id : {ThemeId::Light, ThemeId::Dark, ThemeId::HighContrast}) {
+            for (const Piece& piece : pieces) {
+                GuiFallingBars bars;
+                bars.setTheme(themeFor(id));
+                bars.loadFile(content + QLatin1Char('/') + QString::fromLatin1(piece.file));
+                QImage img(900, 360, QImage::Format_ARGB32_Premultiplied);
+                QPainter p(&img);
+                bars.paintAt(p, QRectF(0, 0, 900, 360), piece.position);
+                p.end();
+                img.save(out + QStringLiteral("/%1-%2.png").arg(QString::fromLatin1(piece.name), themeIdToString(id)));
+            }
+        }
     }
     return 0;
 }
